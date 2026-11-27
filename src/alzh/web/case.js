@@ -18,10 +18,12 @@ if (filter) {
     history.replaceState(null, "", url);
   };
   const params = new URLSearchParams(location.search);
-  filter.value = params.get("q") || "";
+  // The document is usable while the deferred script is still downloading.
+  filter.value ||= params.get("q") || "";
   type.value = params.get("set") === "test" ? "test" : "all";
   filter.addEventListener("input", redraw);
   type.addEventListener("change", redraw);
+  type.disabled = false;
   redraw();
 }
 const copy = document.getElementById("copy-cite");
@@ -63,6 +65,7 @@ if (challenge) {
       result.textContent = "Your Brier score is " + brier.toFixed(3) + " across " + predictions.length + " trials. Historical base rate " + metrics.base_rate.brier.toFixed(3) + ". Lower is better.";
     } catch (err) { result.textContent = err.message; }
   });
+  challenge.querySelector("button").disabled = false;
 }
 const mirna = document.getElementById("mirna-form");
 if (mirna) {
@@ -95,6 +98,7 @@ if (mirna) {
     } catch (err) { if (last === seq) status.textContent = err.message; }
   };
   mirna.addEventListener("submit", event => { event.preventDefault(); lookup(); });
-  field.value = new URLSearchParams(location.search).get("mirna") || "";
+  mirna.querySelector("button").disabled = false;
+  field.value ||= new URLSearchParams(location.search).get("mirna") || "";
   if (field.value) lookup();
 }

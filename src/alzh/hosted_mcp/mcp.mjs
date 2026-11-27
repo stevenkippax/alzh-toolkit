@@ -45,7 +45,7 @@ function measureSummary(m) {
     group_values: {...values, items: values.items.map(v => shortFields(v, ['group_id','class_label','category_label','value','spread','lower_limit','upper_limit']))}};
 }
 function buildServer() {
-  const server = new McpServer({name: 'alzh-map', version: '0.3.0'});
+  const server = new McpServer({name: 'alzh-map', version: '0.3.1'});
   function tool(name, description, schema, query) {
     server.registerTool(name, {description, inputSchema: z.strictObject(schema), annotations}, async args => {
       try {

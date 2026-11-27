@@ -1,6 +1,6 @@
 """alzh-toolkit: build an open, provenance-tracked Alzheimer's disease evidence database from public sources."""
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 
 # Source modules in the order a full build runs them: opentargets writes the gene universe the others read.
 SOURCES = {
