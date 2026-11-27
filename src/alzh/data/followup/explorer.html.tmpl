@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trial screen, GSE48552 recount and TREM2 results · alzh.ai</title><meta name="description" content="Search 120 Alzheimer’s trial decisions, explore the brain miR-132-3p recount and compare ancestry-specific CSF TREM2 evidence."><link rel="canonical" href="https://map.alzh.ai/research/followup/"><link rel="icon" href="data:,">
+<style>
+:root{font:16px/1.55 Inter,system-ui,sans-serif;color:#182e30;background:#f7f8f4}*{box-sizing:border-box}body{margin:0}main,nav,header{max-width:62rem;margin:auto;padding:1.1rem clamp(1rem,3vw,3rem)}header{padding-top:2.5rem}header p{color:#456461}nav{display:flex;flex-wrap:wrap;gap:1.25rem;border-block:1px solid #cbd6ce}a{color:#135e59;text-decoration-thickness:1px;text-underline-offset:3px}h1,h2,h3{line-height:1.17}h1{font:600 clamp(2.2rem,5vw,3.2rem)/1.1 Georgia,serif;letter-spacing:-.03em;margin:.2em 0}h2{font:600 1.75rem/1.18 Georgia,serif}section{padding:.8rem 0 1.5rem}section+section{border-top:1px solid #cbd6ce}p{max-width:75ch}.filters{display:flex;gap:.8rem;flex-wrap:wrap;align-items:end}.filters[hidden],article[hidden]{display:none}.control{display:grid;gap:.2rem}label{font-weight:600}input,select{font:inherit;padding:.45rem;border:1px solid #839a91;border-radius:.25rem;max-width:100%;background:white;color:inherit}input{width:19rem}a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #105575;outline-offset:2px}summary{cursor:pointer;padding:.55rem .1rem}article{border-top:1px solid #d9e1d9;overflow-wrap:anywhere}article small{color:#3c5857}article p{margin:.3rem 0 .65rem}.downloads{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:1rem 0}img{display:block;max-width:100%;height:auto;width:36rem}td,th{text-align:left;padding:.36rem .6rem;border-bottom:1px solid #d1dbd5}th{font-weight:650}table{border-collapse:collapse;font-size:.94rem}.scroll{overflow:auto}details>div{padding:.1rem .5rem .7rem}small{font-size:.86rem}
+</style></head><body><header><p><a href="{{workbench}}">alzh.ai research</a> · 27 November 2026 · <a href="{{release}}">Toolkit {{version}}</a></p><h1>Open-data research results</h1></header>
+<nav aria-label="Page sections"><a href="#trials">120 trial decisions</a><a href="#rna">Brain miRNA recount</a><a href="#trem2">CSF TREM2</a></nav>
+<main><section id="trials"><h2>Which trials tested clinical benefit?</h2>
+<p>Of 120 previously unscreened records, 30 met the design criteria. One met its primary endpoint, 19 missed, eight stopped with efficacy unresolved, one had different outcomes by treatment, and one had an unclear success rule.</p>
+<div class="scroll"><table><thead><tr><th>Trials registered from 2014</th><th>Trials</th><th>Met</th><th>Mechanism Brier</th><th>Base-rate Brier</th></tr></thead><tbody>{{metrics}}</tbody></table></div>
+<p>Lower Brier scores are better. All nine additional trials missed. Across the combined 23, the historical base rate had the lower error. One reviewer classified the trial outcomes. Only earlier publications entered training, and each tested drug was held out.</p>
+<p class="downloads">{{trial_download}} {{pred_download}}</p>
+<div class="filters" id="filters" hidden><div class="control"><label for="search">Search trials</label><input type="search" id="search" placeholder="Drug, endpoint or NCT ID"></div><div class="control"><label for="select">Show</label><select id="select"><option value="all">All 120 records</option><option value="core">Core designs</option><option value="met">Met</option><option value="missed">Missed</option><option value="stopped_unresolved">Stopped, efficacy unresolved</option><option value="treatment_specific">Treatment-specific</option><option value="indeterminate">Indeterminate</option><option value="outside_scope">Outside core design</option></select></div></div>
+<p id="n" role="status">120 records. Open a trial for its endpoints and sources.</p>
+<div id="records">{{trials}}</div></section>
+<section id="rna"><h2>How did miR-132-3p vary with pathology stage?</h2><p>All six Braak V/VI donors had lower expression than all six Braak 0/I donors. The median difference was {{rna_effect}} log₂ CPM (exact P={{rna_p}}, adjusted q={{rna_q}}). The GSE48552 recount covered 165,932,186 reads and reproduced a result previously reported in these donors.</p>
+<figure><img width="1116" height="756" loading="lazy" src="{{plot}}" alt="Six donors in each stage group. All six late-stage miR-132-3p values are below the six early-stage values."></figure>
+<p>An independent counter matched all 41,812 target reads. Normalizing to all archive reads gave −1.59 log₂ CPM. Age and sex adjustment gave an estimated mean difference of −2.10 (95% interval −3.13 to −1.06).</p>
+<p class="downloads">{{donor_download}} {{mirna_download}} <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48552">Open GEO study</a></p></section>
+<section id="trem2"><h2>Does the MS4A signal recur across cohorts?</h2><p>The rs1582763 A allele was associated with higher CSF sTREM2 in Wang’s 250-person non-European ancestry group (β +0.357, 95% CI +0.163 to +0.550, P=0.000373). Within the target region, 436 variants have an estimate in that group. The authors selected those variants using European significance. Wang and the original discovery study shared recruitment networks. Public records do not resolve individual overlap across papers.</p>
+<p>At a second marker, rs7232, the 377-person Chinese CABLE validation reported P=0.0106. Wang’s non-European group gave P=0.795 at that marker. The full region still lacks an independently assessable CSF shared-signal estimate.</p>
+<p class="downloads">{{wang_download}} {{audit_download}} <a href="https://pubmed.ncbi.nlm.nih.gov/31204042/">CABLE paper</a> <a href="https://doi.org/10.1186/s13024-023-00687-4">Wang paper</a></p></section><section id="reproduce"><h2>Reproduce the results</h2><p>The release contains the trial decisions, donor counts, selected variants and the code to replay all three analyses. The evidence packet also opens offline.</p><p class="downloads"><a href="{{release}}">Get the code and evidence packet</a> <a href="https://github.com/stevenkippax/alzh-toolkit/blob/v{{version}}/docs/open-data-followup.md">Methods and commands</a></p></section></main>
+<script>
+const field=document.getElementById('search'), choice=document.getElementById('select'), result=document.getElementById('n');
+const records=Array.from(document.querySelectorAll('#records article'),node=>({node,text:node.textContent.toLowerCase()}));
+function filterTrials(){
+  const term=field.value.toLowerCase().trim(), scope=choice.value;
+  let visible=0;
+  for(const {node,text} of records){
+    const show=text.includes(term)&&(scope==='all'||node.dataset.screen===scope||node.dataset.decision===scope);
+    node.hidden=!show;
+    if(show)visible++;
+  }
+  result.textContent=visible ? visible+' of '+records.length+' records. Open a trial for its endpoints and sources.' : 'No matching trials. Clear the search or change the selection.';
+}
+document.getElementById('filters').hidden=false;
+field.addEventListener('input',filterTrials); choice.addEventListener('change',filterTrials);
+</script></body></html>

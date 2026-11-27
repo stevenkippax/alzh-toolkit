@@ -178,7 +178,16 @@ def tsv(rows):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="alzh evidence", description=__doc__)
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if argv and argv[0] == "followup":
+        from alzh.followup import main as followup_main
+
+        return followup_main(argv[1:])
+    p = argparse.ArgumentParser(
+        prog="alzh evidence",
+        description=__doc__,
+        epilog="Use alzh evidence followup --help for the 120-trial screen, TREM2 statistics and the GSE48552 recount.",
+    )
     p.add_argument(
         "case", choices=CASES, nargs="?", help="evidence question to reproduce"
     )

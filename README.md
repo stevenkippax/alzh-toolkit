@@ -4,7 +4,17 @@ Explore the genetics, molecular biology and clinical trial evidence for Alzheime
 
 ## Reproduce a research finding
 
-Start with a question. These three analyses run from the installed release without an account or a database download.
+These analyses run from the installed release without an account or a database download.
+
+| New in 0.4.0 | Browser | Command |
+| --- | --- | --- |
+| Which of 120 additional trials tested clinical benefit, and what did they find? | [Search trials and read decisions](https://map.alzh.ai/research/followup/#trials) | `alzh evidence followup trials` |
+| Does miR-132-3p differ between early and late pathology in GSE48552? | [View the 12 donors and download counts](https://map.alzh.ai/research/followup/#rna) | `alzh evidence followup stage` |
+| Which MS4A markers recur in other ancestry groups? | [Compare Wang and CABLE results](https://map.alzh.ai/research/followup/#trem2) | `alzh evidence followup trem2` |
+
+Reproduce the follow-up with Python 3.12+ and uv using `uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.4.0 alzh evidence followup trials`. [Methods and raw-read recount](docs/open-data-followup.md) · [Download the evidence packet](https://github.com/stevenkippax/alzh-toolkit/releases/tag/v0.4.0)
+
+### Earlier evidence cases
 
 | Question | Browser | Command |
 | --- | --- | --- |
@@ -13,6 +23,7 @@ Start with a question. These three analyses run from the installed release witho
 | Does lower miR-132-3p recur in an external brain series? | [Raw-read analysis and donor counts](https://map.alzh.ai/research/cases/brain-rna/) | `alzh evidence rna` |
 
 For a one-command replay with Python 3.12+ and uv, run `uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.3.1 alzh evidence trem2`. Add `--format json` or `--format tsv` to export the evidence. To recount the 29 sequencing libraries, run `alzh evidence rna --recount ./rna-recount`. A C++17 compiler and zlib are required for the FASTQ step. The run verifies each archive input and stages one library at a time. [Methods, comparator resources and limitations](docs/evidence-releases.md)
+
 
 ## Start with the published snapshot
 

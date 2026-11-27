@@ -1,0 +1,13 @@
+run	geo_sample	author_column	group	braak	age	sex	protocol	archive_reads	bytes	md5	ena_path
+SRR1103937	GSM1180717	BR0.2	early_control	0	80	male	truseq-small-rna	16727096	566827005	208bcbd74cd3160a6b659e318364e88e	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/007/SRR1103937/SRR1103937.fastq.gz
+SRR1103938	GSM1180718	BR0.4	early_control	0	78	male	truseq-small-rna	6003807	203624223	a402b11d3a914992a1e1a7e47e605c53	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/008/SRR1103938/SRR1103938.fastq.gz
+SRR1103939	GSM1180719	BR0.5	early_control	0	52	female	truseq-small-rna	10464507	352275924	2f3cdd8f1e6c0d7f382bf0bd12a675ea	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/009/SRR1103939/SRR1103939.fastq.gz
+SRR1103940	GSM1180720	BR0.7	early_control	0	74	female	truseq-small-rna	8306841	282854556	30d3c8a7b1948d7e8ebb3a4cde4fdf41	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/000/SRR1103940/SRR1103940.fastq.gz
+SRR1103941	GSM1180721	BR1.2	early_control	1	83	male	truseq-small-rna	7086690	240326199	b2f8f9f14dfa5256fb561eeb38ada8e6	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/001/SRR1103941/SRR1103941.fastq.gz
+SRR1103942	GSM1180722	BR1.3	early_control	1	78	female	truseq-small-rna	6798733	232193743	32bb8ea14837be622a2bbf21fe9e587c	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/002/SRR1103942/SRR1103942.fastq.gz
+SRR1103943	GSM1180723	BR5.7	late	5	79	male	truseq-small-rna	22682297	764937822	a892aa201c5c676dc957b5f5c65a07b4	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/003/SRR1103943/SRR1103943.fastq.gz
+SRR1103944	GSM1180724	BR6.2	late	6	80	female	truseq-small-rna	17233550	580878516	81d0155f8983278c7bbaae0d91d97a65	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/004/SRR1103944/SRR1103944.fastq.gz
+SRR1103945	GSM1180725	BR6.3	late	6	67	male	truseq-small-rna	14388650	483966824	fe9628e4f13c93ee0bbca3c9e9f3a4ff	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/005/SRR1103945/SRR1103945.fastq.gz
+SRR1103946	GSM1180726	BR6.4	late	6	67	female	truseq-small-rna	24107361	800631211	f891e3322cb72a47797d6cd59402b969	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/006/SRR1103946/SRR1103946.fastq.gz
+SRR1103947	GSM1180727	BR6.5	late	6	68	female	truseq-small-rna	15938092	523348864	30e1f064f9f00cfe1493221ccc3d24e1	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/007/SRR1103947/SRR1103947.fastq.gz
+SRR1103948	GSM1180728	BR6.7	late	6	72	female	truseq-small-rna	16194562	539489508	6108fe6a4700da61b829030c3692da9b	ftp.sra.ebi.ac.uk/vol1/fastq/SRR110/008/SRR1103948/SRR1103948.fastq.gz

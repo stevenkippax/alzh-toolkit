@@ -50,7 +50,7 @@ def overview():
             + '</p><span aria-hidden="true">→</span></a>'
             for k in C
         )
-        + "</div></section>"
+        + '</div><p><a href="followup/">Explore the 120-trial screen, GSE48552 recount and ancestry-specific TREM2 results</a></p></section>'
     )
 
 
@@ -293,11 +293,21 @@ def rna(d):
 
 
 def render(out, write, files):
+    from alzh import followup_page
+
+    followup_dir = out / "followup"
+    followup_dir.mkdir(parents=True, exist_ok=True)
+
     def asset(name, raw):
         path = out / "data" / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(raw)
         files[name] = {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+
+    page, followup_assets = followup_page.render()
+    (followup_dir / "index.html").write_text(page)
+    for name, raw in followup_assets.items():
+        asset("followup/" + name, raw)
 
     summaries = {}
     for k, label in C.items():
@@ -354,6 +364,17 @@ def render(out, write, files):
             ),
         }[k]
         body = {"trem2": trem2, "clinical": clinical, "rna": rna}[k](d)
+        extension = {
+            "clinical": link(
+                "Search the 120 additional trial decisions", "../../followup/#trials"
+            ),
+            "rna": link(
+                "See the GSE48552 recount and donor data", "../../followup/#rna"
+            ),
+            "trem2": link(
+                "Check the Wang and CABLE ancestry results", "../../followup/#trem2"
+            ),
+        }[k]
         upstream = {
             "trem2": link(
                 "Compare credible sets in Open Targets",
@@ -371,7 +392,7 @@ def render(out, write, files):
         page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{heading} · alzh.ai</title><meta name="description" content="{answer}"><link rel="stylesheet" href="../../workbench.css"><script defer src="../../case.js"></script></head><body>
 <a class="skip" href="#result">Skip to result</a><header><div class="shell top"><a class="brand" href="../../"><b aria-hidden="true">✳</b> alzh.ai <span>research</span></a>{link("All research questions", "../../")}</div></header>
 <main class="shell case" id="result"><p class="case-meta">Evidence release · 27 November 2026</p><h1>{heading}</h1><p class="answer">{answer}</p><div class="case-actions">{link("Download results TSV", "../../data/validation/" + k + ".tsv")} {link("Reproduce this result", "#reproduce")} {link("Sources", "#sources")}</div>
-{body}<section id="reproduce"><h2>Reproduce this result</h2><p>The release contains the inputs for an offline replay. From an installed toolkit, run</p><pre><code>alzh evidence {k} --format json</code></pre>{"<p>To recount every library from the public FASTQs, run</p><pre><code>alzh evidence rna --recount ./rna-recount --format json</code></pre>" if k == "rna" else ""}
+<p>{extension}</p>{body}<section id="reproduce"><h2>Reproduce this result</h2><p>The release contains the inputs for an offline replay. From an installed toolkit, run</p><pre><code>alzh evidence {k} --format json</code></pre>{"<p>To recount every library from the public FASTQs, run</p><pre><code>alzh evidence rna --recount ./rna-recount --format json</code></pre>" if k == "rna" else ""}
 <p>{link("Install the release", REPO + "/tree/v" + evidence.RELEASE["version"] + "#readme")} · {link("Download result JSON", "../../data/validation/" + k + ".json")} · {link("File checksums", "../../data/manifest.json")}</p><ul>{"".join(package_links)}</ul></section>
 <section id="sources"><h2>Sources and citation</h2><ul>{sources}</ul><p class="citation" id="citation">{esc(citation)}</p><button type="button" id="copy-cite" hidden>Copy citation</button><span role="status" id="copy-status"></span></section><p class="next">{visit} · {upstream}</p></main></body></html>'''
         dest = out / "cases" / SLUG[k] / "index.html"

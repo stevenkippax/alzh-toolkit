@@ -1,0 +1,79 @@
+{
+  "study": "GSE48552",
+  "target": "hsa-miR-132-3p",
+  "fixed_cycle_read_length": 36,
+  "direct_read_counts": [
+    {
+      "run": "SRR1103937",
+      "read_count": 16727096,
+      "primary_count": 5867
+    },
+    {
+      "run": "SRR1103938",
+      "read_count": 6003807,
+      "primary_count": 2369
+    },
+    {
+      "run": "SRR1103939",
+      "read_count": 10464507,
+      "primary_count": 4506
+    },
+    {
+      "run": "SRR1103940",
+      "read_count": 8306841,
+      "primary_count": 4696
+    },
+    {
+      "run": "SRR1103941",
+      "read_count": 7086690,
+      "primary_count": 2664
+    },
+    {
+      "run": "SRR1103942",
+      "read_count": 6798733,
+      "primary_count": 3142
+    },
+    {
+      "run": "SRR1103943",
+      "read_count": 22682297,
+      "primary_count": 6714
+    },
+    {
+      "run": "SRR1103944",
+      "read_count": 17233550,
+      "primary_count": 2985
+    },
+    {
+      "run": "SRR1103945",
+      "read_count": 14388650,
+      "primary_count": 1961
+    },
+    {
+      "run": "SRR1103946",
+      "read_count": 24107361,
+      "primary_count": 2661
+    },
+    {
+      "run": "SRR1103947",
+      "read_count": 15938092,
+      "primary_count": 2188
+    },
+    {
+      "run": "SRR1103948",
+      "read_count": 16194562,
+      "primary_count": 2059
+    }
+  ],
+  "donor_allocations": 924,
+  "independent_exact_p": 0.0021645021645021645,
+  "independent_median_difference": -2.2487803810939333,
+  "screen_bh_values_checked": 573,
+  "age_sex_adjusted_mean_difference": -2.095210524333029,
+  "hc3_t_ci95": [
+    -3.1319129040353975,
+    -1.05850814463066
+  ],
+  "hc3_t_p": 0.0016223701032698594,
+  "residual_df": 8,
+  "model": "Donor-level OLS. Late minus early adjusted for centered age and recorded sex, HC3 t interval."
+}

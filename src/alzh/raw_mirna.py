@@ -76,9 +76,9 @@ def get_fastq(row, dest):
                 raise
 
 
-def recount(out, fastq_dir=None):
+def recount(out, fastq_dir=None, *, rows=None):
     """Write portable gene-level counts and QC after every selected run passes."""
-    rows = inputs()
+    rows = inputs() if rows is None else rows
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     names = ("rna-qc.tsv", "rna-counts.tsv.gz")

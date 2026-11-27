@@ -1,0 +1,7 @@
+input	sha256	source
+wang.xlsx	9244d67254af9c04844a272e27589720e88846d14c498d495baf623980b8ee2f	https://pmc-oa-opendata.s3.amazonaws.com/PMC10763080.1/13024_2023_687_MOESM2_ESM.xlsx
+reus-ms.xlsx	14ae033efeb98c801f2c5a0ca2925ef3af920bc03d4c98ee990a16bcdff6341f	https://static-content.springer.com/esm/art%3A10.1186%2Fs44477-026-00048-7/MediaObjects/44477_2026_48_MOESM2_ESM.xlsx
+raw_counts.txt.gz	020f39cbf42033cf9d07f93a27c25e004ef9cf80b7e5383a00e8dc7d4ced682b	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE48nnn/GSE48552/suppl/GSE48552_raw_counts.txt.gz
+gcst009246-table2.xlsx	4a28ce0f8d81b73b017e600571e783fd7901f685fec0aa36518ef05215a30afe	https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST009001-GCST010000/GCST009246/Table_2.xlsx
+registry-protocols.json	a3c7a91f56ea7f4d2ceff9a8adc8a3712b24d0e8aa2095ac095953cfa27f7b74	https://clinicaltrials.gov/api/v2/studies
+dutch-supp.zip	8b7298770f90d01ab77efce3d94f79b75278d87943cf712d96ee5988725469de	https://pmc-oa-opendata.s3.amazonaws.com/PMC11449142.1/awae090_supplementary_data.zip

@@ -1,0 +1,111 @@
+{
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE48nnn/GSE48552/suppl/GSE48552_raw_counts.txt.gz",
+  "raw_matrix_sha256": "020f39cbf42033cf9d07f93a27c25e004ef9cf80b7e5383a00e8dc7d4ced682b",
+  "authors_counts_contrast": {
+    "log2_cpm_difference": -2.173128457088781,
+    "p": 0.0021645021645021645,
+    "leave_one_donor_out": [
+      -2.1848793969939155,
+      -2.161377517183647
+    ]
+  },
+  "median_within_donor_rank_correlation": 0.8954460101902639,
+  "by_donor": [
+    {
+      "run": "SRR1103937",
+      "common_positive_features": 485,
+      "spearman": 0.8938215714020484,
+      "deposited_target_reads": 7285,
+      "deposited_library_total": 3315302,
+      "author_log2_cpm": 11.101671541189559
+    },
+    {
+      "run": "SRR1103938",
+      "common_positive_features": 437,
+      "spearman": 0.895275277264453,
+      "deposited_target_reads": 2977,
+      "deposited_library_total": 1926389,
+      "author_log2_cpm": 10.593985984633756
+    },
+    {
+      "run": "SRR1103939",
+      "common_positive_features": 462,
+      "spearman": 0.8839989286101048,
+      "deposited_target_reads": 5541,
+      "deposited_library_total": 3398310,
+      "author_log2_cpm": 10.671242941149421
+    },
+    {
+      "run": "SRR1103940",
+      "common_positive_features": 457,
+      "spearman": 0.8904124492102302,
+      "deposited_target_reads": 5838,
+      "deposited_library_total": 2438152,
+      "author_log2_cpm": 11.225593389534383
+    },
+    {
+      "run": "SRR1103941",
+      "common_positive_features": 457,
+      "spearman": 0.8935742950354674,
+      "deposited_target_reads": 3366,
+      "deposited_library_total": 2226776,
+      "author_log2_cpm": 10.56207666244867
+    },
+    {
+      "run": "SRR1103942",
+      "common_positive_features": 450,
+      "spearman": 0.9069096458243288,
+      "deposited_target_reads": 4028,
+      "deposited_library_total": 2430548,
+      "author_log2_cpm": 10.69474482095969
+    },
+    {
+      "run": "SRR1103943",
+      "common_positive_features": 566,
+      "spearman": 0.8977165529876238,
+      "deposited_target_reads": 8723,
+      "deposited_library_total": 9674812,
+      "author_log2_cpm": 9.816457590521537
+    },
+    {
+      "run": "SRR1103944",
+      "common_positive_features": 560,
+      "spearman": 0.9136004406178148,
+      "deposited_target_reads": 3671,
+      "deposited_library_total": 7351727,
+      "author_log2_cpm": 8.964070494002252
+    },
+    {
+      "run": "SRR1103945",
+      "common_positive_features": 537,
+      "spearman": 0.8944666289563825,
+      "deposited_target_reads": 2582,
+      "deposited_library_total": 7031660,
+      "author_log2_cpm": 8.52068711466586
+    },
+    {
+      "run": "SRR1103946",
+      "common_positive_features": 569,
+      "spearman": 0.9053755788326934,
+      "deposited_target_reads": 3436,
+      "deposited_library_total": 11643194,
+      "author_log2_cpm": 8.205309147750915
+    },
+    {
+      "run": "SRR1103947",
+      "common_positive_features": 535,
+      "spearman": 0.8956167431160749,
+      "deposited_target_reads": 2783,
+      "deposited_library_total": 7693502,
+      "author_log2_cpm": 8.499043733265689
+    },
+    {
+      "run": "SRR1103948",
+      "common_positive_features": 549,
+      "spearman": 0.9053757670873005,
+      "deposited_target_reads": 2674,
+      "deposited_library_total": 8814115,
+      "author_log2_cpm": 8.245237604718833
+    }
+  ]
+}

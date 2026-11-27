@@ -1,0 +1,3 @@
+cohort	variant	effect_allele	beta	se	p	n	sample_size_scope	source	description
+CABLE	rs7232				0.0106	377	replication cohort size	https://doi.org/10.1016/j.neurobiolaging.2019.05.008	Validation P reported by Hou et al. Sample size from GCST009476. A/T strand and effect scale unresolved.
+ADNI	rs1582763				3.84840728276202e-14		study-specific	https://www.ebi.ac.uk/gwas/studies/GCST009246	Deposited Table_2.xlsx row 3 lacks effect allele and standard error and includes only variants with P<0.05. ADNI contributes to Western.

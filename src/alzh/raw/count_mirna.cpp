@@ -1,6 +1,7 @@
 // Count exact, unambiguous human mature miRNAs in single-read small-RNA FASTQ.
 // Build: c++ -O2 -std=c++17 count_mirna.cpp -lz -o count_mirna
 #include <zlib.h>
+#include <algorithm>
 #include <cstdint>
 #include <fstream>
 #include <iostream>
@@ -30,7 +31,8 @@ bool read_line(gzFile file, std::string& line) {
 
 int run(const char* reference, const char* path, const std::string& protocol) {
     const bool umi = protocol == "qiaseq-umi";
-    if (!umi && protocol != "archived-insert") throw std::runtime_error("Unknown library protocol");
+    const bool truseq = protocol == "truseq-small-rna";
+    if (!umi && !truseq && protocol != "archived-insert") throw std::runtime_error("Unknown library protocol");
     std::ifstream ref(reference);
     if (!ref) throw std::runtime_error("Could not open human mature sequence table");
     std::vector<Feature> features;
@@ -44,6 +46,8 @@ int run(const char* reference, const char* path, const std::string& protocol) {
     if (features.empty()) throw std::runtime_error("Empty reference");
     std::unordered_set<uint64_t> molecules;
     const std::string spacer = "AACTGTAGGCACCATCAAT";
+    const std::string adapter = "TGGAATTCTCGGGTGCCAAGGAACTCCAGTCAC";
+    const std::string seed = adapter.substr(0, 8);
     gzFile file = gzopen(path, "rb");
     if (!file) throw std::runtime_error("Could not open FASTQ");
     gzbuffer(file, 256 * 1024);
@@ -66,6 +70,17 @@ int run(const char* reference, const char* path, const std::string& protocol) {
                 tag = (tag << 2) | base;
             }
             if (!valid) continue;
+            read.resize(pos);
+        } else if (truseq) {
+            // Short fixed-cycle reads may end partway through the 3-prime adapter.
+            // Accept only an exact match across its observable sequence (at least 8 bases).
+            auto pos = read.find(seed);
+            while (pos != std::string::npos) {
+                const auto overlap = std::min(adapter.size(), read.size() - pos);
+                if (read.compare(pos, overlap, adapter, 0, overlap) == 0) break;
+                pos = read.find(seed, pos + 1);
+            }
+            if (pos == std::string::npos) continue;
             read.resize(pos);
         }
         if (read.size() < 15 || read.find_first_not_of("ACGT") != std::string::npos) continue;
