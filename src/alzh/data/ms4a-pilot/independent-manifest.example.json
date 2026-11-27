@@ -1,0 +1,41 @@
+{
+  "protocol": "ms4a-trem2-v1",
+  "mode": "external",
+  "assembly": "GRCh38",
+  "region": "11:60004475-60504475",
+  "forward_strand": true,
+  "overlap": {
+    "csf_vs_discovery": "unknown",
+    "csf_vs_disease": "unknown",
+    "evidence": ""
+  },
+  "disease": {
+    "file": "ad-risk.tsv.gz",
+    "source": "",
+    "n": null,
+    "ancestry": "",
+    "single_ancestry": false,
+    "beta_units": "log_odds",
+    "ascertainment": "unknown",
+    "ld": {
+      "file": "ad-signed-ld.tsv.gz",
+      "source": "",
+      "ancestry": ""
+    }
+  },
+  "csf": {
+    "file": "csf-strem2.tsv.gz",
+    "source": "",
+    "n": null,
+    "ancestry": "",
+    "single_ancestry": false,
+    "assay": "",
+    "beta_units": "sd",
+    "ascertainment": "unknown",
+    "ld": {
+      "file": "csf-signed-ld.tsv.gz",
+      "source": "",
+      "ancestry": ""
+    }
+  }
+}

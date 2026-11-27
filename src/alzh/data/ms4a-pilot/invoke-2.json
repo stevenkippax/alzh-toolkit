@@ -1,0 +1,23 @@
+{
+  "trial": "NCT04592874",
+  "name": "INVOKE-2",
+  "intervention": "AL002, an agonistic anti-TREM2 antibody",
+  "population": "Early symptomatic Alzheimer's disease",
+  "phase": 2,
+  "participants_randomized": 381,
+  "endpoint": "Change from baseline in Clinical Dementia Rating–Sum of Boxes",
+  "comparison": "AL002 minus placebo, points at week 96",
+  "result": "Primary endpoint missed",
+  "target_engagement": "CSF soluble TREM2 fell and CSF osteopontin rose during treatment.",
+  "safety": "MRI changes resembling amyloid-related imaging abnormalities were the most frequent treatment-emergent adverse events.",
+  "week96": [
+    {"dose_mg_kg": 15, "difference": -0.31, "lower95": -1.61, "upper95": 0.98, "registry_p": 0.6341},
+    {"dose_mg_kg": 40, "difference": 0.13, "lower95": -1.18, "upper95": 1.43, "registry_p": 0.8489},
+    {"dose_mg_kg": 60, "difference": -0.17, "lower95": -1.49, "upper95": 1.15, "registry_p": 0.7975}
+  ],
+  "sources": {
+    "paper": "https://pubmed.ncbi.nlm.nih.gov/41787076/",
+    "doi": "https://doi.org/10.1038/s41591-026-04273-1",
+    "registry": "https://clinicaltrials.gov/study/NCT04592874?tab=results"
+  }
+}

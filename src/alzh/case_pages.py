@@ -10,7 +10,7 @@ SLUG = evidence.SLUGS
 DATA = evidence.DATA
 REPO = "https://github.com/stevenkippax/alzh-toolkit"
 DESCRIPTIONS = {
-    "trem2": "Check cohort overlap, effect alleles and the independent protein measurements.",
+    "trem2": "Compare the human genetic result with INVOKE-2 and see what evidence would change the next experiment.",
     "clinical": "Inspect the model score, each held-out prediction and the published trial endpoint.",
     "rna": "Compare two cortical regions and rerun the analysis from archived sequencing reads.",
 }
@@ -54,9 +54,57 @@ def overview():
     )
 
 
+def ms4a_experiment(trial, replay, revision):
+    main = replay["analyses"][0]
+    low, high = (
+        f"{fun(r['h4'] for r in replay['analyses']):.3f}" for fun in (min, max)
+    )
+    result_url = "../../data/ms4a-pilot/"
+    rows = [
+        [
+            row["dose_mg_kg"],
+            f"{row['difference']:+.2f}",
+            f"{row['lower95']:+.2f} to {row['upper95']:+.2f}",
+            f"{row['registry_p']:.4f}",
+        ]
+        for row in trial["week96"]
+    ]
+    p = f"""<nav class="case-sections" aria-label="MS4A–TREM2 pilot sections">
+<a href="#genetic-evidence">Human genetics</a><a href="#invoke-2">INVOKE-2 trial</a>
+<a href="#next-experiment">Next experiment</a><a href="#regional-replication">Run the analysis</a>
+</nav>
+<section id="genetic-evidence"><h2>Human genetics</h2>
+<p>The rs1582763 A allele tracks with higher CSF soluble TREM2 and lower risk in the EADB Alzheimer’s and proxy-dementia outcome. The public EADB–Western regional replay used {main['n_shared']:,} shared SNPs and gave a shared-signal posterior of {main['h4']:.3f} ({low}–{high} across seven prior and window settings). Both releases name ADNI and GR@ACE. Individual overlap is unknown.</p>
+<p>The Gothenburg estimates below support the marker–protein association. The gap is independent regional evidence that the risk signal and the protein signal are shared.</p></section>
+<section id="invoke-2"><h2>INVOKE-2 missed its primary clinical endpoint</h2>
+<p>The phase 2 trial randomized {trial["participants_randomized"]} people with early Alzheimer’s. The TREM2 agonist AL002 engaged its target in the central nervous system. {esc(trial["target_engagement"])}</p>
+<p>Week-96 change in CDR-SB, AL002 minus placebo. Lower values favour AL002. P values are from the registry.</p>"""
+    p += table(["Dose (mg/kg)", "Difference in points", "95% CI", "Reported P"], rows)
+    p += f"""<p>{esc(trial["safety"])}</p>
+<p class="pilot-links">{link("Primary trial paper", trial["sources"]["paper"])} {link("ClinicalTrials.gov results", trial["sources"]["registry"])} {link("Open the atlas trial record", "../../?view=trials&id=NCT04592874")}</p></section>
+<section id="next-experiment"><h2>What would change the next experiment?</h2>
+<p class="callout"><strong>Current decision · Hold.</strong> Unfiltered, independent regional CSF sTREM2 statistics and matched signed linkage disequilibrium (LD) are needed for this decision.</p>
+<dl class="pilot-decisions">
+<dt>Prioritise a direct comparison in human microglia</dt>
+<dd>Require rs1582763 in both 95% credible sets and at least 0.80 posterior for that shared signal under all three prespecified priors. The A-allele intervals must support higher CSF sTREM2 and lower AD risk, with confirmed cohort independence and passing data checks. Compare perturbation of the supported MS4A candidate with direct TREM2 agonism. Prespecify amyloid-β uptake per viable cell, measure soluble and surface TREM2 alongside it, and test whether the functional response depends on TREM2 across independent donor lines.</dd>
+<dt>Redirect toward the MS4A effector</dt>
+<dd>If every evaluated CSF signal paired to the sentinel-containing AD signal supports distinct variants across all priors with at least 0.80 posterior, prioritise resolving the MS4A effector gene. A precise opposite A-allele protein effect triggers an assay and allele-coding review.</dd>
+<dt>Keep the decision open</dt>
+<dd>Incomplete coverage, unresolved overlap, weak signals or prior-sensitive results call for more informative measurements. A cellular result that changes shed TREM2 alone leaves the intervention question open.</dd>
+</dl></section>
+<section id="regional-replication"><h2>Run the regional replication analysis</h2>
+<p>Replay the archived, public discovery result offline from the installed toolkit.</p>
+<pre><code>alzh evidence ms4a-trem2 discovery --out discovery.json</code></pre>
+<p>Use the same command family with a filled manifest to audit allele alignment and fit multiple signals when both signed LD matrices are available.</p>
+<pre><code>alzh evidence ms4a-trem2 run cohort.json --audit aligned.tsv --out replication.json</code></pre>
+<p class="pilot-links">{link("Install the toolkit", REPO + "/tree/v" + revision)} {link("Protocol and file formats", result_url + "protocol.md")} {link("Input manifest template", result_url + "independent-manifest.example.json")} {link("Discovery replay JSON", result_url + "discovery-replay.json")}</p>
+</section>"""
+    return p
+
+
 def trem2(d):
     c = d["combined"]
-    body = "<h2>Same variant in Gothenburg</h2><p>Effect per A allele of rs1582763 on the study’s CSF sTREM2 scale. Both individual intervals touch or cross zero at the precision published.</p>"
+    body = '<h2 id="gothenburg">Same variant in Gothenburg</h2><p>Effect per A allele of rs1582763 on the study’s CSF sTREM2 scale. Both individual intervals touch or cross zero at the precision published.</p>'
     rows = [
         [
             r["cohort"],
@@ -85,9 +133,11 @@ def trem2(d):
             r["effect_allele"],
             f"{r['beta']:+.3f}",
             f"{r['p']:.3g}",
-            f"{r['western_beta']:+.3f}"
-            if r["western_beta"] is not None
-            else "Unavailable",
+            (
+                f"{r['western_beta']:+.3f}"
+                if r["western_beta"] is not None
+                else "Unavailable"
+            ),
             f"{r['eadb_beta']:+.3f}",
         ]
         for r in [*d["vanderbilt"], b]
@@ -293,7 +343,7 @@ def rna(d):
 
 
 def render(out, write, files):
-    from alzh import followup_page
+    from alzh import __version__, followup_page, ms4a_pilot
 
     followup_dir = out / "followup"
     followup_dir.mkdir(parents=True, exist_ok=True)
@@ -347,7 +397,8 @@ def render(out, write, files):
                 "<li>" + link(title, "../../data/validation/" + name) + "</li>"
             )
         url = "https://map.alzh.ai/research/cases/" + SLUG[k] + "/"
-        citation = f"alzh.ai. {label} alzh-toolkit {evidence.RELEASE['version']}, evidence release 2026-11-27. {url}"
+        citation_version = __version__ if k == "trem2" else evidence.RELEASE["version"]
+        citation = f"alzh.ai. {label} alzh-toolkit {citation_version}, evidence release 2026-11-27. {url}"
         sources = "".join(
             "<li>" + link(s["title"], s["url"]) + "</li>" for s in d["sources"]
         )
@@ -364,6 +415,17 @@ def render(out, write, files):
             ),
         }[k]
         body = {"trem2": trem2, "clinical": clinical, "rna": rna}[k](d)
+        if k == "trem2":
+            replay = ms4a_pilot.discovery()
+            trial = ms4a_pilot.read_asset("invoke-2.json")
+            write("ms4a-pilot/discovery-replay.json", replay)
+            for name in (
+                "invoke-2.json",
+                "protocol.md",
+                "independent-manifest.example.json",
+            ):
+                asset("ms4a-pilot/" + name, (ms4a_pilot.DATA / name).read_bytes())
+            body = ms4a_experiment(trial, replay, __version__) + body
         extension = {
             "clinical": link(
                 "Search the 120 additional trial decisions", "../../followup/#trials"
@@ -389,12 +451,12 @@ def render(out, write, files):
                 "https://agora.adknowledgeportal.org/",
             ),
         }[k]
-        page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{heading} · alzh.ai</title><meta name="description" content="{answer}"><link rel="stylesheet" href="../../workbench.css"><script defer src="../../case.js"></script></head><body>
+        page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{heading} · alzh.ai</title><meta name="description" content="{answer}"><link rel="stylesheet" href="../../workbench.css"><script defer src="../../case.js"></script></head><body>
 <a class="skip" href="#result">Skip to result</a><header><div class="shell top"><a class="brand" href="../../"><b aria-hidden="true">✳</b> alzh.ai <span>research</span></a>{link("All research questions", "../../")}</div></header>
 <main class="shell case" id="result"><p class="case-meta">Evidence release · 27 November 2026</p><h1>{heading}</h1><p class="answer">{answer}</p><div class="case-actions">{link("Download results TSV", "../../data/validation/" + k + ".tsv")} {link("Reproduce this result", "#reproduce")} {link("Sources", "#sources")}</div>
 <p>{extension}</p>{body}<section id="reproduce"><h2>Reproduce this result</h2><p>The release contains the inputs for an offline replay. From an installed toolkit, run</p><pre><code>alzh evidence {k} --format json</code></pre>{"<p>To recount every library from the public FASTQs, run</p><pre><code>alzh evidence rna --recount ./rna-recount --format json</code></pre>" if k == "rna" else ""}
 <p>{link("Install the release", REPO + "/tree/v" + evidence.RELEASE["version"] + "#readme")} · {link("Download result JSON", "../../data/validation/" + k + ".json")} · {link("File checksums", "../../data/manifest.json")}</p><ul>{"".join(package_links)}</ul></section>
-<section id="sources"><h2>Sources and citation</h2><ul>{sources}</ul><p class="citation" id="citation">{esc(citation)}</p><button type="button" id="copy-cite" hidden>Copy citation</button><span role="status" id="copy-status"></span></section><p class="next">{visit} · {upstream}</p></main></body></html>'''
+<section id="sources"><h2>Sources and citation</h2><ul>{sources}</ul><p class="citation" id="citation">{esc(citation)}</p><button type="button" id="copy-cite" hidden>Copy citation</button><span role="status" id="copy-status"></span></section><p class="next">{visit} · {upstream}</p></main></body></html>"""
         dest = out / "cases" / SLUG[k] / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page)

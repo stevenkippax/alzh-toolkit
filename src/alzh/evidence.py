@@ -183,10 +183,15 @@ def main(argv=None):
         from alzh.followup import main as followup_main
 
         return followup_main(argv[1:])
+    if argv and argv[0] == "ms4a-trem2":
+        from alzh.ms4a_pilot import main as pilot_main
+
+        return pilot_main(argv[1:])
     p = argparse.ArgumentParser(
         prog="alzh evidence",
         description=__doc__,
-        epilog="Use alzh evidence followup --help for the 120-trial screen, TREM2 statistics and the GSE48552 recount.",
+        epilog="Use alzh evidence ms4a-trem2 --help for the regional replication pilot, "
+        "or alzh evidence followup --help for the trial screen, ancestry results and GSE48552.",
     )
     p.add_argument(
         "case", choices=CASES, nargs="?", help="evidence question to reproduce"

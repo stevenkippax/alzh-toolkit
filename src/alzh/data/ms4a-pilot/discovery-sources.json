@@ -1,0 +1,94 @@
+{
+  "input_licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "overlap": "ADNI and GR@ACE are named in both source releases. Participant overlap is unknown.",
+  "inputs": [
+    {
+      "accession": "GCST90704646",
+      "label": "EADB AD and proxy-dementia consensus",
+      "file": "discovery-ad.tsv.gz",
+      "source": "https://www.ebi.ac.uk/gwas/studies/GCST90704646",
+      "sha256": "dc090b2eb4f1f487c0a2a3a8bded69b88d574818ce43587ccc74753d873834e2",
+      "rows": 3650,
+      "retrieved_at": "2026-11-27T13:39:39.765705+00:00",
+      "n_column_in_source": "Neff_total",
+      "range_fetches": [
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90704001-GCST90705000/GCST90704646/harmonised/GCST90704646.h.tsv.gz-meta.yaml",
+          "range": null,
+          "bytes": 1834,
+          "sha256": "9acf81484dc9f1b06af4e28251834a776f209af63fb39859464900bf584f7da7",
+          "etag": "\"72a-6610986a13394\"",
+          "last_modified": "Tue, 24 Nov 2026 18:03:21 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90704001-GCST90705000/GCST90704646/harmonised/GCST90704646.h.tsv.gz.tbi",
+          "range": null,
+          "bytes": 1710599,
+          "sha256": "68d37ee360ce80e9ca2399b9f35fc89186251f25388676d82e86e691cc42e4a9",
+          "etag": "\"1a1a07-66108dcfc2bc2\"",
+          "last_modified": "Tue, 24 Nov 2026 17:15:55 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90704001-GCST90705000/GCST90704646/harmonised/GCST90704646.h.tsv.gz",
+          "range": "bytes=0-65535",
+          "bytes": 65536,
+          "sha256": "87e2988c60848b00f59e9d3039231585be2b5bd4345935ccb85b5585029ae5f1",
+          "etag": "\"3b16f9e6-66108dd025351\"",
+          "last_modified": "Tue, 24 Nov 2026 17:15:55 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90704001-GCST90705000/GCST90704646/harmonised/GCST90704646.h.tsv.gz",
+          "range": "bytes=661794193-662048199",
+          "bytes": 254007,
+          "sha256": "1f4f194ad56c13f3b205fb91fc0ea4ca006e6a19b174c5a055a0de826a646eb0",
+          "etag": "\"3b16f9e6-66108dd025351\"",
+          "last_modified": "Tue, 24 Nov 2026 17:15:55 GMT"
+        }
+      ]
+    },
+    {
+      "accession": "GCST90426419",
+      "label": "Western et al. CSF sTREM2 aptamer X5635.66",
+      "file": "discovery-csf.tsv.gz",
+      "source": "https://www.ebi.ac.uk/gwas/studies/GCST90426419",
+      "sha256": "cb7a0d6a0c5a7890031db807dbd0ce62e60a3ec2de640ac8f5c0e070709bc07c",
+      "rows": 1370,
+      "retrieved_at": "2026-11-27T13:39:39.786619+00:00",
+      "n_column_in_source": "n",
+      "range_fetches": [
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90426001-GCST90427000/GCST90426419/harmonised/GCST90426419.h.tsv.gz-meta.yaml",
+          "range": null,
+          "bytes": 1533,
+          "sha256": "15e9b526564145d438a6d5f3c2c1c395debb3337bf0548c4fad199b8958fc11d",
+          "etag": "\"5fd-62d905467e539\"",
+          "last_modified": "Fri, 07 Feb 2025 17:02:54 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90426001-GCST90427000/GCST90426419/harmonised/GCST90426419.h.tsv.gz.tbi",
+          "range": null,
+          "bytes": 1499363,
+          "sha256": "70f291e520f359722e924b8c113a489a56bd572bcef1890f9c10b041f6fd01c1",
+          "etag": "\"16e0e3-61d5c21656290\"",
+          "last_modified": "Tue, 16 Jul 2024 12:03:14 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90426001-GCST90427000/GCST90426419/harmonised/GCST90426419.h.tsv.gz",
+          "range": "bytes=0-65535",
+          "bytes": 65536,
+          "sha256": "8a7c9ae260f46a14f6bae01f9cba92effaef435b09270945a10678fd375bfedf",
+          "etag": "\"10f37fef-61d5c2132aee8\"",
+          "last_modified": "Tue, 16 Jul 2024 12:03:11 GMT"
+        },
+        {
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90426001-GCST90427000/GCST90426419/harmonised/GCST90426419.h.tsv.gz",
+          "range": "bytes=189572465-189699868",
+          "bytes": 127404,
+          "sha256": "40486e571a7e7f41f6dbb8cf951b0becf3724b2e8c86a54b1723f82305a2e62e",
+          "etag": "\"10f37fef-61d5c2132aee8\"",
+          "last_modified": "Tue, 16 Jul 2024 12:03:11 GMT"
+        }
+      ]
+    }
+  ]
+}

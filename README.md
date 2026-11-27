@@ -6,6 +6,14 @@ Explore the genetics, molecular biology and clinical trial evidence for Alzheime
 
 These analyses run from the installed release without an account or a database download.
 
+### MS4A–TREM2 replication pilot
+
+The pilot joins human genetics and the randomized INVOKE-2 result, then specifies what would change the next human microglia experiment. Replay the archived discovery result with `alzh evidence ms4a-trem2 discovery`. Run the independent regional comparison with `alzh evidence ms4a-trem2 run cohort.json`. [Research page](https://map.alzh.ai/research/cases/trem2-replication/#next-experiment) · [Protocol and cohort file formats](src/alzh/data/ms4a-pilot/protocol.md)
+
+```sh
+uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.5.0 alzh evidence ms4a-trem2 discovery
+```
+
 | New in 0.4.0 | Browser | Command |
 | --- | --- | --- |
 | Which of 120 additional trials tested clinical benefit, and what did they find? | [Search trials and read decisions](https://map.alzh.ai/research/followup/#trials) | `alzh evidence followup trials` |
