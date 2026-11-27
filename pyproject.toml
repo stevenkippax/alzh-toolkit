@@ -1,0 +1,35 @@
+[project]
+name = "alzh-toolkit"
+version = "0.1.0"
+description = "Build an open, provenance-tracked Alzheimer's disease evidence database (genetics, genes, brain cells, proteins, drugs, trials, papers) from public sources"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+  "requests>=2.32",
+  "mcp>=1.2",
+]
+keywords = ["alzheimers", "genetics", "gwas", "open-data", "bioinformatics", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Intended Audience :: Science/Research",
+]
+
+[project.urls]
+Homepage = "https://github.com/stevenkippax/alzh-toolkit"
+"Live map" = "https://map.alzh.ai"
+
+[project.scripts]
+alzh = "alzh.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alzh"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"SCHEMA.md" = "alzh/SCHEMA.md"
