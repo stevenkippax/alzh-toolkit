@@ -8,7 +8,6 @@ variants, locus-to-gene scores and molecular-QTL colocalisations.
 from __future__ import annotations
 
 import argparse
-import json
 
 from alzh.common import UNIVERSE, Part
 

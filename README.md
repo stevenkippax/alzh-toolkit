@@ -1,80 +1,103 @@
 # alzh-toolkit
 
-Build an open Alzheimer's disease evidence database from public sources, in one command per source.
+Explore the genetics, molecular biology and clinical trial evidence for Alzheimer’s disease in a reproducible SQLite database. Start with a gene, follow the evidence back to a study, or test whether a rule worked on later results. The public map uses this toolkit. [Explore map.alzh.ai](https://map.alzh.ai)
 
-It joins GWAS credible sets and loci, locus-to-gene scores, molecular-QTL colocalisation, brain cell-type expression,
-proteins and structures, drugs and clinical trials, catalogued GWAS associations and papers into one SQLite file.
-Every value keeps its source, its licence, and the SHA-256 of the HTTP response it came from.
+## Start with the published snapshot
 
-It is the data layer behind the open Alzheimer's map at **[map.alzh.ai](https://map.alzh.ai)**.
-
-## Quick start
+Python 3.12 or later and uv are required. The snapshot command retrieves the current database from the map, verifies its uncompressed SHA-256 and prints the local path. Pinning keeps that version available for offline use.
 
 ```bash
-git clone https://github.com/stevenkippax/alzh-toolkit && cd alzh-toolkit
+git clone https://github.com/stevenkippax/alzh-toolkit
+cd alzh-toolkit
 uv sync
-uv run alzh fetch opentargets --limit 5   # quick test: 5 GWAS studies
-uv run alzh fetch all                     # every source, in order
-uv run alzh build                         # merge into build/alzmap.sqlite, derive loci and search
-uv run alzh check                         # positive controls; non-zero exit if any fail
+uv run alzh snapshot latest --pin
+uv run alzh compare APP TREM2 --db latest
 ```
 
-`cache/` (HTTP responses) and `build/` (parts and the merged database) are written to `--home`, `$ALZH_HOME`, or the
-current directory. A full run needs about 3 GB of disk. The cache is reproducible public data and safe to delete.
-The GWAS Catalog step is the slowest because its API is rate-limited; the toolkit paces itself and resumes from cache.
+The release manifest records the build date, counts and database checksum. Each workbench export has its own digest so a result can be cited against a specific file. [Live build manifest](https://map.alzh.ai/api/index.json) · [Open the research workbench](https://map.alzh.ai/research/) · [Snapshot and research-data guide](docs/snapshots-and-research-data.md)
+
+## Build and run the research workbench
+
+```bash
+uv run alzh fetch all
+uv run alzh build
+uv run alzh check
+uv run alzh workbench
+uv run alzh serve --site build/workbench
+```
+
+The local site opens at `http://127.0.0.1:8790/`. The same process provides a read-only JSON API under `/v1/` and Streamable HTTP MCP at `/mcp`. For example, `curl 'http://127.0.0.1:8790/v1/compare?genes=APP,TREM2'` returns target evidence. A static web server can serve the exported workbench files on their own. The export records file hashes for its research data. Publishing the static site on Vercel makes its precomputed data available as files. Self-host `alzh serve` for live parameterized requests.
+
+`alzh sources` lists all source modules. `alzh fetch all` runs them in dependency order, starting with Open Targets. To refresh one source use, for example, `uv run alzh fetch trial_results`, then rebuild and run the checks. By default, data live under `cache/` and `build/` in the current directory. Set `ALZH_HOME` or pass `alzh --home DIRECTORY` to use another working directory. Allow several gigabytes of disk for source caches, database parts, the merged database and static exports. Runtime depends on upstream API rate limits.
+
+| Research question | Command after building |
+|---|---|
+| How do BIN1, TREM2 and SORL1 compare? | `alzh compare BIN1 TREM2 SORL1` |
+| Which brain-cell expression effects align to a reported risk allele? | `alzh molecular BIN1` |
+| How strong is the evidence for a shared signal for AD risk and CSF TREM2 at MS4A? | `alzh as-of 2026-11-27 --table regional_colocalisation --key gene_symbol --value TREM2` |
+| Which paper-table rows mention ABCA1? | `alzh tables ABCA1` |
+| What does a study report at an APOE-region position? | `alzh region GCST90704646 19:44908684-44908684` |
+| Which credible-set variants overlap predicted enhancer–gene links? | `alzh regulatory BIN1` |
+| How constrained is APP and which drug labels link to it? | `alzh safety APP` |
+| Which earlier risk regions recur in EADB? | `alzh benchmark` |
+| Do nominated microglial eQTLs enrich for positive measured reporter effects? | `alzh mpra-benchmark` |
+| Which GWAS publication events were known by a cutoff? | `alzh as-of 2025-10-22 --kind gwas` |
+| What did the simufilam trial report for its co-primary endpoints? | `alzh result NCT04994483` |
+| Which primary two-group ADAS comparisons reported a p-value of 0.05 or higher? | `alzh forecast search-results ADAS --relation at_or_above_0.05` |
+| Which supported loci lack a mapped drug for the leading candidate gene? | `alzh opportunities` |
+
+Header labels, sample sizes, outcome definitions and missing data matter to these comparisons. Study-level colocalisation measures evidence for a shared association signal under stated assumptions. A genetic association alone cannot establish target engagement or the effect of a drug. The timeline distinguishes study publication events from the earliest date supported for a particular row version. [Molecular methods](docs/molecular.md) · [Historical benchmark](docs/history-and-benchmarks.md) · [Published tables](docs/published-tables.md) · [Target safety](docs/target-safety.md)
+
+## Forecasts
+
+`alzh forecast example` exports the three-question reference slate. Each probability is fixed at 0.5 as a baseline. Researchers can seal a competing entry on the same questions, check the committed bytes and score sourced outcomes using Brier score and log loss. Registry posting dates resolve automatically when checked. Clinical endpoints require adjudication against the prespecified population, statistical criteria and evidence window. A verifiable prospective record needs an independent public timestamp before readout. The historical trial backtest scores a pattern of reported p-values. [Trial results and scoring rules](docs/trial-forecasting.md)
 
 ## What a build contains
 
-Counts from the 27 Nov 2026 build:
+Counts from the 27 November 2026 workbench snapshot.
 
 | | |
 |---|---|
 | Genes with Alzheimer's evidence (Open Targets) | 13,012 |
 | Fine-mapped GWAS signals (credible sets) | 2,059 from 307 studies |
-| Loci, well supported (2+ independent study groups) | 74, plus 469 single-study signals |
+| Loci, well supported (2+ first-author groups) | 74, plus 469 single-study signals |
 | Variants in credible sets | 26,799 |
 | QTL colocalisations | 101,326 |
 | Brain single-cell datasets / cell types | 91 / 203 |
 | Drugs and candidates / Alzheimer's trials | 568 / 4,356 |
 | GWAS Catalog studies / associations | 639 / 11,745 |
 | Papers linked to genes | 15,043 |
+| Trials with posted numerical results / statistical comparisons | 783 / 5,398 |
+| Rare-variant burden tests / lead brain-cell expression associations | 31,204 / 173,364 |
+| CSF protein assays / regional TREM2 colocalisation settings and alternative assays | 7,008 / 9 |
+| Rush brain experiments / predicted enhancer–gene overlaps with credible-set variants | 664 / 1,783 |
+| NIH Alzheimer’s Disease category awards, FY2025 | 4,256 |
 
 Table contracts are in [SCHEMA.md](SCHEMA.md).
 
-## Sources
+## Sources and provenance
 
-| Module | Source |
+| Evidence | Modules and sources |
 |---|---|
-| `opentargets` | Open Targets Platform: gene scores, GWAS credible sets, variants, locus-to-gene, QTL colocalisation |
-| `trials` | ClinicalTrials.gov, with drugs and mechanisms from ChEMBL via Open Targets |
-| `cells` | CZ CELLxGENE: brain cell-type expression and Alzheimer's vs. control effect sizes |
-| `proteins` | UniProt reviewed human proteins, with PDB structure counts |
-| `gwas_catalog` | NHGRI-EBI GWAS Catalog: Alzheimer's, family-history and biomarker studies, with per-study licences |
-| `literature` | Europe PMC papers linked to genes through Open Targets' disambiguated text mining |
+| Genetics, genes and drug mechanisms | `opentargets`, `gwas_catalog` and `trials` combine Open Targets, GWAS Catalog, ChEMBL and ClinicalTrials.gov |
+| Rare variants, cell-specific expression and CSF proteins | `molecular`, `molecular_windows` and `colocalisation` use the Holstege, SingleBrain, Fujita, Western and EADB sources for specified comparisons |
+| Brain cells, candidate enhancers and study discovery | `cells`, `encode` and `discovery` cover CELLxGENE, ENCODE and cross-archive Alzheimer’s and Parkinson’s study metadata |
+| Clinical outcomes and safety | `trial_results` exposes posted registry measurements, statistical analyses and adverse-event counts. `target_safety` links gnomAD constraint to selected FDA product labels through ChEMBL targets |
+| Proteins, publications and funding | `proteins`, `literature`, `paper_tables` and `funding` provide UniProt records, literature citations, licensed published tables and NIH RePORTER awards |
 
-`alzh fetch opentargets` must run first: it writes `build/gene_universe.tsv`, which the other modules read.
-
-## Rules the code enforces
-
-- **Open data only.** Nothing needs a login, an application or a data-use agreement.
-- **Licence first.** Each source is registered as `open` (values republished with attribution), `share-alike`
-  (CC BY-SA, kept identifiable), or `link-only` (identifiers and links only). Non-commercial and no-redistribution
-  sources are link-only: for example the Jansen 2019 and Wightman 2021 summary statistics (CC BY-NC-SA) are
-  flagged and linked, never copied.
-- **Provenance.** Every data table has a `source_id`; a part without one is refused. Every response is logged with
-  its SHA-256 in the `fetches` table.
-- **Controls.** `alzh check` reruns known biology before anything is published: APOE is the strongest locus, BIN1's
-  lead variant is rs6733839, lecanemab targets APP, TREM2 is highest in microglia, and licence flags are present.
+Source records describe the provider, release, retrieval date and reuse terms. Response receipts record their checksums. Derived rows also depend on the version of the toolkit and its stated transformations. `alzh check` tests source references, licence rules and positive controls including APOE, BIN1, lecanemab and TREM2. Preserve attribution and any share-alike requirements when redistributing data. The full snapshot references resources whose terms limit redistribution. Separate, opt-in readers support eligible non-commercial research datasets. [Data licences](DATA_LICENCES.md) · [Cross-archive discovery methods](docs/study-discovery.md)
 
 ### How loci are defined
 
 Genome-wide significant credible sets (p < 5×10⁻⁸) from overall Alzheimer's risk studies (clinical, proxy or family
 history) with at least 1,000 cases or 10,000 samples are clustered within 500 kb. Pleiotropy, polygenic-score, MTAG,
-interaction, subgroup and biomarker analyses stay in the database but do not define loci (`gwas_studies.role`). A locus is **well supported** when two or more independent study groups (grouped by first
+interaction, subgroup and biomarker analyses stay in the database but do not define loci (`gwas_studies.role`). A locus is **well supported** when two or more study groups (grouped by first
 author; FinnGen counts once) reach genome-wide significance there. One large 2025 multi-ancestry study on its own adds
 400+ unconfirmed signals, including a p = 10⁻¹¹⁶ hit at the chromosome 1 centromere, which is why one study is not enough.
 
 ## For AI agents (MCP)
+
+The map generator also packages a no-key Streamable HTTP endpoint at `/api/mcp/` for querying targets, regional colocalisation, retrospective recurrence, registry results, dated events and source provenance. [Hosted MCP and tool examples](docs/hosted-mcp.md)
 
 ```bash
 claude mcp add alzh-map -- uv run --directory /path/to/alzh-toolkit alzh mcp --db /path/to/build/alzmap.sqlite

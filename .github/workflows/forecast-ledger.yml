@@ -1,0 +1,30 @@
+name: Check published forecast slates
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * 1'
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - name: Verify commitments, resolve registry events and score
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p reports
+          for slate in src/alzh/data/forecasts/*.json; do
+            name=$(basename "$slate" .json)
+            uv run alzh forecast verify "$slate" > "reports/$name-commitment.json"
+            uv run alzh forecast resolve "$slate" "reports/$name-observations.json"
+            uv run alzh forecast score "$slate" "reports/$name-observations.json" > "reports/$name-score.json"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registry-forecast-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports

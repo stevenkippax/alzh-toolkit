@@ -69,6 +69,35 @@ def main() -> int:
     bad = q("SELECT COUNT(*) FROM sources WHERE redistribution NOT IN ('open','share-alike','link-only')")[0][0]
     check("every source has a redistribution class", bad == 0, str(bad))
 
+    from alzh.history import audit_licences
+    errors = audit_licences(db)
+    check("redistributed evidence passes row-level licence audit", not errors, str(errors))
+    tables = {r[0] for r in q("SELECT name FROM sqlite_master WHERE type='table'")}
+    controls = [
+        ("brain_eqtl", "both brain eQTL releases cover seven cell classes", """SELECT count(*)=2 AND min(n)=7 FROM
+            (SELECT source_id,count(DISTINCT cell_type) n FROM brain_eqtl GROUP BY source_id)"""),
+        ("csf_assays", "TREM2 CSF assay has a source accession", "SELECT EXISTS(SELECT 1 FROM csf_assays WHERE study_id='GCST90426419')"),
+        ("molecular_directions", "BIN1 microglial risk direction retains a matched allele", """SELECT EXISTS(SELECT 1 FROM molecular_directions
+            WHERE cell_type='microglia' AND rsid='rs6733839' AND expression_direction IN ('lower','higher'))"""),
+        ("gene_constraint", "measured APP constraint includes its transcript", """SELECT EXISTS(SELECT 1 FROM gene_constraint
+            WHERE symbol='APP' AND transcript IS NOT NULL AND lof_expected>0 AND loeuf>0)"""),
+        ("regulatory_overlaps", "every ENCODE SNV uses GRCh38 BED interval bounds", """SELECT count(*)>0 AND
+            sum(pos<=element_start OR pos>element_end)=0 FROM regulatory_overlaps"""),
+        ("trial_result_measures", "both simufilam primary endpoints are retained", """SELECT count(*)=2 FROM
+            trial_result_measures WHERE trial_id='NCT04994483' AND measure_type='PRIMARY'"""),
+        ("nih_awards", "NIH gene-title matches resolve to a project", """SELECT count(*)>0 AND count(a.appl_id)=count(*)
+            FROM nih_gene_mentions m LEFT JOIN nih_awards a USING(appl_id)"""),
+        ("regional_colocalisation", "all five regional hypotheses sum to one", """SELECT count(*)>0 AND
+            min(n_shared)>0 AND max(abs(h0+h1+h2+h3+h4-1))<1e-9 FROM regional_colocalisation"""),
+        ("paper_table_rows", "table cells retain their source table and column structure", """SELECT count(*)>0 AND
+            count(t.table_id)=count(*) AND min(json_valid(r.cells_json))=1 FROM paper_table_rows r LEFT JOIN paper_tables t USING(table_id)"""),
+        ("atlas_study_coverage", "study discovery records retain the strength of their archive links", """SELECT count(*)>0 AND
+            count(*)=sum(match_basis IN ('explicit_collection','shared_publication','no_identifier_match','unresolved_study'))
+            FROM atlas_study_coverage"""),
+    ]
+    for table, caption, query in controls:
+        if table in tables:
+            check(caption, q(query)[0][0])
     width = max(len(c[0]) for c in checks)
     for name, ok, detail in checks:
         print(f"{'PASS' if ok else 'FAIL'}  {name.ljust(width)}  {detail if not ok else ''}")

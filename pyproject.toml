@@ -1,14 +1,17 @@
 [project]
 name = "alzh-toolkit"
-version = "0.1.0"
-description = "Build an open, provenance-tracked Alzheimer's disease evidence database (genetics, genes, brain cells, proteins, drugs, trials, papers) from public sources"
+version = "0.2.0"
+description = "Rebuild, query and benchmark open Alzheimer’s research evidence across genetics, cell biology and clinical trials"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
   "requests>=2.32",
-  "mcp>=1.2",
+  "mcp>=1.12,<3",
+  "starlette>=0.39",
+  "uvicorn>=0.30",
+  "duckdb>=1.2",
 ]
 keywords = ["alzheimers", "genetics", "gwas", "open-data", "bioinformatics", "mcp"]
 classifiers = [

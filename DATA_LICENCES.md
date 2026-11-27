@@ -27,3 +27,18 @@ carries the `source_id` it came from. Check the current terms on each source's s
 - Kunkle 2019's README restricts some research uses (intelligence, education, income, addictions) and asks that IGAP
   be cited; this is recorded in `gc_studies.sumstats_licence`.
 - Cite the original sources, not only this toolkit.
+
+## Added research sources
+
+| Source | Data in the downloadable snapshot | Attribution or terms |
+|---|---|---|
+| Holstege, SingleBrain and Fujita | Exome burden estimates and top cell-type eQTL records from versioned deposits | CC BY 4.0, with deposit DOI and creators in the source record. [Holstege](https://zenodo.org/records/6818051), [SingleBrain](https://zenodo.org/records/14908182), [Fujita](https://zenodo.org/records/15860973) |
+| EADB and Western CSF | GWAS Catalog assay metadata and selected records from explicitly CC0 harmonised files | Source accession, version, terms and range receipts. [EADB](https://www.ebi.ac.uk/gwas/studies/GCST90704646), [Western](https://www.ebi.ac.uk/gwas/publications/39528825) |
+| ENCODE and the Guigó lab | Released Rush experiment annotations and SNV overlaps with predicted enhancer–gene links | Cite ENCODE, originating labs and file ENCFF352RWS. [Data use](https://www.encodeproject.org/help/faq/), [annotation](https://www.encodeproject.org/annotations/ENCSR211YDO/) |
+| ClinicalTrials.gov | Posted outcome definitions, arm measurements, statistical comparisons and adverse-event denominators | Attribute the registry and original submitter. [Registry terms](https://clinicaltrials.gov/about-site/terms-conditions) |
+| gnomAD / openFDA | Representative-transcript constraint and selected product-label metadata | Attribute the gnomAD release and original product label. [gnomAD terms](https://gnomad.broadinstitute.org/terms), [openFDA terms](https://open.fda.gov/terms/) |
+| NIH RePORTER | Public awards in RCDC category 40, titles, fiscal year and NIH project links | Cite NIH RePORTER. Gene symbols in titles are toolkit-generated annotations. [RePORTER API](https://api.reporter.nih.gov/) |
+
+The research-only commands retain PGC-ALZ or CNCR terms and attribution in their outputs. Their values live outside the redistributable build. The audit checks row source classes in the assembled database. Provider-specific fetchers also check the terms of individual datasets before including their values.
+
+The publication-table importer checks a CC BY 4.0 permission in each article’s JATS metadata and keeps author names, citations, table headers, spans and footnotes. The discovery importer uses study metadata and repository accessions from scBaseCount, ENA, Europe PMC and CELLxGENE. The regional colocalisation stores study accessions, the queried window, shared SNP counts, model assumptions and all five posterior probabilities. [Study discovery](docs/study-discovery.md) · [Published table sources](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9005347/fullTextXML)

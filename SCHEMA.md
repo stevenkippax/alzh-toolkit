@@ -74,3 +74,24 @@ genetic, drug or locus-to-gene evidence; tier 2 = all other associated genes.
 - `papers(pmid PK, title, journal, year, pub_date, first_author, doi, is_open_access, cited_by, source_id)`
 - `gene_papers(gene_id, pmid, rank, source_id)`
 - `gene_paper_counts(gene_id, n_ad_papers, n_ad_papers_5y, query, source_id)`
+
+## Research evidence and public time
+
+Each data row has a conservative `known_from` date. `date_basis` (or the source’s date-basis field) explains whether the date represents a published observation, source revision, or a toolkit observation. The public event index stores separate, narrower historical claims.
+
+| Tables | What a row means |
+|---|---|
+| `evidence_events`, `research_resources` | A dated public event, or a curator-written source and its access conditions |
+| `exome_burden`, `brain_eqtl` | A published burden mask per gene, or a cell/fine-feature lead eQTL in its source’s units |
+| `csf_assays`, `csf_assay_targets` | One aptamer study accession, or an unambiguous reviewed protein-name match |
+| `risk_window_stats`, `csf_protein_qtl`, `molecular_directions` | Measured harmonised GWAS rows, measured CSF rows, or an allele-matched risk and expression association |
+| `encode_experiments`, `regulatory_overlaps` | Released Rush experiments, or a credible-set SNV inside a GRCh38 predicted enhancer linked to a gene |
+| `trial_result_records`, `trial_result_measures` | One submitted result revision, or an outcome with original groups, units and time frame |
+| `trial_result_values`, `trial_result_analyses` | One reported stratum–arm measurement, or a statistical comparison in an outcome |
+| `trial_safety_groups`, `trial_safety_events` | Adverse-event arm denominators, or an event–arm record |
+| `gene_constraint`, `drug_label_safety` | One selected gnomAD transcript per gene, or an identified US product label |
+| `nih_awards`, `nih_gene_mentions` | One fiscal-year award application, or one explicit symbol matched in its title |
+
+Missing, zero and unavailable counts have distinct meanings. A locus may contain multiple candidate genes. The workbench’s target-gap table uses the single highest-ranked one. A grant title match is a discovery aid. It does not allocate spending to a gene or establish what a project studied. Use schema inspection or `PRAGMA table_info(table_name)` for every column, type and key in the actual database.
+
+`regional_colocalisation` contains one row per regional model setting with the five hypothesis probabilities, priors, source coverage, diagnostics and date. `atlas_collections` and `atlas_study_coverage` retain disease-scoped catalogue records and accession-match basis. `paper_tables` retains the original attributed table markup. `paper_table_rows` keeps headers, original cell positions, spans, inherited labels and footnotes through its parent table.

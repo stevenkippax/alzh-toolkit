@@ -1,0 +1,164 @@
+{
+  "assays": {
+    "iMGL": {
+      "source": "https://raw.githubusercontent.com/RajLabMSSM/AD_MPRA/01240c70306f4ded8eae4e3c36689ac6437d4923/finemapping_full_results/MPRA_full_results/iMGL_MPRA_AllelicActivity.tsv.gz",
+      "sha256": "cdb19f0c9649d725f4363661aaa04559f02f26c0404f00686038d6f12503c58b",
+      "measured_active_snvs": 9156,
+      "omitted": {
+        "not_marked_active": 2009
+      },
+      "positive": 2003,
+      "nominations": {
+        "microglia": {
+          "nominated": 8325,
+          "assayed_nominees": 156,
+          "positive_nominees": 29,
+          "assayed_others": 9000,
+          "positive_others": 1974,
+          "nominee_positive_fraction": 0.1858974358974359,
+          "other_positive_fraction": 0.21933333333333332,
+          "rate_ratio": 0.8475566986205285,
+          "leave_one_chromosome_out_rate_ratio": [
+            0.8054602326217013,
+            0.9257812500000001
+          ]
+        },
+        "astrocyte": {
+          "nominated": 10149,
+          "assayed_nominees": 60,
+          "positive_nominees": 13,
+          "assayed_others": 9096,
+          "positive_others": 1990,
+          "nominee_positive_fraction": 0.21666666666666667,
+          "other_positive_fraction": 0.21877748460861918,
+          "rate_ratio": 0.9903517587939699,
+          "leave_one_chromosome_out_rate_ratio": [
+            0.8668567706958159,
+            1.1034057499161387
+          ]
+        }
+      }
+    },
+    "HMC3": {
+      "source": "https://raw.githubusercontent.com/RajLabMSSM/AD_MPRA/01240c70306f4ded8eae4e3c36689ac6437d4923/finemapping_full_results/MPRA_full_results/HMC3_MPRA_AllelicActivity.tsv.gz",
+      "sha256": "d59aec0eb12801ba889439abf664a162e0e56de1c1bca78eaf1b43b088742c80",
+      "measured_active_snvs": 3786,
+      "omitted": {
+        "not_marked_active": 7380,
+        "unidentified_or_non_snv": 263
+      },
+      "positive": 1177,
+      "nominations": {
+        "microglia": {
+          "nominated": 8325,
+          "assayed_nominees": 99,
+          "positive_nominees": 36,
+          "assayed_others": 3687,
+          "positive_others": 1141,
+          "nominee_positive_fraction": 0.36363636363636365,
+          "other_positive_fraction": 0.3094656902630865,
+          "rate_ratio": 1.175045813082623,
+          "leave_one_chromosome_out_rate_ratio": [
+            1.1202550865472214,
+            1.2601820020222447
+          ]
+        },
+        "astrocyte": {
+          "nominated": 10149,
+          "assayed_nominees": 35,
+          "positive_nominees": 8,
+          "assayed_others": 3751,
+          "positive_others": 1169,
+          "nominee_positive_fraction": 0.22857142857142856,
+          "other_positive_fraction": 0.3116502266062383,
+          "rate_ratio": 0.7334229500183307,
+          "leave_one_chromosome_out_rate_ratio": [
+            0.5587364899639733,
+            0.8519794499848897
+          ]
+        }
+      }
+    }
+  },
+  "common_active_panel": {
+    "n": 2728,
+    "assays": {
+      "iMGL": {
+        "microglia": {
+          "nominated": 8325,
+          "assayed_nominees": 60,
+          "positive_nominees": 16,
+          "assayed_others": 2668,
+          "positive_others": 591,
+          "nominee_positive_fraction": 0.26666666666666666,
+          "other_positive_fraction": 0.22151424287856072,
+          "rate_ratio": 1.2038353073886068,
+          "leave_one_chromosome_out_rate_ratio": [
+            1.1091964787413373,
+            1.3074534161490683
+          ]
+        },
+        "astrocyte": {
+          "nominated": 10149,
+          "assayed_nominees": 22,
+          "positive_nominees": 5,
+          "assayed_others": 2706,
+          "positive_others": 602,
+          "nominee_positive_fraction": 0.22727272727272727,
+          "other_positive_fraction": 0.22246858832224686,
+          "rate_ratio": 1.021594684385382,
+          "leave_one_chromosome_out_rate_ratio": [
+            0.8649105032083755,
+            1.1876670660890405
+          ]
+        }
+      },
+      "HMC3": {
+        "microglia": {
+          "nominated": 8325,
+          "assayed_nominees": 60,
+          "positive_nominees": 23,
+          "assayed_others": 2668,
+          "positive_others": 866,
+          "nominee_positive_fraction": 0.38333333333333336,
+          "other_positive_fraction": 0.32458770614692656,
+          "rate_ratio": 1.1809853733641262,
+          "leave_one_chromosome_out_rate_ratio": [
+            1.1009763617677288,
+            1.305273604908197
+          ]
+        },
+        "astrocyte": {
+          "nominated": 10149,
+          "assayed_nominees": 22,
+          "positive_nominees": 5,
+          "assayed_others": 2706,
+          "positive_others": 884,
+          "nominee_positive_fraction": 0.22727272727272727,
+          "other_positive_fraction": 0.3266814486326681,
+          "rate_ratio": 0.6957013574660633,
+          "leave_one_chromosome_out_rate_ratio": [
+            0.4883584425748385,
+            0.8121651433974156
+          ]
+        }
+      }
+    }
+  },
+  "predictor_sha256": "6e115a9a2a7b69bfa106b2b36c044d6e872ab079a19927c7f5d6c46872a6a446",
+  "predictor_fingerprint_method": "SHA-256 of sorted cell, rsID, chromosome, GRCh38 position and sorted alleles, tab-separated with LF.",
+  "report_version": 1,
+  "report_rights": "alzh-toolkit aggregate calculations. The report contains original counts, comparison statistics and citations. The upstream GitHub repository specifies no general redistribution licence for its files.",
+  "provenance": {
+    "outcome_authors": "Chia-Yi Lee, Ashvin Ravi and colleagues",
+    "outcome_revision": "01240c70306f4ded8eae4e3c36689ac6437d4923",
+    "predictor_release": "10.5281/zenodo.14908182",
+    "predictor_licence": "CC BY 4.0"
+  },
+  "outcome": "Source-marked active reporter SNP with allelic FDR below 0.05.",
+  "selection": "Unique SingleBrain lead rsID, chromosome, position and unordered SNP allele pair, q <= 0.05.",
+  "design": "Retrospective, external reporter endpoint. No training or threshold optimisation. The selected assay library includes microglial QTL and AD genetics candidates. Participating research teams overlap.",
+  "interpretation": "Rates apply to identified active reporter SNPs. Other variants were not selected by this lead-eQTL rule. Assay context, linkage and selection affect results. This exercise does not test disease causality or therapeutic target choice.",
+  "study": "https://doi.org/10.1101/2025.10.13.25337902",
+  "predictor_source": "https://doi.org/10.5281/zenodo.14908182"
+}

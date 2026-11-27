@@ -1,0 +1,54 @@
+{
+  "sha256": "9f8172817cb07f63e891f5eae37416ef5811ff38e33e70011af4a8c2d1dcfa92",
+  "slate": {
+    "cutoff": "2026-11-27",
+    "forecaster": "Neutral reference",
+    "format": "alzh-slate/v1",
+    "method": "Fixed probability 0.5 for every binary question. A comparison baseline with no claim to clinical predictive skill.",
+    "probabilities": {
+      "duet-ad-6m": 0.5,
+      "trailrunner-registry": 0.5,
+      "trontier1-cdrsb": 0.5
+    },
+    "questions": [
+      {
+        "deadline": "2027-12-31",
+        "id": "duet-ad-6m",
+        "kind": "adjudicated_endpoint",
+        "question": "Will buntanetap meet both six-month clinical co-primary endpoints in DUET-AD?",
+        "resolution_rule": "Score 1 if the primary six-month comparison of 30 mg buntanetap versus placebo favors buntanetap on both ADAS-Cog13 (less worsening) and ADCS-iADL (better preserved function) and both meet the prespecified statistical success criteria in the primary analysis population. Score 0 if the primary analysis explicitly fails either criterion. Accept the first conclusive registry result, primary publication, or dated sponsor release documenting both endpoint outcomes or explicit failure of either. Subgroups and 18-month outcomes do not resolve this question. If evidence remains inconclusive through the deadline, record void.",
+        "sources": [
+          "https://clinicaltrials.gov/study/NCT06709014",
+          "https://www.annovisbio.com/alzheimers-disease",
+          "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930x10q.htm"
+        ],
+        "trial_id": "NCT06709014"
+      },
+      {
+        "deadline": "2027-05-31",
+        "id": "trailrunner-registry",
+        "kind": "registry_results_by",
+        "question": "Will TRAILRUNNER-ALZ 1 have a first public registry results posting by 31 May 2027?",
+        "resolution_rule": "Score 1 if the ClinicalTrials.gov resultsFirstPostDateStruct date is on or before 2027-05-31. Score 0 once the registry release date is later and no qualifying date exists. This question measures reporting, independently of what the results show.",
+        "sources": [
+          "https://clinicaltrials.gov/study/NCT05463731",
+          "https://trials.lilly.com/en-US/trial/351135"
+        ],
+        "trial_id": "NCT05463731"
+      },
+      {
+        "deadline": "2029-06-30",
+        "id": "trontier1-cdrsb",
+        "kind": "adjudicated_endpoint",
+        "question": "Will trontinemab meet TRONTIER 1’s week-72 CDR-SB primary endpoint?",
+        "resolution_rule": "Score 1 for a prespecified primary analysis reporting significantly less CDR-SB worsening from baseline to week 72 with trontinemab versus placebo in the primary analysis population. Score 0 for explicit failure of this primary test. Accept the first conclusive registry result, primary publication or dated sponsor release specific to TRONTIER 1. Pooled results, TRONTIER 2 alone and amyloid biomarker changes do not qualify. If evidence remains inconclusive through the deadline, record void.",
+        "sources": [
+          "https://clinicaltrials.gov/study/NCT07169578",
+          "https://www.roche.com/investors/updates/inv-update-2025-07-28"
+        ],
+        "trial_id": "NCT07169578"
+      }
+    ],
+    "slate_id": "ad-trial-watch-2026-11-27"
+  }
+}

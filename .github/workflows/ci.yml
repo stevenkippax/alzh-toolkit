@@ -12,6 +12,7 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: uv sync
       - run: uv run python -m compileall -q src
+      - run: uv run python -m unittest discover -s tests
       - run: uv run alzh --version
       - run: uv run alzh sources
       - name: Import every module

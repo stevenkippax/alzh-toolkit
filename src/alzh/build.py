@@ -18,6 +18,7 @@ import math
 import os
 import re
 import sqlite3
+import tempfile
 from collections import defaultdict
 
 from alzh.common import PARTS, ROOT, now_iso
@@ -291,14 +292,22 @@ def derive(db: sqlite3.Connection) -> None:
 
 
 def main() -> None:
-    tmp = OUT.with_suffix(".building.sqlite")
-    if tmp.exists():
-        tmp.unlink()
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=OUT.parent, prefix=".alzh-", suffix=".building.sqlite", delete=False) as f:
+        tmp = type(OUT)(f.name)
     db = sqlite3.connect(tmp)
     db.execute("PRAGMA journal_mode=OFF")
     merged = merge(db)
     derive(db)
     db.execute("INSERT INTO build_info VALUES ('parts', ?)", (json.dumps(merged),))
+    from alzh.molecular import derive_molecular
+    if "molecular" in merged:
+        derive_molecular(db)
+    from alzh.history import install_history, audit_licences
+    install_history(db)
+    errors = audit_licences(db)
+    if errors:
+        raise ValueError("Evidence licence audit failed: " + "; ".join(map(str, errors)))
     db.commit()
     counts = {t: db.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
               for (t,) in db.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'search%'")}

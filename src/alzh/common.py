@@ -28,6 +28,7 @@ import os
 import pathlib
 import sqlite3
 import time
+import tempfile
 from typing import Any, Iterable
 
 import requests
@@ -38,7 +39,7 @@ CACHE = ROOT / "cache" / "http"
 PARTS = ROOT / "build" / "parts"
 UNIVERSE = ROOT / "build" / "gene_universe.tsv"
 
-USER_AGENT = "alzh-toolkit/0.1 (open Alzheimer's research toolkit; +https://github.com/stevenkippax/alzh-toolkit)"
+USER_AGENT = "alzh-toolkit/0.2 (open Alzheimer's research toolkit; +https://github.com/stevenkippax/alzh-toolkit)"
 REDISTRIBUTION = {"open", "share-alike", "link-only"}
 
 _session = requests.Session()
@@ -66,7 +67,9 @@ def http(method: str, url: str, *, params: Any = None, json_body: Any = None, he
         meta = json.loads(meta_path.read_text())
         age_days = (time.time() - meta.get("fetched_epoch", 0)) / 86400
         if age_days < cache_days:
-            return path.read_bytes(), meta | {"from_cache": True}
+            cached = path.read_bytes()
+            if hashlib.sha256(cached).hexdigest() == meta.get("body_sha256"):
+                return cached, meta | {"from_cache": True}
     last_err: Exception | None = None
     for attempt in range(retries):
         try:
@@ -88,10 +91,10 @@ def http(method: str, url: str, *, params: Any = None, json_body: Any = None, he
                 "status": r.status_code,
             }
             path.parent.mkdir(parents=True, exist_ok=True)
-            tmp = path.with_suffix(".part")
-            tmp.write_bytes(body)
-            os.replace(tmp, path)
-            meta_path.write_text(json.dumps(meta, default=str))
+            for dest, content in ((path, body), (meta_path, json.dumps(meta, default=str).encode())):
+                with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+                    tmp.write(content)
+                os.replace(tmp.name, dest)
             if pause:
                 time.sleep(pause)
             return body, meta | {"from_cache": False}
@@ -110,9 +113,8 @@ class Part:
         PARTS.mkdir(parents=True, exist_ok=True)
         self.name = name
         self.path = PARTS / f"{name}.sqlite"
-        self.tmp_path = PARTS / f"{name}.building.sqlite"
-        if self.tmp_path.exists():
-            self.tmp_path.unlink()
+        with tempfile.NamedTemporaryFile(dir=PARTS, prefix=f"{name}.", suffix=".building.sqlite", delete=False) as tmp:
+            self.tmp_path = pathlib.Path(tmp.name)
         self.db = sqlite3.connect(self.tmp_path)
         self.db.execute("PRAGMA journal_mode=OFF")
         self.db.execute("PRAGMA synchronous=OFF")

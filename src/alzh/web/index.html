@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='21' font-size='24' fill='%23204f42'%3E✳%3C/text%3E%3C/svg%3E"
+    />
+    <title>Research workbench · alzh.ai</title>
+    <link rel="stylesheet" href="workbench.css" />
+    <script defer src="workbench.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <a class="brand" id="map-link" href="https://map.alzh.ai/"
+          ><b aria-hidden="true">✳</b> alzh.ai <span>map</span></a
+        ><a href="https://github.com/stevenkippax/alzh-toolkit"
+          >Open-source toolkit ↗</a
+        >
+      </div>
+    </header>
+    <main class="shell">
+      <div class="mast">
+        <div>
+          <h1>Research workbench</h1>
+          <p>
+            Follow an Alzheimer’s signal from a variant to a target, a brain
+            experiment, or a clinical endpoint.
+          </p>
+        </div>
+        <a class="build" href="data/manifest.json" id="build"
+          >Build manifest ↗</a
+        >
+      </div>
+      <nav id="views" aria-label="Research workflows"></nav>
+      <section id="panel" aria-live="polite"><p>Loading evidence…</p></section>
+      <noscript
+        >Enable JavaScript to filter and compare records, or
+        <a href="data/manifest.json">download the data</a>.</noscript
+      >
+    </main>
+    <footer class="shell">
+      <p>
+        alzh.ai is an open-source Alzheimer’s research project. Cite the
+        underlying studies and the snapshot you used.
+      </p>
+      <a href="data/sources.json">Source licences</a> ·
+      <a href="data/manifest.json">File checksums</a>
+    </footer>
+  </body>
+</html>
