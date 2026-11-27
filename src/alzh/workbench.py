@@ -174,6 +174,9 @@ def export(db, out, map_base="https://map.alzh.ai/"):
         write("trial-backtest.json", endpoint_benchmark(db, "2020-12-31"))
     else:
         write("trial-backtest.json", None)
+    from alzh import case_pages
+
+    case_pages.render(out, write, files)
     manifest = {
         "schema_version": 1,
         "built_at": info.get("built_at"),
@@ -194,6 +197,8 @@ def export(db, out, map_base="https://map.alzh.ai/"):
     for asset in WEB.iterdir():
         if asset.is_file():
             shutil.copy(asset, out / asset.name)
+    index = out / "index.html"
+    index.write_text(index.read_text().replace("<!-- research questions -->", case_pages.overview()))
     return manifest
 
 

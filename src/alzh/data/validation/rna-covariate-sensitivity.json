@@ -1,0 +1,18 @@
+{
+  "study": "GSE309036",
+  "mirna": "hsa-miR-132-3p",
+  "n": 19,
+  "female_AD": 7,
+  "female_control": 1,
+  "adjusted_mean_difference": -0.8638226380731978,
+  "hc3_se": 0.6695154541742169,
+  "df": 14,
+  "ci95": [
+    -2.299790471540714,
+    0.5721451953943181
+  ],
+  "p": 0.2178780014511547,
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12910096.1/PMC12910096.1.xml",
+  "source_sha256": "af17675f1359ed79d26e45d2b074e769e67a988164913cdaade5b342cd4e7c64",
+  "method": "Exploratory linear regression of donor log2 canonical CPM on AD status, age, recorded sex and RIN. HC3 standard errors and t intervals with n minus p degrees of freedom. Group overlap is limited. Prefrontal covariates were unavailable at matched donor level."
+}

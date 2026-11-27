@@ -67,6 +67,12 @@ def make_app(db_path, site=None, host="127.0.0.1"):
             return fn(db, *args, **kwargs)
 
     @server.tool()
+    def research_case(case: str) -> dict:
+        """Read a replicated cohort finding, clinical benchmark or RNA case (trem2, clinical, rna)."""
+        from alzh.evidence import case_record
+        return case_record(case)
+
+    @server.tool()
     def dated_evidence(
         as_of_date: str,
         query: str = "",

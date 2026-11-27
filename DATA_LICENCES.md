@@ -42,3 +42,11 @@ carries the `source_id` it came from. Check the current terms on each source's s
 The research-only commands retain PGC-ALZ or CNCR terms and attribution in their outputs. Their values live outside the redistributable build. The audit checks row source classes in the assembled database. Provider-specific fetchers also check the terms of individual datasets before including their values.
 
 The publication-table importer checks a CC BY 4.0 permission in each article’s JATS metadata and keeps author names, citations, table headers, spans and footnotes. The discovery importer uses study metadata and repository accessions from scBaseCount, ENA, Europe PMC and CELLxGENE. The regional colocalisation stores study accessions, the queried window, shared SNP counts, model assumptions and all five posterior probabilities. [Study discovery](docs/study-discovery.md) · [Published table sources](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9005347/fullTextXML)
+
+## Evidence releases
+
+The 0.3.0 evidence packets are distributed separately from the core SQLite snapshot. Source studies retain their own terms. The project's arithmetic, trial adjudications, read counts and comparison tables may be reused under CC BY 4.0 with attribution to alzh.ai and the named underlying studies.
+
+- CSF TREM2. The Gothenburg estimates are factual entries transcribed from Deming et al., Figure 2A. The article and figure are linked at source. Vanderbilt and BioFINDER publish their tables under CC BY 4.0. Their case records include effect alleles, table locators, source URLs and checksums. Western and EADB statistics use the GWAS Catalog releases listed in the case.
+- Clinical efficacy. Curated binary decisions and original explanatory notes cite the primary study publication for each trial. NCT identifiers and registry facts link to ClinicalTrials.gov. Publishers retain rights to their articles.
+- Small RNA. ENA and GEO provide the public reads for GSE309036 and GSE153284. The source papers and deposited files retain their original terms. The reference is the human mature subset of miRBase 23.1 (September 2026), converted from RNA to DNA alphabet and sorted by feature name. The full mature.fa had SHA-256 `52d69eeb3c23c5ed0f66c8c9f24e1ad2cd94cc34e72e4fc376c0dd438d2779ff`. [miRBase public-domain terms](https://www.mirbase.org/download/LICENSE)

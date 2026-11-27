@@ -32,7 +32,7 @@ try {
     try {
       await client.connect(new StreamableHTTPClientTransport(endpoint));
       const listed = (await client.listTools()).tools.map(t => t.name);
-      assert.deepEqual(listed.sort(), ['compare_targets','dated_evidence','locus_benchmark','regional_colocalisation','snapshot_provenance','trial_primary_results']);
+      assert.deepEqual(listed.sort(), ['compare_targets','dated_evidence','locus_benchmark','regional_colocalisation','research_case','snapshot_provenance','trial_primary_results']);
       const call = async (name, args) => {
         const result = await client.callTool({name, arguments: args});
         assert.ok(!result.isError, JSON.stringify(result.content));
@@ -60,12 +60,15 @@ try {
       const source = await call('snapshot_provenance', {source_id: 'ctgov_results'});
       assert.equal(source.sources.items[0].source_id, 'ctgov_results');
       assert.match(source.manifest_sha256, /^[0-9a-f]{64}$/);
+      const evidence = await call('research_case', {case:'trem2'});
+      assert.match(evidence.finding, /Gothenburg/);
+      assert.match(evidence.tsv, /trem2\.tsv$/);
       const earlier = await call('dated_evidence', {as_of: '2020-01-01', kind: 'paper', limit: 2});
       assert.equal(earlier.items.length, 2);
       assert.equal(earlier.next_offset, 2);
       assert.ok(earlier.items.every(r => r.known_from <= '2020-01-01' && r.kind === 'paper'));
       assert.ok((await client.callTool({name:'trial_primary_results',arguments:{nct_id:'../../manifest'}})).isError);
-      console.log(`${typeof mode === 'string' ? mode : mode.pin}: 6 tools, real snapshot, missing and invalid inputs passed`);
+      console.log(`${typeof mode === 'string' ? mode : mode.pin}: 7 tools, real snapshot, missing and invalid inputs passed`);
     } finally { await client.close(); }
   }
   const get = await fetch(endpoint);

@@ -1,0 +1,634 @@
+[
+  {
+    "trial": "NCT00099242",
+    "drug": "Rivastigmine",
+    "mechanism": "Cholinesterase inhibitor",
+    "outcome": 1,
+    "clinical_endpoint": "ADAS-Cog and ADCS-CGIC",
+    "reason": "The target patch dose improved both primary measures over placebo.",
+    "registered": "2004-12-10",
+    "completion": "2006-01",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Efficacy and Safety of the Rivastigmine Transdermal Patch in Patients With Probable Alzheimer's Disease",
+    "pmid": "17380489",
+    "publication": "2007-05-31",
+    "source": "https://doi.org/10.1002/gps.1788",
+    "paper": "A six-month double-blind, randomized, placebo-controlled study of a transdermal patch in Alzheimer's disease--rivastigmine patch versus capsule."
+  },
+  {
+    "trial": "NCT00105547",
+    "drug": "Tarenflurbil",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL",
+    "reason": "The secretase modulator missed both primary endpoints.",
+    "registered": "2005-03-16",
+    "completion": "2008-05",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Efficacy Study of MPC-7869 to Treat Patients With Alzheimer's",
+    "pmid": "20009055",
+    "publication": "2009-12-16",
+    "source": "https://doi.org/10.1001/jama.2009.1866",
+    "paper": "Effect of tarenflurbil on cognitive decline and activities of daily living in patients with mild Alzheimer disease: a randomized controlled trial."
+  },
+  {
+    "trial": "NCT00216593",
+    "drug": "Galantamine",
+    "mechanism": "Cholinesterase inhibitor",
+    "outcome": 0,
+    "clinical_endpoint": "SIB and MDS-ADL",
+    "reason": "Cognition improved but the co-primary daily-living endpoint missed.",
+    "registered": "2005-09-22",
+    "completion": "2007-09",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Treatment of Severe Alzheimer's Disease: Evaluation of Efficacy and Safety of Galantamine Hydrobromide in a Controlled Study",
+    "pmid": "19042161",
+    "publication": "2008-11-29",
+    "source": "https://doi.org/10.1016/S1474-4422(08)70261-8",
+    "paper": "Safety and efficacy of galantamine (Reminyl) in severe Alzheimer's disease (the SERAD study): a randomised, placebo-controlled, double-blind trial."
+  },
+  {
+    "trial": "NCT00322153",
+    "drug": "Memantine",
+    "mechanism": "NMDA antagonist",
+    "outcome": 1,
+    "clinical_endpoint": "SIB and CIBIC+",
+    "reason": "The 28 mg extended-release arm improved both primary measures.",
+    "registered": "2006-05-05",
+    "completion": "2007-10",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Study of the Safety and Efficacy of Memantine in Moderate to Severe Alzheimer's Disease",
+    "pmid": "23733403",
+    "publication": "2013-06-30",
+    "source": "https://doi.org/10.1007/s40263-013-0077-7",
+    "paper": "The safety, tolerability, and efficacy of once-daily memantine (28 mg): a multinational, randomized, double-blind, placebo-controlled trial in patients with moderate-to-severe Alzheimer's disease taking cholinesterase inhibitors."
+  },
+  {
+    "trial": "NCT00423085",
+    "drug": "Rivastigmine",
+    "mechanism": "Cholinesterase inhibitor",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-J cog and CIBIC plus-J",
+    "reason": "The cognitive score improved. The prespecified global co-primary measure missed.",
+    "registered": "2007-01-17",
+    "completion": "2009-03",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Efficacy and Safety of Rivastigmine Transdermal Patch in Patients With Mild to Moderate Alzheimer's Disease",
+    "pmid": "22163242",
+    "publication": "2011-01-31",
+    "source": "https://doi.org/10.1159/000328929",
+    "paper": "A 24-week, randomized, double-blind, placebo-controlled study to evaluate the efficacy, safety and tolerability of the rivastigmine patch in Japanese patients with Alzheimer's disease."
+  },
+  {
+    "trial": "NCT00428090",
+    "drug": "Rosiglitazone",
+    "mechanism": "Metabolic",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and CIBIC+",
+    "reason": "The prespecified comparisons missed. The open-label extension is excluded.",
+    "registered": "2007-01-29",
+    "completion": "2008-09-01",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Rosiglitazone (Extended Release Tablets) As Monotherapy In Subjects With Mild To Moderate Alzheimer's Disease",
+    "pmid": "20733306",
+    "publication": "2010-08-21",
+    "source": "https://doi.org/10.1159/000318845",
+    "paper": "Rosiglitazone monotherapy in mild-to-moderate Alzheimer's disease: results from a randomized, double-blind, placebo-controlled phase III study."
+  },
+  {
+    "trial": "NCT00574132",
+    "drug": "Bapineuzumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11 and Disability Assessment for Dementia",
+    "reason": "Neither carrier nor noncarrier trial demonstrated clinical benefit.",
+    "registered": "2007-12-17",
+    "completion": "2012-06",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Non-Carrier)",
+    "pmid": "24450891",
+    "publication": "2014-01-23",
+    "source": "https://doi.org/10.1056/NEJMoa1304839",
+    "paper": "Two phase 3 trials of bapineuzumab in mild-to-moderate Alzheimer's disease."
+  },
+  {
+    "trial": "NCT00575055",
+    "drug": "Bapineuzumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11 and Disability Assessment for Dementia",
+    "reason": "Neither carrier nor noncarrier trial demonstrated clinical benefit.",
+    "registered": "2007-12-17",
+    "completion": "2012-04",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Carrier)",
+    "pmid": "24450891",
+    "publication": "2014-01-23",
+    "source": "https://doi.org/10.1056/NEJMoa1304839",
+    "paper": "Two phase 3 trials of bapineuzumab in mild-to-moderate Alzheimer's disease."
+  },
+  {
+    "trial": "NCT00594568",
+    "drug": "Semagacestat",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11 and ADCS-ADL",
+    "reason": "No clinical benefit. The higher dose worsened functional outcomes.",
+    "registered": "2008-01-15",
+    "completion": "2011-05",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Effect of LY450139 on the Long Term Progression of Alzheimer's Disease",
+    "pmid": "23883379",
+    "publication": "2013-07-25",
+    "source": "https://doi.org/10.1056/NEJMoa1210951",
+    "paper": "A phase 3 trial of semagacestat for treatment of Alzheimer's disease."
+  },
+  {
+    "trial": "NCT00667810",
+    "drug": "Bapineuzumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11 and Disability Assessment for Dementia",
+    "reason": "The global sister studies found no benefit on clinical endpoints after premature termination.",
+    "registered": "2008-04-28",
+    "completion": "2012-10",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Study Evaluating The Efficacy And Safety Of Bapineuzumab In Alzheimer Disease Patients",
+    "pmid": "27176461",
+    "publication": "2016-05-12",
+    "source": "https://doi.org/10.1186/s13195-016-0189-7",
+    "paper": "Bapineuzumab for mild to moderate Alzheimer's disease in two global, randomized, phase 3 trials."
+  },
+  {
+    "trial": "NCT00676143",
+    "drug": "Bapineuzumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11 and Disability Assessment for Dementia",
+    "reason": "The global sister studies found no benefit on clinical endpoints after premature termination.",
+    "registered": "2008-05-12",
+    "completion": "2012-10",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Study Evaluating the Safety and Efficacy of Bapineuzumab in Alzheimer Disease Patients",
+    "pmid": "27176461",
+    "publication": "2016-05-12",
+    "source": "https://doi.org/10.1186/s13195-016-0189-7",
+    "paper": "Bapineuzumab for mild to moderate Alzheimer's disease in two global, randomized, phase 3 trials."
+  },
+  {
+    "trial": "NCT00818662",
+    "drug": "Intravenous immunoglobulin",
+    "mechanism": "Other",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL",
+    "reason": "Neither immune-globulin dose improved the co-primary measures.",
+    "registered": "2009-01-08",
+    "completion": "2012-12-10",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Phase 3 Study Evaluating Safety and Effectiveness of Immune Globulin Intravenous (IGIV 10%) for the Treatment of Mild-to-Moderate Alzheimer´s Disease",
+    "pmid": "28381506",
+    "publication": "2017-04-05",
+    "source": "https://doi.org/10.1212/WNL.0000000000003904",
+    "paper": "A phase 3 trial of IV immunoglobulin for Alzheimer disease."
+  },
+  {
+    "trial": "NCT00904683",
+    "drug": "Solanezumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL (EXPEDITION 1); cognition in mild AD (EXPEDITION 2)",
+    "reason": "The two trials missed their respective primary hypotheses.",
+    "registered": "2009-05-20",
+    "completion": "2012-06",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Effect of LY2062430 on the Progression of Alzheimer's Disease",
+    "pmid": "24450890",
+    "publication": "2014-01-23",
+    "source": "https://doi.org/10.1056/NEJMoa1312889",
+    "paper": "Phase 3 trials of solanezumab for mild-to-moderate Alzheimer's disease."
+  },
+  {
+    "trial": "NCT00905372",
+    "drug": "Solanezumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL (EXPEDITION 1); cognition in mild AD (EXPEDITION 2)",
+    "reason": "The two trials missed their respective primary hypotheses.",
+    "registered": "2009-05-20",
+    "completion": "2012-04",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Effect of LY2062430 on the Progression of Alzheimer's Disease",
+    "pmid": "24450890",
+    "publication": "2014-01-23",
+    "source": "https://doi.org/10.1056/NEJMoa1312889",
+    "paper": "Phase 3 trials of solanezumab for mild-to-moderate Alzheimer's disease."
+  },
+  {
+    "trial": "NCT01739348",
+    "drug": "Verubecestat",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL",
+    "reason": "Cognition and function did not improve versus placebo.",
+    "registered": "2012-12-03",
+    "completion": "2017-04-14",
+    "phase": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "registry_title": "An Efficacy and Safety Trial of Verubecestat (MK-8931) in Mild to Moderate Alzheimer's Disease (P07738)",
+    "pmid": "29719179",
+    "publication": "2018-05-03",
+    "source": "https://doi.org/10.1056/NEJMoa1706441",
+    "paper": "Randomized Trial of Verubecestat for Mild-to-Moderate Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT01900665",
+    "drug": "Solanezumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog14",
+    "reason": "The primary cognition endpoint missed.",
+    "registered": "2013-07-16",
+    "completion": "2016-10",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo",
+    "pmid": "29365294",
+    "publication": "2018-01-25",
+    "source": "https://doi.org/10.1056/NEJMoa1705971",
+    "paper": "Trial of Solanezumab for Mild Dementia Due to Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT01953601",
+    "drug": "Verubecestat",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Prodromal trial failed the clinical endpoint. Some measures favoured placebo.",
+    "registered": "2013-10-01",
+    "completion": "2018-04-17",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Efficacy and Safety Trial of Verubecestat (MK-8931) in Participants With Prodromal Alzheimer's Disease (MK-8931-019)",
+    "pmid": "30970186",
+    "publication": "2019-04-11",
+    "source": "https://doi.org/10.1056/NEJMoa1812840",
+    "paper": "Randomized Trial of Verubecestat for Prodromal Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT01955161",
+    "drug": "Idalopirdine",
+    "mechanism": "Serotonin 5-HT6",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11",
+    "reason": "All three missed the primary cognition test required before secondary endpoints could contribute to efficacy.",
+    "registered": "2013-10-07",
+    "completion": "2016-07",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Study of Idalopirdine in Patients With Mild - Moderate Alzheimer's Disease Treated With Donepezil",
+    "pmid": "29318278",
+    "publication": "2018-01-09",
+    "source": "https://doi.org/10.1001/jama.2017.20373",
+    "paper": "Effect of Idalopirdine as Adjunct to Cholinesterase Inhibitors on Change in Cognition in Patients With Alzheimer Disease: Three Randomized Clinical Trials."
+  },
+  {
+    "trial": "NCT02006641",
+    "drug": "Idalopirdine",
+    "mechanism": "Serotonin 5-HT6",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11",
+    "reason": "All three missed the primary cognition test required before secondary endpoints could contribute to efficacy.",
+    "registered": "2013-12-10",
+    "completion": "2016-12",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Idalopirdine in Patients With Mild-moderate Alzheimer's Disease Treated With Donepezil",
+    "pmid": "29318278",
+    "publication": "2018-01-09",
+    "source": "https://doi.org/10.1001/jama.2017.20373",
+    "paper": "Effect of Idalopirdine as Adjunct to Cholinesterase Inhibitors on Change in Cognition in Patients With Alzheimer Disease: Three Randomized Clinical Trials."
+  },
+  {
+    "trial": "NCT02006654",
+    "drug": "Idalopirdine",
+    "mechanism": "Serotonin 5-HT6",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog11",
+    "reason": "All three missed the primary cognition test required before secondary endpoints could contribute to efficacy.",
+    "registered": "2013-12-10",
+    "completion": "2017-01",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Study of Idalopirdine in Patients With Mild - Moderate Alzheimer's Disease Treated With an Acetylcholinesterase Inhibitor",
+    "pmid": "29318278",
+    "publication": "2018-01-09",
+    "source": "https://doi.org/10.1001/jama.2017.20373",
+    "paper": "Effect of Idalopirdine as Adjunct to Cholinesterase Inhibitors on Change in Cognition in Patients With Alzheimer Disease: Three Randomized Clinical Trials."
+  },
+  {
+    "trial": "NCT02008357",
+    "drug": "Solanezumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "PACC",
+    "reason": "The prevention trial did not slow cognitive decline.",
+    "registered": "2013-12-11",
+    "completion": "2022-12-27",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Clinical Trial of Solanezumab for Older Individuals Who May be at Risk for Memory Loss",
+    "pmid": "37458272",
+    "publication": "2023-07-17",
+    "source": "https://doi.org/10.1056/NEJMoa2305032",
+    "paper": "Trial of Solanezumab in Preclinical Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT02245737",
+    "drug": "Lanabecestat",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog13",
+    "reason": "Both studies stopped for futility. Neither demonstrated clinical benefit.",
+    "registered": "2014-09-22",
+    "completion": "2018-10-04",
+    "phase": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "registry_title": "An Efficacy and Safety Study of Lanabecestat (LY3314814) in Early Alzheimer's Disease",
+    "pmid": "31764959",
+    "publication": "2020-02-01",
+    "source": "https://doi.org/10.1001/jamaneurol.2019.3988",
+    "paper": "Efficacy and Safety of Lanabecestat for Treatment of Early and Mild Alzheimer Disease: The AMARANTH and DAYBREAK-ALZ Randomized Clinical Trials."
+  },
+  {
+    "trial": "NCT02293915",
+    "drug": "Sodium oligomannate",
+    "mechanism": "Other",
+    "outcome": 1,
+    "clinical_endpoint": "ADAS-Cog12",
+    "reason": "The active arm improved the prespecified cognition endpoint at week 36.",
+    "registered": "2014-11-19",
+    "completion": "2018-06-29",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "An Efficacy and Safety Study of Sodium Oligo-mannurarate (GV-971) Capsule for the Treatment of Alzheimer's Disease",
+    "pmid": "33731209",
+    "publication": "2021-03-17",
+    "source": "https://doi.org/10.1186/s13195-021-00795-7",
+    "paper": "A 36-week multicenter, randomized, double-blind, placebo-controlled, parallel-group, phase 3 clinical trial of sodium oligomannate for mild-to-moderate Alzheimer's dementia."
+  },
+  {
+    "trial": "NCT02477800",
+    "drug": "Aducanumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "EMERGE met its high-dose primary comparison. ENGAGE missed the same comparison.",
+    "registered": "2015-06-23",
+    "completion": "2019-08-08",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "221AD301 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease",
+    "pmid": "35542991",
+    "publication": "2022-12-31",
+    "source": "https://doi.org/10.14283/jpad.2022.30",
+    "paper": "Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT02484547",
+    "drug": "Aducanumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 1,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "EMERGE met its high-dose primary comparison. ENGAGE missed the same comparison.",
+    "registered": "2015-06-29",
+    "completion": "2019-08-05",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "221AD302 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease",
+    "pmid": "35542991",
+    "publication": "2022-12-31",
+    "source": "https://doi.org/10.14283/jpad.2022.30",
+    "paper": "Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT02585934",
+    "drug": "Intepirdine",
+    "mechanism": "Serotonin 5-HT6",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog and ADCS-ADL",
+    "reason": "Both prespecified clinical endpoints missed.",
+    "registered": "2015-10-26",
+    "completion": "2017-09",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Study Evaluating Intepirdine (RVT-101) in Subjects With Mild to Moderate Alzheimer's Disease on Donepezil: MINDSET Study",
+    "pmid": "34095437",
+    "publication": "2021-05-31",
+    "source": "https://doi.org/10.1002/trc2.12136",
+    "paper": "Intepirdine as adjunctive therapy to donepezil for mild-to-moderate Alzheimer's disease: A randomized, placebo-controlled, phase 3 clinical trial (MINDSET)."
+  },
+  {
+    "trial": "NCT02783573",
+    "drug": "Lanabecestat",
+    "mechanism": "Secretase",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog13",
+    "reason": "Both studies stopped for futility. Neither demonstrated clinical benefit.",
+    "registered": "2016-05-26",
+    "completion": "2018-09-28",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Study of Lanabecestat (LY3314814) in Participants With Mild Alzheimer's Disease Dementia",
+    "pmid": "31764959",
+    "publication": "2020-02-01",
+    "source": "https://doi.org/10.1001/jamaneurol.2019.3988",
+    "paper": "Efficacy and Safety of Lanabecestat for Treatment of Early and Mild Alzheimer Disease: The AMARANTH and DAYBREAK-ALZ Randomized Clinical Trials."
+  },
+  {
+    "trial": "NCT03443973",
+    "drug": "Gantenerumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Neither GRADUATE trial demonstrated slower clinical decline.",
+    "registered": "2018-02-23",
+    "completion": "2022-09-23",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Safety and Efficacy Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)",
+    "pmid": "37966285",
+    "publication": "2023-11-16",
+    "source": "https://doi.org/10.1056/NEJMoa2304430",
+    "paper": "Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT03444870",
+    "drug": "Gantenerumab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Neither GRADUATE trial demonstrated slower clinical decline.",
+    "registered": "2018-02-23",
+    "completion": "2022-12-28",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Efficacy and Safety Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)",
+    "pmid": "37966285",
+    "publication": "2023-11-16",
+    "source": "https://doi.org/10.1056/NEJMoa2304430",
+    "paper": "Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT03887455",
+    "drug": "Lecanemab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 1,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Clarity AD found slower clinical decline at 18 months.",
+    "registered": "2019-03-25",
+    "completion": "2026-12-31",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease",
+    "pmid": "36449413",
+    "publication": "2022-11-29",
+    "source": "https://doi.org/10.1056/NEJMoa2212948",
+    "paper": "Lecanemab in Early Alzheimer's Disease."
+  },
+  {
+    "trial": "NCT04437511",
+    "drug": "Donanemab",
+    "mechanism": "Amyloid antibody",
+    "outcome": 1,
+    "clinical_endpoint": "iADRS",
+    "reason": "TRAILBLAZER-ALZ 2 met the primary endpoint in the prespecified low/medium tau and combined populations.",
+    "registered": "2020-06-18",
+    "completion": "2023-04-14",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Study of Donanemab (LY3002813) in Participants With Early Alzheimer's Disease (TRAILBLAZER-ALZ 2)",
+    "pmid": "37459141",
+    "publication": "2023-08-08",
+    "source": "https://doi.org/10.1001/jama.2023.13239",
+    "paper": "Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial."
+  },
+  {
+    "trial": "NCT04777396",
+    "drug": "Semaglutide",
+    "mechanism": "Metabolic",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Neither EVOKE trial showed slower clinical progression at 104 weeks.",
+    "registered": "2021-03-02",
+    "completion": "2025-09-16",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Research Study Investigating Semaglutide in People With Early Alzheimer's Disease (EVOKE)",
+    "pmid": "41865758",
+    "publication": "2026-03-19",
+    "source": "https://doi.org/10.1016/S0140-6736(26)00459-9",
+    "paper": "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials."
+  },
+  {
+    "trial": "NCT04777409",
+    "drug": "Semaglutide",
+    "mechanism": "Metabolic",
+    "outcome": 0,
+    "clinical_endpoint": "CDR-SB",
+    "reason": "Neither EVOKE trial showed slower clinical progression at 104 weeks.",
+    "registered": "2021-03-02",
+    "completion": "2025-09-15",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "A Research Study Investigating Semaglutide in People With Early Alzheimer's Disease (EVOKE Plus)",
+    "pmid": "41865758",
+    "publication": "2026-03-19",
+    "source": "https://doi.org/10.1016/S0140-6736(26)00459-9",
+    "paper": "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials."
+  },
+  {
+    "trial": "NCT04994483",
+    "drug": "Simufilam",
+    "mechanism": "Other",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog12 and ADCS-ADL",
+    "reason": "The authors report that both trials missed. REFOCUS ended early with substantial missing data.",
+    "registered": "2021-08-06",
+    "completion": "2024-10-02",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Simufilam 100 mg for Mild-to-Moderate Alzheimer's Disease",
+    "pmid": "41500915",
+    "publication": "2026-01-06",
+    "source": "https://doi.org/10.1016/j.tjpad.2025.100469",
+    "paper": "Phase 3 randomized clinical trials of simufilam in mild-to-moderate Alzheimer's disease."
+  },
+  {
+    "trial": "NCT05026177",
+    "drug": "Simufilam",
+    "mechanism": "Other",
+    "outcome": 0,
+    "clinical_endpoint": "ADAS-Cog12 and ADCS-ADL",
+    "reason": "The authors report that both trials missed. REFOCUS ended early with substantial missing data.",
+    "registered": "2021-08-30",
+    "completion": "2024-12-30",
+    "phase": [
+      "PHASE3"
+    ],
+    "registry_title": "Simufilam 50 mg or 100 mg for Mild-to-Moderate Alzheimer's Disease",
+    "pmid": "41500915",
+    "publication": "2026-01-06",
+    "source": "https://doi.org/10.1016/j.tjpad.2025.100469",
+    "paper": "Phase 3 randomized clinical trials of simufilam in mild-to-moderate Alzheimer's disease."
+  }
+]

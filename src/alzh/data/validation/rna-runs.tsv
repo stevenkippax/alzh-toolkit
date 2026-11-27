@@ -1,0 +1,30 @@
+study	run	geo_sample	group	region	protocol	author_column	table1_label	archive_reads	bytes	md5	ena_path
+GSE309036	SRR35582354	GSM9258710	AD	Superior temporal isocortex	qiaseq-umi	SN36	AD 10	2663578	81041772	4139748401bb0541487ab744904dd839	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/054/SRR35582354/SRR35582354.fastq.gz
+GSE309036	SRR35582355	GSM9258709	AD	Superior temporal isocortex	qiaseq-umi	SN30	AD 9	3057307	95030930	7078cf46dc556efb21b17fd6926f2d1c	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/055/SRR35582355/SRR35582355.fastq.gz
+GSE309036	SRR35582356	GSM9258708	AD	Superior temporal isocortex	qiaseq-umi	SN28	AD 8	2679308	83178955	d399e52ba4cf30bb6b1137b1e867770f	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/056/SRR35582356/SRR35582356.fastq.gz
+GSE309036	SRR35582357	GSM9258707	AD	Superior temporal isocortex	qiaseq-umi	SN27	AD 7	2530294	77786395	298c544be20051f65c89c90e3adc7cb9	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/057/SRR35582357/SRR35582357.fastq.gz
+GSE309036	SRR35582358	GSM9258706	AD	Superior temporal isocortex	qiaseq-umi	SN26	AD 6	2756336	84790384	708cd112542b3f257e05de443cd5fb61	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/058/SRR35582358/SRR35582358.fastq.gz
+GSE309036	SRR35582359	GSM9258705	AD	Superior temporal isocortex	qiaseq-umi	SN24	AD 5	2694957	82951833	5a6bbc7f939da54223ab15172c361ddb	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/059/SRR35582359/SRR35582359.fastq.gz
+GSE309036	SRR35582360	GSM9258704	AD	Superior temporal isocortex	qiaseq-umi	SN23	AD 4	2722918	83528981	dd29004457331a41ea4a14c386bba93c	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/060/SRR35582360/SRR35582360.fastq.gz
+GSE309036	SRR35582361	GSM9258703	AD	Superior temporal isocortex	qiaseq-umi	SN21	AD 3	3057873	97140175	3b7be154cf5c30f0eca78d4d1bc52af8	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/061/SRR35582361/SRR35582361.fastq.gz
+GSE309036	SRR35582362	GSM9258702	AD	Superior temporal isocortex	qiaseq-umi	SN19	AD 2	2454636	75961569	77599cf8096fe5ba4f33909834970908	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/062/SRR35582362/SRR35582362.fastq.gz
+GSE309036	SRR35582363	GSM9258701	AD	Superior temporal isocortex	qiaseq-umi	SN15	AD 1	4323110	142705143	0482f688293375cb825b298dd658d121	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/063/SRR35582363/SRR35582363.fastq.gz
+GSE309036	SRR35582364	GSM9258700	control	Superior temporal isocortex	qiaseq-umi	SN13	CTR 9	3195194	99359003	0cbf410acd66c4f4986e531a94215d07	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/064/SRR35582364/SRR35582364.fastq.gz
+GSE309036	SRR35582365	GSM9258699	control	Superior temporal isocortex	qiaseq-umi	SN12	CTR 8	2794710	86801130	00859baab7917e323efb35a912b3b0b9	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/065/SRR35582365/SRR35582365.fastq.gz
+GSE309036	SRR35582366	GSM9258698	control	Superior temporal isocortex	qiaseq-umi	SN11	CTR 7	3025299	97054589	c9802407e06bfea9df8648b2c02e9172	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/066/SRR35582366/SRR35582366.fastq.gz
+GSE309036	SRR35582367	GSM9258697	control	Superior temporal isocortex	qiaseq-umi	SN10	CTR 6	3041300	94431532	990dedc874ef90f4e4ff841e69c43128	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/067/SRR35582367/SRR35582367.fastq.gz
+GSE309036	SRR35582368	GSM9258696	control	Superior temporal isocortex	qiaseq-umi	SN06	CTR 5	2793535	87342272	70c8871680a9e9814f583a3b80bff9f5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/068/SRR35582368/SRR35582368.fastq.gz
+GSE309036	SRR35582369	GSM9258695	control	Superior temporal isocortex	qiaseq-umi	SN05	CTR 4	2884101	91371543	121ddeb34532b7b363ffd1d79c65d1d8	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/069/SRR35582369/SRR35582369.fastq.gz
+GSE309036	SRR35582370	GSM9258694	control	Superior temporal isocortex	qiaseq-umi	SN04	CTR 3	2345957	73496027	bc734f7fdbc656612e7e8defe3f41d1c	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/070/SRR35582370/SRR35582370.fastq.gz
+GSE309036	SRR35582371	GSM9258693	control	Superior temporal isocortex	qiaseq-umi	SN03	CTR 2	2564860	79212570	1b9e312509c8ca5dbd759aeb29b836d5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/071/SRR35582371/SRR35582371.fastq.gz
+GSE309036	SRR35582372	GSM9258692	control	Superior temporal isocortex	qiaseq-umi	SN01	CTR 1	2853257	87950674	02e8e049e2d5d6c63c5d34aceed0a316	ftp.sra.ebi.ac.uk/vol1/fastq/SRR355/072/SRR35582372/SRR35582372.fastq.gz
+GSE153284	SRR12092014	GSM4639821	AD	Prefrontal cortex	archived-insert			30242405	373605623	bb69de72e08a2d71b198ec85d2388340	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/014/SRR12092014/SRR12092014.fastq.gz
+GSE153284	SRR12092015	GSM4639822	AD	Prefrontal cortex	archived-insert			35515936	409992906	cdb7210af4650f39edbc7524adcc27b5	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/015/SRR12092015/SRR12092015.fastq.gz
+GSE153284	SRR12092016	GSM4639823	AD	Prefrontal cortex	archived-insert			39019519	453639048	9eeeb276363ef771b39f246605a0a385	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/016/SRR12092016/SRR12092016.fastq.gz
+GSE153284	SRR12092017	GSM4639824	AD	Prefrontal cortex	archived-insert			36813621	427693744	21f636ef09d32c89ebf285ff6d456304	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/017/SRR12092017/SRR12092017.fastq.gz
+GSE153284	SRR12092018	GSM4639825	AD	Prefrontal cortex	archived-insert			39846004	442112619	132854b43b530090db0e3d102217d7d0	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/018/SRR12092018/SRR12092018.fastq.gz
+GSE153284	SRR12092019	GSM4639826	AD	Prefrontal cortex	archived-insert			37526766	426595765	8a2797340bdeefc5f6d96012ab8876f9	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/019/SRR12092019/SRR12092019.fastq.gz
+GSE153284	SRR12092020	GSM4639827	control	Prefrontal cortex	archived-insert			39238436	437496335	259ac24bb13264339c77544852d5eab7	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/020/SRR12092020/SRR12092020.fastq.gz
+GSE153284	SRR12092021	GSM4639828	control	Prefrontal cortex	archived-insert			38269405	429793249	e90279b5afa95bd3b1a662c21e32a51f	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/021/SRR12092021/SRR12092021.fastq.gz
+GSE153284	SRR12092022	GSM4639829	control	Prefrontal cortex	archived-insert			39804710	450071439	b36aaa56e884699906dd90590311b033	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/022/SRR12092022/SRR12092022.fastq.gz
+GSE153284	SRR12092023	GSM4639830	control	Prefrontal cortex	archived-insert			33006492	384513758	65185db1740de79e63ce950c74342b2e	ftp.sra.ebi.ac.uk/vol1/fastq/SRR120/023/SRR12092023/SRR12092023.fastq.gz

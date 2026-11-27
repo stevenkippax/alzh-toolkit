@@ -16,7 +16,7 @@ const views = {
 const params = new URLSearchParams(location.search);
 let view = Object.hasOwn(views, params.get("view"))
   ? params.get("view")
-  : "targets";
+  : "start";
 const panel = $("panel"),
   cache = new Map();
 let manifest, sources;
@@ -403,6 +403,7 @@ async function molecular() {
       ]),
     ) +
     '<h3>Brain cell eQTLs</h3><p>Allelic associations with expression. A shared causal variant and a therapeutic direction require separate evidence.</p><div id="qtls"></div>' +
+    (g.symbol === "TREM2" ? '<p class="callout"><a href="cases/trem2-replication/">Check the independent TREM2 replication cohorts</a></p>' : "") +
     (group.molecular_directions?.length
       ? "<h3>Expression on the AD risk allele</h3><p>Allele-matched risk and expression associations. A shared lead supports a follow-up test of mechanism.</p>" +
         table(
@@ -657,7 +658,11 @@ async function trials() {
     /^NCT\d{8}$/.test(id) &&
     Object.hasOwn(manifest.files, "trial/" + id + ".json")
   ) {
-    const t = await data("trial/" + id + ".json");
+    const [t, labels] = await Promise.all([
+      data("trial/" + id + ".json"),
+      Object.hasOwn(manifest.files, "validation/trial-endpoints.json") ? data("validation/trial-endpoints.json") : Promise.resolve([]),
+    ]);
+    const decision = labels.find(row => row.trial === id);
     head(
       t.title,
       id +
@@ -670,6 +675,7 @@ async function trials() {
       "beforeend",
       '<div class="actions">' +
         nav({ view, label: "← All trial results" }) +
+        (decision ? link("Published primary outcome: " + (decision.outcome ? "met" : "missed"), "cases/trial-outcomes/?q=" + id) : "") +
         ext("Registry record", t.url) +
         link("Download full results JSON", "data/trial/" + id + ".json") +
         "</div><h3>Primary endpoints</h3>",
@@ -861,6 +867,7 @@ async function benchmarks() {
     "Benchmarks and forecast ledger",
     "Inspect the records behind each score, rerun the comparisons, or submit probabilities against the same questions.",
   );
+  panel.insertAdjacentHTML("beforeend", '<p class="callout"><a href="cases/trial-outcomes/">Check clinical efficacy predictions against published trial outcomes</a></p>');
   if (bm && bm.groups) {
     const count = (g) => num(g.matched) + " / " + num(g.total),
       metric = (g, t) =>
@@ -1067,6 +1074,10 @@ async function init() {
         "</a>",
     )
     .join("");
+  if (view === "start") return;
+  $("evidence-start").hidden = true;
+  $("all-workflows").open = true;
+  panel.hidden = false;
   [manifest, sources] = await Promise.all([
     data("manifest.json"),
     data("sources.json"),

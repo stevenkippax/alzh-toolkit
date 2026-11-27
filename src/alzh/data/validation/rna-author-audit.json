@@ -1,0 +1,18 @@
+{
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE309nnn/GSE309036/suppl/GSE309036_counts_all_mature.tsv.gz",
+  "source_sha256": "b3460f6b3aa228a8c0be2e9db6d5258fd93af143334a553b9805f3ea6eb6faec",
+  "recount_sha256_uncompressed": "bf1bbe33ac21e542d89d0853e3f3dbcdc8cfe250570bf42b20746d45b694543a",
+  "spearman": {
+    "n": 19,
+    "median": 0.9284753236017264,
+    "range": [
+      0.9142041420576336,
+      0.935642261498049
+    ]
+  },
+  "target_effects": {
+    "hsa-miR-132-3p": -0.9524388431836108,
+    "hsa-miR-129-5p": -0.897241004907757,
+    "hsa-miR-146b-5p": -0.3549773678037518
+  }
+}

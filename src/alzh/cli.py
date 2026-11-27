@@ -34,6 +34,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("check", help="run the positive controls")
     sub.add_parser("mcp", help="serve the database over MCP (stdio)", add_help=False)
     sub.add_parser("mpra-benchmark", help="test lead eQTL nominations against external microglial reporter assays", add_help=False)
+    sub.add_parser("evidence", help="reproduce the TREM2, trial-outcome and brain RNA results without a database", add_help=False)
     research_commands = {
         "as-of": "search dated public evidence at a cutoff", "benchmark": "rerun the EADB replication benchmark",
         "opportunities": "compare supported loci with mapped drugs and trials",
@@ -50,6 +51,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.home:
         os.environ["ALZH_HOME"] = os.path.abspath(os.path.expanduser(a.home))
 
+    if a.cmd == "evidence":
+        from alzh.evidence import main as evidence_main
+        return evidence_main(rest)
     if a.cmd == "mpra-benchmark":
         from alzh.mpra_benchmark import main as mpra_main
         return mpra_main(rest)

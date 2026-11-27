@@ -1,0 +1,45 @@
+# Reproducing the November 2026 evidence release
+
+Each case includes its research question, observed effect or error, primary sources, analysis code and small downloads. The command `alzh evidence` lists the available questions. The release and its packaged inputs are versioned independently of the core map database. Cite the original study for its observations and the tagged toolkit version for this analysis.
+
+## Independent CSF TREM2 replication
+
+The discovery comparison concerns Alzheimer’s disease risk and soluble TREM2 in cerebrospinal fluid at the chromosome 11 MS4A locus. Its main posterior for a shared variant was 0.9805. The single-variant replication uses the A effect allele of rs1582763 and two external Gothenburg cohorts. Their published 95% intervals are rounded. The toolkit derives the standard error from the full interval width and calculates an inverse-variance fixed-effect estimate. Sample independence is based on the published recruitment-cohort descriptions. Individual identities were unavailable.
+
+For Vanderbilt, the packet gives every chromosome 11 variant in Supplementary Table S1, including the two nonsignificant comparisons. BioFINDER reports a different lead variant in the same region. The comparisons align protein and disease effects to each external study’s allele. These rows do not provide an unfiltered variant window for rerunning independent colocalisation. BioFINDER’s assay inventory and association output report different sample counts. The case preserves their respective values. [Deming et al.](https://doi.org/10.1126/scitranslmed.aau2291) · [Vanderbilt supplement](https://doi.org/10.1186/s13024-023-00687-4) · [BioFINDER](https://doi.org/10.15252/emmm.202216359) · [Discovery study](https://doi.org/10.1038/s41588-024-01972-8)
+
+## Primary clinical outcomes
+
+The panel contains 35 named phase 3 or phase 2/3 placebo-controlled trials of 20 drugs, selected from published Alzheimer’s prevention and treatment programmes. A 1 requires a study-reported benefit on its prespecified primary clinical hypothesis versus placebo. Required co-primary endpoints must both pass. The labels retain each paper’s endpoint, relevant population or stop reason and source. A change in a biomarker, a positive subgroup or an approval decision alone cannot resolve the label. These retrospective decisions have one reviewer. Papers and cited trial records are available for independent review.
+
+The model is a partial-pooling estimate by drug mechanism. At each held-out trial’s first registration date, only papers already published can supply training labels. Each other drug contributes its average binary outcome, so multiple studies of one molecule have the weight of one drug. A Laplace-smoothed population estimate anchors each class with four drug equivalents. Heterogeneous “Other” mechanisms receive the base rate. The 2014–2026 registration replay withholds every study of the tested molecule. Mechanism classes were coded retrospectively. Results posted later, actual enrolment, amended designs and clinical endpoints do not enter as features. Reported Brier and logarithmic losses reward accurate probabilities. AUROC measures ordering. The interval for the paired Brier difference resamples the held-out drugs 4,000 times with seed 417. It conditions on these predictions and this selected panel.
+
+- Run `alzh evidence clinical --format tsv` for the held-out records. The website also exposes the complete panel and a seven-trial comparison against the registry's numeric primary estimates.
+- Supply a TSV with columns `trial` and `probability` to `alzh evidence clinical --score FILE` to benchmark another set of predictions. The case page also scores a pasted table locally in the browser. These scores are retrospective. The forecast ledger handles prospective questions.
+- Run `alzh evidence clinical --screen-db PATH --format tsv` to rebuild the screening queue. It contains every posted phase 3 or phase 2/3 result in the selected database, including unreviewed records. Trial participation in the publications panel and availability in the registry snapshot are independent criteria.
+
+## Brain small-RNA sequencing
+
+The primary comparison is miR-132-3p. The temporal cortex publication informed its selection. The external series comprises prefrontal cortex from a separate project. Secondary comparisons concern miR-129-5p and miR-146b-5p. All public runs in each series enter the analysis. The archive run manifest includes study and sample accessions, experimental group, sequencing protocol, byte counts, archive MD5s and the deposited matrix column mapping.
+
+The 19 temporal libraries used QIAseq. The parser matches the published protocol’s 19-base spacer, reads 12 unambiguous barcode bases and retains the upstream insert. The ten prefrontal archives contain submitted trimmed inserts. Each insert must match an entire, uniquely annotated mature human miRBase 23.1 sequence. Ambiguous sequences, ambiguous reference matches and isomiRs are excluded. Each temporal library counts a canonical insert and barcode pair once. The prefrontal analysis counts reads. Quality summaries distinguish archive reads, eligible reads, ambiguous reference matches, assignments and final units.
+
+An exploratory temporal-cortex sensitivity regresses the primary miRNA on AD status, age, recorded sex and RNA integrity, using HC3 standard errors and a t interval. The script reads the three matching covariates from the source study’s Table 1. Only group-level estimates are released. Run `uv run --with numpy --with scipy python examples/adjust_brain_rna.py` from the tagged checkout to repeat it.
+
+The primary statistic is the difference in median log2 counts per million assigned units between AD and control donors. The numerator has a half-unit pseudocount and the denominator adds one. Exact two-sided permutation P values use donor midranks, including ties. The leave-one-donor-out range describes sensitivity. A second normalization uses raw canonical read counts per million archived reads. The full exploratory screen requires at least one assigned CPM in at least half the study's donors, before reading their labels. Benjamini–Hochberg adjustment covers all eligible miRNAs within each study. Differences reflect the sampled tissues, sequencing methods, cell composition and donor characteristics.
+
+- `alzh evidence rna --mirna miR-129-5p --format tsv` looks up an eligible mature miRNA in both study-wide screens.
+- `alzh evidence rna --recount ./rna-recount` downloads and checks one archive at a time, builds the included counter and reruns the donor analysis. For an existing archive directory, add `--fastq-dir PATH`. Use an empty output directory or a directory holding this analysis's previous output.
+- The original deposited temporal matrix is available from GEO. Pass `--author-matrix PATH.tsv.gz` to recalculate the matching-gene correlations and selected published-matrix effects. The offline packet records the derived agreement and both input checksums. [Temporal cortex series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309036) · [Temporal cortex study](https://doi.org/10.1038/s42003-026-09530-0) · [Prefrontal series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153284) · [Prefrontal study](https://pubmed.ncbi.nlm.nih.gov/32835860/) · [miRBase](https://www.mirbase.org/download/)
+
+## Where other resources already serve researchers
+
+| Research task | Existing resource | What this release adds |
+| --- | --- | --- |
+| Inspect genetic evidence, credible sets and colocalisation | [Open Targets](https://platform-docs.opentargets.org/gentropy/colocalisation) | Four named external cohorts for one claim, with effect-allele alignment, overlapping cohorts and a missing regional replication clearly identified. |
+| Compare gene expression across Alzheimer’s studies and explore nominated targets | [Agora](https://agora.adknowledgeportal.org/) | A reproducible donor-level small-RNA comparison from two archived series, with assay-specific processing, QC and an expression-filtered lookup. |
+| Connect omics measurements, biomarkers and targets | [AD Atlas](https://pmc.ncbi.nlm.nih.gov/articles/PMC11710108/) | Linked evidence, an explicit question, the observed result and its limits in a compact versioned packet. |
+| Query the trial registry and its numerical outcomes | [AACT](https://aact.ctti-clinicaltrials.org/landing) | Study-level, primary-paper decisions and an auditable model comparison for a selected Alzheimer’s panel. |
+| Train or assess trial-success models at scale | [HINT and TOP](https://doi.org/10.1016/j.patter.2022.100445) | Drug-held-out registration-time replay, individual AD predictions, a baseline and a public challenger interface. |
+
+The MS4A association, the original clinical results and the temporal cortex signals were already reported. This release evaluates how well specific claims travel between datasets. It supplies no evidence of global priority, superior prediction, or usability in a representative sample of researchers.

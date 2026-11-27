@@ -6,7 +6,7 @@ The map generator packages a public Streamable HTTP endpoint at `/api/mcp/` alon
 claude mcp add --transport http alzh-research https://map.alzh.ai/api/mcp/
 ```
 
-The endpoint reads its deployment's bundled research JSON. Requests need no account or API key. All six tools return structured data and a text representation. Record URLs identify their upstream sources. Artifact URLs identify the map's complete public extracts.
+The endpoint reads its deployment's bundled research JSON. Requests need no account or API key. All seven tools return structured data and a text representation. Record URLs identify their upstream sources. Artifact URLs identify the map's complete public extracts.
 
 | Tool | Example arguments | Result |
 | --- | --- | --- |
@@ -21,4 +21,6 @@ Use `next_offset` to read the next outer page. For groups, values or analyses om
 
 The public toolkit ships the function source and pinned JavaScript dependencies in `src/alzh/hosted_mcp`. The map generator copies `mcp.mjs` into `api/`, the package and lockfile into the generated site root, and supplies the Vercel `includeFiles` setting for the static data it uses. The function reads local artifacts, accepts a 16 KiB request body, and sets `Cache-Control: no-store`. CLI clients can omit `Origin`. A browser may use the official map origin or the current Vercel deployment origin.
 
-To check a generated full site without a deployment, install its pinned dependencies in a separate staging copy. From the toolkit checkout, run `node tests/hosted-mcp-smoke.mjs /path/to/staged-site`. The harness binds a temporary loopback listener, runs the official MCP client with both the legacy handshake and the July 2026 protocol, and checks all six tools against the research snapshot.
+To check a generated full site without a deployment, install its pinned dependencies in a separate staging copy. From the toolkit checkout, run `node tests/hosted-mcp-smoke.mjs /path/to/staged-site`. The harness binds a temporary loopback listener, runs the official MCP client with both the legacy handshake and the July 2026 protocol, and checks all seven tools against the research snapshot.
+
+The `research_case` tool takes `trem2`, `clinical` or `rna`. It returns the finding, its limits, cited sources and direct TSV and JSON downloads.

@@ -45,7 +45,7 @@ function measureSummary(m) {
     group_values: {...values, items: values.items.map(v => shortFields(v, ['group_id','class_label','category_label','value','spread','lower_limit','upper_limit']))}};
 }
 function buildServer() {
-  const server = new McpServer({name: 'alzh-map', version: '0.2.0'});
+  const server = new McpServer({name: 'alzh-map', version: '0.3.0'});
   function tool(name, description, schema, query) {
     server.registerTool(name, {description, inputSchema: z.strictObject(schema), annotations}, async args => {
       try {
@@ -58,6 +58,8 @@ function buildServer() {
     });
   }
   const offset = z.int().min(0).max(10000000).default(0);
+  tool('research_case', 'Read the external TREM2, clinical efficacy or raw brain RNA study result with sources, limitations and downloadable comparisons.',
+    {case: z.enum(['trem2', 'clinical', 'rna'])}, async args => (await load('case-index.json'))[args.case]);
   tool('compare_targets', 'Compare published evidence counts for up to eight gene symbols or Ensembl gene IDs. Null denotes missing coverage.',
     {genes: z.array(z.string().trim().regex(/^[A-Za-z0-9_.-]{1,40}$/)).min(1).max(8)}, async ({genes}) => {
       const keys = [...new Set(genes.map(g => g.toUpperCase()))];

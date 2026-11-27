@@ -2,6 +2,18 @@
 
 Explore the genetics, molecular biology and clinical trial evidence for Alzheimer’s disease in a reproducible SQLite database. Start with a gene, follow the evidence back to a study, or test whether a rule worked on later results. The public map uses this toolkit. [Explore map.alzh.ai](https://map.alzh.ai)
 
+## Reproduce a research finding
+
+Start with a question. These three analyses run from the installed release without an account or a database download.
+
+| Question | Browser | Command |
+| --- | --- | --- |
+| Does MS4A predict CSF sTREM2 in independent cohorts? | [Cohort estimates and overlap](https://map.alzh.ai/research/cases/trem2-replication/) | `alzh evidence trem2` |
+| Does a mechanism-based model beat the historical trial success rate? | [Scores and published endpoints](https://map.alzh.ai/research/cases/trial-outcomes/) | `alzh evidence clinical` |
+| Does lower miR-132-3p recur in an external brain series? | [Raw-read analysis and donor counts](https://map.alzh.ai/research/cases/brain-rna/) | `alzh evidence rna` |
+
+For a one-command replay with Python 3.12+ and uv, run `uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.3.0 alzh evidence trem2`. Add `--format json` or `--format tsv` to export the evidence. To recount the 29 sequencing libraries, run `alzh evidence rna --recount ./rna-recount`. A C++17 compiler and zlib are required for the FASTQ step. The run verifies each archive input and stages one library at a time. [Methods, comparator resources and limitations](docs/evidence-releases.md)
+
 ## Start with the published snapshot
 
 Python 3.12 or later and uv are required. The snapshot command retrieves the current database from the map, verifies its uncompressed SHA-256 and prints the local path. Pinning keeps that version available for offline use.

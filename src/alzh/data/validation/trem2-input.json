@@ -1,0 +1,153 @@
+{
+  "gothenburg": [
+    {
+      "cohort": "GHPH",
+      "n": 55,
+      "beta": 0.12,
+      "ci_low": 0.0,
+      "ci_high": 0.23,
+      "rsid": "rs1582763",
+      "effect_allele": "A",
+      "other_allele": "G",
+      "source": "deming",
+      "locator": "Figure 2A"
+    },
+    {
+      "cohort": "GHDEM",
+      "n": 72,
+      "beta": 0.11,
+      "ci_low": -0.02,
+      "ci_high": 0.23,
+      "rsid": "rs1582763",
+      "effect_allele": "A",
+      "other_allele": "G",
+      "source": "deming",
+      "locator": "Figure 2A"
+    }
+  ],
+  "vanderbilt": [
+    {
+      "cohort": "Vanderbilt Memory and Aging Project",
+      "n": 135,
+      "rsid": "rs72918674",
+      "effect_allele": "T",
+      "other_allele": "C",
+      "beta": 0.52,
+      "p": 2.15e-05,
+      "western_beta": 0.367554,
+      "eadb_beta": -0.093408355708,
+      "source": "vmap",
+      "locator": "Supplementary Table S1, VMAP row",
+      "assay": "Meso Scale Discovery immunoassay"
+    },
+    {
+      "cohort": "Vanderbilt Memory and Aging Project",
+      "n": 135,
+      "rsid": "rs583791",
+      "effect_allele": "C",
+      "other_allele": "T",
+      "beta": 0.47,
+      "p": 8.7e-05,
+      "western_beta": 0.305129,
+      "eadb_beta": -0.084817517174,
+      "source": "vmap",
+      "locator": "Supplementary Table S1, VMAP row",
+      "assay": "Meso Scale Discovery immunoassay"
+    },
+    {
+      "cohort": "Vanderbilt Memory and Aging Project",
+      "n": 135,
+      "rsid": "rs6591561",
+      "effect_allele": "G",
+      "other_allele": "A",
+      "beta": -0.12,
+      "p": 0.37,
+      "western_beta": -0.284136,
+      "eadb_beta": 0.026832088401,
+      "source": "vmap",
+      "locator": "Supplementary Table S1, VMAP row",
+      "assay": "Meso Scale Discovery immunoassay"
+    },
+    {
+      "cohort": "Vanderbilt Memory and Aging Project",
+      "n": 135,
+      "rsid": "rs10897026",
+      "effect_allele": "G",
+      "other_allele": "C",
+      "beta": -0.12,
+      "p": 0.37,
+      "western_beta": null,
+      "eadb_beta": 0.027268004011,
+      "source": "vmap",
+      "locator": "Supplementary Table S1, VMAP row",
+      "assay": "Meso Scale Discovery immunoassay"
+    }
+  ],
+  "sources": [
+    {
+      "id": "deming",
+      "title": "Deming et al., Science Translational Medicine (2019), Figure 2A",
+      "url": "https://doi.org/10.1126/scitranslmed.aau2291",
+      "data_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0354/6697053/8e9bbe75ce40/nihms-1025423-f0002.jpg",
+      "sha256": "de5fae468f38ca92b09c06df5ebd69f3eb96071e1a9468d2a39050ff0d7916f0"
+    },
+    {
+      "id": "vmap",
+      "title": "Proteo-genomics of soluble TREM2 (2024), Supplementary Table S1",
+      "url": "https://doi.org/10.1186/s13024-023-00687-4",
+      "data_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10763080.1/13024_2023_687_MOESM2_ESM.xlsx",
+      "sha256": "9244d67254af9c04844a272e27589720e88846d14c498d495baf623980b8ee2f"
+    },
+    {
+      "id": "western",
+      "title": "Western et al., Nature Genetics, cohort methods and TREM2 aptamer",
+      "url": "https://doi.org/10.1038/s41588-024-01972-8",
+      "data_url": "https://www.ebi.ac.uk/gwas/studies/GCST90426419"
+    },
+    {
+      "id": "eadb",
+      "title": "EADB Alzheimer’s disease consensus summary statistics",
+      "url": "https://www.ebi.ac.uk/gwas/studies/GCST90704646"
+    },
+    {
+      "id": "biofinder",
+      "title": "The genetic regulation of protein expression in cerebrospinal fluid, BioFINDER (2023), Datasets EV1 and EV2",
+      "url": "https://doi.org/10.15252/emmm.202216359",
+      "data_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9832827.1/EMMM-15-e16359-s017.xls",
+      "sha256": "95b8ad4851993f375060d65255483569c00e8cb01f6e5e7b24dd882d204c31a5"
+    }
+  ],
+  "comparison": {
+    "variant": "rs1582763",
+    "allele": "A",
+    "western_beta": 0.372124,
+    "eadb_beta": -0.097783397335,
+    "original_h4": 0.9804739788,
+    "original_shared_variants": 1300,
+    "external_h4": null,
+    "excluded": [
+      "ADNI, DIAN and Knight ADRC are represented in Western.",
+      "The Barcelona series have insufficient evidence of disjoint recruitment.",
+      "Other Western aptamers reuse the discovery participants.",
+      "The broader multisite sTREM2 meta-analysis contains discovery cohorts."
+    ],
+    "independence_basis": "Western lists eight recruitment cohorts. Gothenburg GHPH, Gothenburg GHDEM and Vanderbilt are separately named external cohorts. Individual-level cross-study deduplication was unavailable. The four Vanderbilt SNPs are correlated measurements in the same 135 people; no combined P value is calculated. The Swedish BioFINDER recruitment cohort is also absent from Western. Possible overlap among Swedish series is unquantified; BioFINDER is reported separately."
+  },
+  "biofinder": {
+    "cohort": "Swedish BioFINDER",
+    "rsid": "rs7933202",
+    "effect_allele": "C",
+    "other_allele": "A",
+    "beta": 0.203559,
+    "se": 0.0343186,
+    "p": 3.70569e-09,
+    "western_beta": 0.367506,
+    "eadb_beta": -0.094103020289,
+    "grch38": "11:60169453",
+    "association_row_obs_ct": 1533,
+    "assay_inventory_n": 1429,
+    "source": "biofinder",
+    "locator": "Dataset EV2, sTREM2 / rs7933202, Excel row 715; Dataset EV1, CSF sTREM2",
+    "note": "This is the reported lead SNP in the MS4A region. Its P value meets the conventional genome-wide threshold but exceeds the study-wide threshold of 1.25e-10. Dataset EV2 lists 1,533 observations and EV1 lists 1,429 assayed samples. The methods and EV1 also give different assay descriptions. We preserve both denominators and leave the platform unresolved."
+  }
+}
