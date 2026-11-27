@@ -1,0 +1,5 @@
+nct_id	visit_week	axis_y1	axis_cl1	axis_y2	axis_cl2	active_x	active_y	placebo_x	placebo_y	render_recipe
+NCT03887455	52	23	0	209.5	-60	403	175.5	403	13.5	pdftoppm page 6 at 180 DPI, crop (110,710,850,1250), coordinates relative to crop
+NCT02484547	26	54.5	10	358.5	-80	235	151.5	236	84.5	pdfimages page 9, first image, right-axis ticks at x587
+NCT02477800	26	54.5	10	358.5	-80	930	143.5	931	90.5	pdfimages page 9, first image for markers, second image for right-axis ticks at x370
+NCT03367403	52	139.5	20	250.5	-100	215	235.5	215	158.5	pdfimages slide 10, first image, left plot, ticks at x109

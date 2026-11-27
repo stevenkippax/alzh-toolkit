@@ -1,0 +1,6 @@
+nct_id	active_minus_placebo_points	lower95	upper95	p_reported	source_url	locator
+NCT03887455	-0.45	-0.67	-0.23	<0.001	https://doi.org/10.1056/NEJMoa2212948	Table 2, CDR-SB, month 18
+NCT03444870	-0.31	-0.66	0.05	0.10	https://doi.org/10.1056/NEJMoa2304430	Table 2, CDR-SB, week 116, GRADUATE I
+NCT03443973	-0.19	-0.55	0.17	0.30	https://doi.org/10.1056/NEJMoa2304430	Table 2, CDR-SB, week 116, GRADUATE II
+NCT02484547	-0.39	-0.69	-0.09	0.012	https://doi.org/10.14283/jpad.2022.30	Table 2, CDR-SB, week 78, high dose, EMERGE
+NCT02477800	0.03	-0.26	0.33	0.833	https://doi.org/10.14283/jpad.2022.30	Table 2, CDR-SB, week 78, high dose, ENGAGE

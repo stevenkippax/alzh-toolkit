@@ -191,10 +191,15 @@ def main(argv=None):
         from alzh.interventions import main as interventions_main
 
         return interventions_main(argv[1:])
+    if argv and argv[0] == "amyloid-timing":
+        from alzh.amyloid_timing import main as timing_main
+
+        return timing_main(argv[1:])
     p = argparse.ArgumentParser(
         prog="alzh evidence",
         description=__doc__,
-        epilog="Use alzh evidence interventions --help for the 12-trial release, "
+        epilog="Use alzh evidence amyloid-timing --help for the held-out PET analysis, "
+        "alzh evidence interventions --help for the 12-trial release, "
         "alzh evidence ms4a-trem2 --help for the regional pilot, "
         "or alzh evidence followup --help for the trial screen, ancestry results and GSE48552.",
     )

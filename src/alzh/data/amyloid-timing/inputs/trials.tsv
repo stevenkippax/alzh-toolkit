@@ -1,0 +1,7 @@
+nct_id	trial	drug	role	endpoint_week	regimen
+NCT03887455	Clarity AD	lecanemab	development	78	10 mg/kg IV every 2 weeks
+NCT03444870	GRADUATE I	gantenerumab	development	116	SC titrated over 36 weeks to 510 mg every 2 weeks
+NCT03443973	GRADUATE II	gantenerumab	development	116	SC titrated over 36 weeks to 510 mg every 2 weeks
+NCT02484547	EMERGE	aducanumab	development	78	High-dose IV every 4 weeks, target up to 10 mg/kg
+NCT02477800	ENGAGE	aducanumab	development	78	High-dose IV every 4 weeks, target up to 10 mg/kg
+NCT03367403	TRAILBLAZER-ALZ phase 2	donanemab	holdout	76	700 mg IV every 4 weeks for 3 doses, then 1400 mg with blinded switch after protocol PET criteria

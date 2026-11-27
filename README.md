@@ -6,6 +6,15 @@ Explore the genetics, molecular biology and clinical trial evidence for Alzheime
 
 These analyses run from the installed release without an account or a database download.
 
+### Test amyloid PET timing in a held-out trial
+
+Compare the trial average with final PET reduction and a week-52 timing term. The fitter uses five development trials, then scores its frozen prediction against phase 2 TRAILBLAZER-ALZ. [Research page](https://map.alzh.ai/research/amyloid-timing/) · [Locked analysis plan](src/alzh/data/amyloid-timing/protocol.md) · [Evidence packet](https://github.com/stevenkippax/alzh-toolkit/releases/tag/v0.7.0)
+
+```sh
+uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.7.0 alzh evidence amyloid-timing fit --out ./amyloid-results
+uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.7.0 alzh evidence amyloid-timing score --out ./amyloid-results
+```
+
 ### Compare 12 randomized intervention trials
 
 Start with lecanemab in Clarity AD and gantenerumab in GRADUATE I and II. Explore trial arms, clinical and biological outcomes, and adverse events with original denominators and source locators. [Search trial evidence](https://map.alzh.ai/research/interventions/) · [Methods and column definitions](src/alzh/data/interventions/methods.md)

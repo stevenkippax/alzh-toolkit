@@ -58,3 +58,7 @@ The 120 design and outcome decisions and the GSE48552 count outputs are project 
 ## Twelve-trial intervention release
 
 The intervention package contains a factual projection of selected aggregate ClinicalTrials.gov measurements and safety counts, plus factual transcriptions from the cited primary trial publications. Each export carries source links, exact locators and the pinned API release receipt. Credit the U.S. National Library of Medicine, ClinicalTrials.gov and the original submitters and authors. Source material retains its terms. The original annotations may be reused under CC BY 4.0 with attribution to alzh.ai. [Source and replay notes](src/alzh/data/interventions/methods.md) · [ClinicalTrials.gov terms](https://clinicaltrials.gov/about-site/terms-conditions)
+
+## Amyloid PET timing analysis
+
+The timing packet contains factual aggregate trial estimates, a few approximate readings from published PET plots, and the project’s analyses. Credit the cited trial authors, ClinicalTrials.gov and the U.S. National Library of Medicine, the FDA and the National Academies slide archive. The figures and source records remain at their original providers. The packet records the original locators and the documented transformations. [Source rows and calibration](src/alzh/data/amyloid-timing/inputs/)

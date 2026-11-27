@@ -1,0 +1,14 @@
+nct_id	trial	decision	reason
+NCT03887455	Clarity AD	development	Early symptomatic anti-amyloid antibody, CDR-SB and serial PET
+NCT03444870	GRADUATE I	development	Early symptomatic anti-amyloid antibody, CDR-SB and serial PET
+NCT03443973	GRADUATE II	development	Early symptomatic anti-amyloid antibody, CDR-SB and serial PET
+NCT02484547	EMERGE	development	Early symptomatic anti-amyloid antibody, CDR-SB and serial PET, high dose
+NCT02477800	ENGAGE	development	Early symptomatic anti-amyloid antibody, CDR-SB and serial PET, high dose
+NCT04437511	TRAILBLAZER-ALZ 2	excluded	Hold out the entire donanemab programme
+NCT02008357	A4	excluded	Cognitively unimpaired prevention population
+NCT01953601	APECS	excluded	BACE1 inhibitor outside the monoclonal antibody design
+NCT04592874	INVOKE-2	excluded	TREM2 agonist outside the anti-amyloid antibody design
+NCT01409915	Sargramostim phase 2	excluded	GM-CSF stimulation outside the anti-amyloid antibody design
+NCT03402659	REVERSE-SD	excluded	p38α inhibition outside the anti-amyloid antibody design
+NCT05318976	MINDFuL	excluded	Soluble TNF inhibition outside the anti-amyloid antibody design
+NCT03367403	TRAILBLAZER-ALZ phase 2	held out	Outside the 12-study source set and the model’s development drug programmes

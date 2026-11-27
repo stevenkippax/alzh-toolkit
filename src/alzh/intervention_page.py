@@ -280,6 +280,7 @@ def render():
 <p>Both drugs lowered brain amyloid. Clarity AD met its clinical endpoint at 18 months. GRADUATE I and II missed theirs at week 116.</p>
 <p>Each comparison uses its own randomized placebo group. Differences are active minus placebo. A smaller rise on the Clinical Dementia Rating–Sum of Boxes (CDR-SB) means less worsening.</p>
 <div class="intervention-comparisons">{_comparison(trials)}</div>
+<p class="related-finding"><a href="../amyloid-timing/">Test whether earlier amyloid lowering predicts benefit →</a></p>
 </section>
 <section id="intervention-trials">
 <h2>Search the 12 trials</h2>

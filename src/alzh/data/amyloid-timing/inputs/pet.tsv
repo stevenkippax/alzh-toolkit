@@ -1,0 +1,13 @@
+nct_id	visit_week	method	active_change_cl	placebo_change_cl	reported_active_minus_placebo_cl	source_url	locator
+NCT03887455	52	figure				https://doi.org/10.1056/NEJMoa2212948	Figure 2B, month 12, adjusted mean change by arm
+NCT03887455	78	published_contrast	-55.48	3.64	-59.12	https://doi.org/10.1056/NEJMoa2212948	Table 2, month 18
+NCT03444870	52	published_arm_means	-24.02	5.72		https://doi.org/10.1056/NEJMoa2304430	Figure 3A, GRADUATE I, printed week-52 values
+NCT03444870	116	published_contrast	-57.38	9.06	-66.44	https://doi.org/10.1056/NEJMoa2304430	Figure 3A, GRADUATE I, week 116
+NCT03443973	52	published_arm_means	-21.17	5.41		https://doi.org/10.1056/NEJMoa2304430	Figure 3A, GRADUATE II, printed week-52 values
+NCT03443973	116	published_contrast	-48.00	8.46	-56.46	https://doi.org/10.1056/NEJMoa2304430	Figure 3A, GRADUATE II, week 116
+NCT02484547	26	figure				https://doi.org/10.14283/jpad.2022.30	Figure 2a, calibrated on the Centiloid axis, high dose and placebo
+NCT02484547	78	published_contrast	-60.8	3.4	-64.2	https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761178s000lbl.pdf	Table 4, Study 1, high dose
+NCT02477800	26	figure				https://doi.org/10.14283/jpad.2022.30	Figure 2b, calibrated on the Centiloid axis, high dose and placebo
+NCT02477800	78	published_contrast			-53.5	https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761178s000lbl.pdf	Table 6, Study 2, high dose
+NCT03367403	52	figure				https://www.nationalacademies.org/cdn/materials/9fba0f73-f24c-41c7-8d0c-5c04dab08848	Slide 10, left panel, Mintun AAIC 2021 randomized phase 2 plot reproduced by Teunissen
+NCT03367403	76	published_contrast	-84.13	0.93	-85.06	https://clinicaltrials.gov/study/NCT03367403?tab=results#outcome-measures	Outcome Measures, brain amyloid plaque deposition, week 76, registry API index 5. Also Mintun et al. NEJM 2021

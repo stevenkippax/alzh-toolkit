@@ -1,0 +1,6 @@
+asset	url	sha256	used_for
+clarity.pdf	https://mediacenteratypon.nejmgroup-production.org/NEJMoa2212948.pdf	433bf5e2d213163eeb047ddb6a343c3f41f5bf31a4e4570063c79c51ea0bb1cd	Clarity AD week-52 equivalent PET figure and month-18 results
+graduate.pdf	https://discovery.ucl.ac.uk/id/eprint/10184309/1/nejmoa2304430.pdf	f8e5838bc6ddc3f27024fd89fc1b0dd88e44c1ed395302d8578215a1ceff0d71	GRADUATE I and II CDR-SB and PET
+adu.pdf	https://discovery.ucl.ac.uk/id/eprint/10146033/1/BuddHaeberlein2022_Article_TwoRandomizedPhase3StudiesOfAd.pdf	aeb2a61478e4422b3b2ac8f2d8c689e216b06e09fcf14e8f00aad526d6112a32	EMERGE and ENGAGE week-26 PET panels and week-78 CDR-SB
+don-aaic.pdf	https://www.nationalacademies.org/cdn/materials/9fba0f73-f24c-41c7-8d0c-5c04dab08848	25aceb79e2413a102bfa0993ca2449f6fd66f073b65f956919039ede588b6120	Mintun AAIC 2021 TRAILBLAZER-ALZ figure reproduced by Teunissen on slide 10
+don-registry.json	https://clinicaltrials.gov/api/v2/studies/NCT03367403	923a3c8c25beb2cb223d04a020f92cfa346e3814ba4d39d4dfb0479c797d9603	Week-76 CDR-SB and PET between-arm contrasts, captured 27 November 2026

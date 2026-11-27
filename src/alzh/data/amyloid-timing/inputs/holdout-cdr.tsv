@@ -1,0 +1,2 @@
+nct_id	active_minus_placebo_points	lower95	upper95	p_reported	active_week76_score_change	placebo_week76_score_change	active_reported_analysis_n	placebo_reported_analysis_n	source_url	locator
+NCT03367403	-0.36	-0.83	0.12	0.139	1.22	1.58	93	90	https://clinicaltrials.gov/study/NCT03367403?tab=results#outcome-measures	Outcome Measures, CDR-SB, week 76, registry API index 2, donanemab monotherapy and placebo

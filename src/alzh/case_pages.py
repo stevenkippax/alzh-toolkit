@@ -51,6 +51,7 @@ def overview():
             for k in C
         )
         + '</div><p><a href="interventions/">Compare clinical outcomes, biomarkers and harms across 12 randomized trials</a></p>'
+        + '<p><a href="amyloid-timing/">Test whether earlier amyloid lowering predicts benefit</a></p>'
         + '<p><a href="followup/">Explore the 120-trial screen, GSE48552 recount and ancestry-specific TREM2 results</a></p></section>'
     )
 
@@ -344,7 +345,7 @@ def rna(d):
 
 
 def render(out, write, files):
-    from alzh import __version__, followup_page, intervention_page, ms4a_pilot
+    from alzh import __version__, amyloid_timing_page, followup_page, intervention_page, ms4a_pilot
 
     followup_dir = out / "followup"
     followup_dir.mkdir(parents=True, exist_ok=True)
@@ -366,6 +367,13 @@ def render(out, write, files):
     (intervention_dir / "index.html").write_text(page, encoding="utf-8")
     for name, raw in intervention_assets.items():
         asset("interventions/" + name, raw)
+
+    page, timing_assets = amyloid_timing_page.render()
+    timing_dir = out / "amyloid-timing"
+    timing_dir.mkdir(parents=True, exist_ok=True)
+    (timing_dir / "index.html").write_text(page, encoding="utf-8")
+    for name, raw in timing_assets.items():
+        asset("amyloid-timing/" + name, raw)
 
     summaries = {}
     for k, label in C.items():

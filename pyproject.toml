@@ -1,6 +1,6 @@
 [project]
 name = "alzh-toolkit"
-version = "0.6.0"
+version = "0.7.0"
 description = "Rebuild, query and benchmark open Alzheimer’s research evidence across genetics, cell biology and clinical trials"
 readme = "README.md"
 license = "Apache-2.0"
