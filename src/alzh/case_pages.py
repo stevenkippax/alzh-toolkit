@@ -50,7 +50,8 @@ def overview():
             + '</p><span aria-hidden="true">→</span></a>'
             for k in C
         )
-        + '</div><p><a href="followup/">Explore the 120-trial screen, GSE48552 recount and ancestry-specific TREM2 results</a></p></section>'
+        + '</div><p><a href="interventions/">Compare clinical outcomes, biomarkers and harms across 12 randomized trials</a></p>'
+        + '<p><a href="followup/">Explore the 120-trial screen, GSE48552 recount and ancestry-specific TREM2 results</a></p></section>'
     )
 
 
@@ -343,7 +344,7 @@ def rna(d):
 
 
 def render(out, write, files):
-    from alzh import __version__, followup_page, ms4a_pilot
+    from alzh import __version__, followup_page, intervention_page, ms4a_pilot
 
     followup_dir = out / "followup"
     followup_dir.mkdir(parents=True, exist_ok=True)
@@ -358,6 +359,13 @@ def render(out, write, files):
     (followup_dir / "index.html").write_text(page)
     for name, raw in followup_assets.items():
         asset("followup/" + name, raw)
+
+    page, intervention_assets = intervention_page.render()
+    intervention_dir = out / "interventions"
+    intervention_dir.mkdir(parents=True, exist_ok=True)
+    (intervention_dir / "index.html").write_text(page, encoding="utf-8")
+    for name, raw in intervention_assets.items():
+        asset("interventions/" + name, raw)
 
     summaries = {}
     for k, label in C.items():

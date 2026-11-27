@@ -1,0 +1,584 @@
+{
+  "NCT03887455": {
+    "randomized_arms": [
+      898,
+      897
+    ],
+    "randomized_locator": "Figure 1, randomization",
+    "endpoints": [
+      {
+        "key": "cdr-sb",
+        "name": "CDR-SB",
+        "domain": "clinical",
+        "unit": "points",
+        "visit": "18 months",
+        "population": "Modified intention-to-treat",
+        "role": "primary",
+        "statistic": "Adjusted mean change",
+        "locator": "Table 2, primary efficacy endpoint",
+        "measurements": [
+          [
+            "lecanemab",
+            "1.21",
+            859
+          ],
+          [
+            "placebo",
+            "1.66",
+            875
+          ]
+        ],
+        "contrasts": [
+          [
+            "lecanemab",
+            "-0.45",
+            "-0.67",
+            "-0.23",
+            "95",
+            "<0.001",
+            "Adjusted mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "amyloid-pet",
+        "name": "Amyloid PET",
+        "domain": "biomarker",
+        "unit": "centiloids",
+        "visit": "18 months",
+        "population": "Amyloid PET substudy",
+        "role": "secondary",
+        "statistic": "Adjusted mean change",
+        "locator": "Table 2, amyloid burden on PET",
+        "measurements": [
+          [
+            "lecanemab",
+            "-55.48",
+            354
+          ],
+          [
+            "placebo",
+            "3.64",
+            344
+          ]
+        ],
+        "contrasts": [
+          [
+            "lecanemab",
+            "-59.12",
+            "-62.64",
+            "-55.60",
+            "95",
+            "<0.001",
+            "Adjusted mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "daily-function",
+        "name": "ADCS-MCI-ADL",
+        "domain": "function",
+        "unit": "points",
+        "visit": "18 months",
+        "population": "Modified intention-to-treat",
+        "role": "secondary",
+        "statistic": "Adjusted mean change",
+        "locator": "Table 2, ADCS-MCI-ADL",
+        "measurements": [
+          [
+            "lecanemab",
+            "-3.5",
+            783
+          ],
+          [
+            "placebo",
+            "-5.5",
+            796
+          ]
+        ],
+        "contrasts": [
+          [
+            "lecanemab",
+            "2.0",
+            "1.2",
+            "2.8",
+            "95",
+            "<0.001",
+            "Adjusted mean difference"
+          ]
+        ]
+      }
+    ],
+    "harms": [
+      [
+        "Serious adverse events",
+        "Table 3, Adverse Events",
+        "18-month double-blind trial",
+        [
+          [
+            126,
+            898
+          ],
+          [
+            101,
+            897
+          ]
+        ]
+      ],
+      [
+        "All-cause deaths",
+        "Table 3, Adverse Events",
+        "18-month double-blind trial",
+        [
+          [
+            6,
+            898
+          ],
+          [
+            7,
+            897
+          ]
+        ]
+      ],
+      [
+        "ARIA-E (protocol MRI)",
+        "Table 3, Adverse Events",
+        "18-month double-blind trial",
+        [
+          [
+            113,
+            898
+          ],
+          [
+            15,
+            897
+          ]
+        ]
+      ],
+      [
+        "Infusion-related reactions",
+        "Table 3, Adverse Events",
+        "18-month double-blind trial",
+        [
+          [
+            237,
+            898
+          ],
+          [
+            66,
+            897
+          ]
+        ]
+      ]
+    ]
+  },
+  "NCT02484547": {
+    "endpoints": [
+      {
+        "key": "amyloid-pet",
+        "name": "Amyloid PET",
+        "domain": "biomarker",
+        "unit": "SUVR",
+        "visit": "Week 78",
+        "population": "Amyloid PET substudy, high-dose contrast",
+        "role": "exploratory",
+        "statistic": "Adjusted mean change",
+        "locator": "Figure 2 and Results, amyloid PET at week 78",
+        "measurements": [],
+        "contrasts": [
+          [
+            "high",
+            "-0.278",
+            "-0.306",
+            "-0.250",
+            "95",
+            "<0.0001",
+            "Adjusted mean difference"
+          ]
+        ]
+      }
+    ],
+    "harms": [
+      [
+        "ARIA-E (protocol MRI)",
+        "Table 3, safety MRI population",
+        "Placebo-controlled period, MRI-evaluable safety cohort",
+        [
+          [
+            140,
+            537
+          ],
+          [
+            188,
+            541
+          ],
+          [
+            13,
+            544
+          ]
+        ]
+      ]
+    ]
+  },
+  "NCT02477800": {
+    "endpoints": [
+      {
+        "key": "amyloid-pet",
+        "name": "Amyloid PET",
+        "domain": "biomarker",
+        "unit": "SUVR",
+        "visit": "Week 78",
+        "population": "Amyloid PET substudy, high-dose contrast",
+        "role": "exploratory",
+        "statistic": "Adjusted mean change",
+        "locator": "Figure 2 and Results, amyloid PET at week 78",
+        "measurements": [],
+        "contrasts": [
+          [
+            "high",
+            "-0.232",
+            "-0.256",
+            "-0.208",
+            "95",
+            "<0.0001",
+            "Adjusted mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "cdr-sb",
+        "name": "CDR-SB",
+        "domain": "clinical",
+        "unit": "points",
+        "visit": "Week 78",
+        "population": "Randomized and dosed, final efficacy model",
+        "role": "primary",
+        "statistic": "Adjusted mean change",
+        "locator": "Table 2, ENGAGE CDR-SB",
+        "measurements": [],
+        "contrasts": [
+          [
+            "low",
+            "-0.18",
+            "-0.47",
+            "0.11",
+            "95",
+            "0.225",
+            "Adjusted mean difference"
+          ],
+          [
+            "high",
+            "0.03",
+            "-0.26",
+            "0.33",
+            "95",
+            "0.833",
+            "Adjusted mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "daily-function",
+        "name": "ADCS-MCI-ADL",
+        "domain": "function",
+        "unit": "points",
+        "visit": "Week 78",
+        "population": "Randomized and dosed, final efficacy model",
+        "role": "secondary",
+        "statistic": "Adjusted mean change",
+        "locator": "Table 2, ENGAGE ADCS-ADL-MCI",
+        "measurements": [],
+        "contrasts": [
+          [
+            "low",
+            "0.7",
+            "-0.2",
+            "1.6",
+            "95",
+            "0.123",
+            "Adjusted mean difference"
+          ],
+          [
+            "high",
+            "0.7",
+            "-0.2",
+            "1.6",
+            "95",
+            "0.151",
+            "Adjusted mean difference"
+          ]
+        ]
+      }
+    ],
+    "harms": [
+      [
+        "ARIA-E (protocol MRI)",
+        "Table 3, safety MRI population",
+        "Placebo-controlled period, MRI-evaluable safety cohort",
+        [
+          [
+            141,
+            545
+          ],
+          [
+            199,
+            554
+          ],
+          [
+            16,
+            532
+          ]
+        ]
+      ]
+    ]
+  },
+  "NCT01409915": {
+    "endpoints": [
+      {
+        "key": "mmse-eot",
+        "name": "MMSE (change vs placebo)",
+        "domain": "clinical",
+        "unit": "points",
+        "visit": "End of treatment (3 weeks)",
+        "population": "40 treated, mixed model",
+        "role": "secondary",
+        "statistic": "Mixed-model difference in change",
+        "locator": "Figure 2A and Table S6",
+        "measurements": [],
+        "contrasts": [
+          [
+            "sargramostim",
+            "1.80",
+            "0.12",
+            "3.49",
+            "95",
+            "0.0370",
+            "Mixed-model difference in change"
+          ]
+        ]
+      },
+      {
+        "key": "mmse-fu1",
+        "name": "MMSE (change vs placebo)",
+        "domain": "clinical",
+        "unit": "points",
+        "visit": "45 days after treatment",
+        "population": "40 treated, mixed model",
+        "role": "secondary",
+        "statistic": "Mixed-model difference in change",
+        "locator": "Figure 2A and Table S6",
+        "measurements": [],
+        "contrasts": [
+          [
+            "sargramostim",
+            "1.75",
+            "0.21",
+            "3.29",
+            "95",
+            "0.0272",
+            "Mixed-model difference in change"
+          ]
+        ]
+      },
+      {
+        "key": "plasma-abeta40",
+        "name": "Plasma Aβ40",
+        "domain": "biomarker",
+        "unit": "percent",
+        "visit": "End of treatment",
+        "population": "Blood biomarkers, exploratory",
+        "role": "exploratory",
+        "statistic": "Reported relative change",
+        "locator": "Results, AD-related biomarkers",
+        "measurements": [],
+        "contrasts": [
+          [
+            "sargramostim",
+            "10",
+            null,
+            null,
+            null,
+            "0.0105",
+            "Reported relative change vs placebo"
+          ]
+        ]
+      },
+      {
+        "key": "plasma-tau",
+        "name": "Plasma total tau",
+        "domain": "biomarker",
+        "unit": "percent",
+        "visit": "End of treatment",
+        "population": "Blood biomarkers, exploratory",
+        "role": "exploratory",
+        "statistic": "Reported relative change",
+        "locator": "Results, AD-related biomarkers",
+        "measurements": [],
+        "contrasts": [
+          [
+            "sargramostim",
+            "-24",
+            null,
+            null,
+            null,
+            "0.0174",
+            "Reported relative change vs placebo"
+          ]
+        ]
+      }
+    ]
+  },
+  "NCT03402659": {
+    "endpoints": [
+      {
+        "key": "hvlt-r",
+        "name": "HVLT-R combined recall",
+        "domain": "clinical",
+        "unit": "z-score",
+        "visit": "Week 24",
+        "population": "Paper mixed-model efficacy analysis",
+        "role": "primary",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2, HVLT-R total and delayed recall",
+        "measurements": [
+          [
+            "neflamapimod",
+            "-0.17",
+            78
+          ],
+          [
+            "placebo",
+            "-0.13",
+            82
+          ]
+        ],
+        "contrasts": [
+          [
+            "neflamapimod",
+            "-0.03",
+            "-0.23",
+            "0.16",
+            "95",
+            "NS",
+            "Mixed-model difference in change"
+          ]
+        ]
+      }
+    ]
+  },
+  "NCT05318976": {
+    "endpoints": [
+      {
+        "key": "emacc",
+        "name": "EMACC",
+        "domain": "clinical",
+        "unit": "z-score",
+        "visit": "Week 24",
+        "population": "mITT, evaluated at week 24 (111 active, 58 placebo)",
+        "role": "primary",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2 and Results, primary cognitive outcome",
+        "measurements": [],
+        "contrasts": [
+          [
+            "xpro1595",
+            "-0.018",
+            "-0.086",
+            "0.051",
+            "90",
+            "0.672",
+            "MMRM least-squares mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "cdr-sb",
+        "name": "CDR-SB",
+        "domain": "clinical",
+        "unit": "points",
+        "visit": "Week 24",
+        "population": "mITT, evaluated at week 24 (120 active, 59 placebo)",
+        "role": "secondary",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2, CDR-SB",
+        "contrasts": [
+          [
+            "xpro1595",
+            "-0.11",
+            "-0.42",
+            "0.19",
+            "90",
+            "0.55",
+            "MMRM least-squares mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "daily-function",
+        "name": "Everyday Cognition (E-Cog)",
+        "domain": "function",
+        "unit": "points",
+        "visit": "Week 24",
+        "population": "mITT, evaluated at week 24 (119 active, 58 placebo)",
+        "role": "secondary",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2, ECog",
+        "contrasts": [
+          [
+            "xpro1595",
+            "0.07",
+            "-0.06",
+            "0.20",
+            "90",
+            "0.38",
+            "MMRM least-squares mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "plasma-ptau217",
+        "name": "Plasma p-tau217",
+        "domain": "biomarker",
+        "unit": "reported scale",
+        "visit": "Week 24",
+        "population": "mITT, evaluated at week 24 (81 active, 41 placebo)",
+        "role": "exploratory",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2 and Results, biomarker outcomes",
+        "contrasts": [
+          [
+            "xpro1595",
+            "0.08",
+            "0.007",
+            "0.155",
+            "90",
+            "0.07",
+            "MMRM least-squares mean difference"
+          ]
+        ]
+      },
+      {
+        "key": "plasma-gfap",
+        "name": "Plasma GFAP",
+        "domain": "biomarker",
+        "unit": "reported scale",
+        "visit": "Week 24",
+        "population": "mITT, evaluated at week 24 (85 active, 38 placebo)",
+        "role": "exploratory",
+        "statistic": "Least-squares mean change",
+        "locator": "Table 2 and Results, biomarker outcomes",
+        "contrasts": [
+          [
+            "xpro1595",
+            "-0.01",
+            "-0.084",
+            "0.057",
+            "90",
+            "0.749",
+            "MMRM least-squares mean difference"
+          ]
+        ]
+      }
+    ]
+  }
+}

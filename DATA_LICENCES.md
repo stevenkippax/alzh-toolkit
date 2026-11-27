@@ -1,6 +1,6 @@
 # Data licences
 
-This repository contains code only. The database you build from it keeps the terms of each upstream source.
+This repository contains code and selected evidence releases. The database you build from it keeps the terms of each upstream source.
 The `sources` table in every build records the licence, version and retrieval date of each one, and every row
 carries the `source_id` it came from. Check the current terms on each source's site before you republish.
 
@@ -54,3 +54,7 @@ The 0.3.0 evidence packets are distributed separately from the core SQLite snaps
 ## Open-data follow-up
 
 The 120 design and outcome decisions and the GSE48552 count outputs are project analyses. Credit the trial investigators and ClinicalTrials.gov for the registered trial designs, the cited primary outcome sources for adjudication, and Lau et al. for GSE48552. The repository contains derived per-library counts and links to the public FASTQs. Wang et al. published their TREM2 supplementary workbook under the article’s CC BY 4.0 terms. The regional extract retains the authors’ European significance filter and original workbook row numbers. Cite Hou et al. for the CABLE replication value and Liu and Yu for the separately reported ADNI comparison. Their source records retain their respective terms. [Registry](https://clinicaltrials.gov/data-api/about-api) · [GSE48552](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48552) · [Wang study and license](https://doi.org/10.1186/s13024-023-00687-4) · [Hou study](https://doi.org/10.1016/j.neurobiolaging.2019.05.008) · [Liu and Yu study](https://doi.org/10.3389/fnagi.2019.00297)
+
+## Twelve-trial intervention release
+
+The intervention package contains a factual projection of selected aggregate ClinicalTrials.gov measurements and safety counts, plus factual transcriptions from the cited primary trial publications. Each export carries source links, exact locators and the pinned API release receipt. Credit the U.S. National Library of Medicine, ClinicalTrials.gov and the original submitters and authors. Source material retains its terms. The original annotations may be reused under CC BY 4.0 with attribution to alzh.ai. [Source and replay notes](src/alzh/data/interventions/methods.md) · [ClinicalTrials.gov terms](https://clinicaltrials.gov/about-site/terms-conditions)

@@ -6,6 +6,14 @@ Explore the genetics, molecular biology and clinical trial evidence for Alzheime
 
 These analyses run from the installed release without an account or a database download.
 
+### Compare 12 randomized intervention trials
+
+Start with lecanemab in Clarity AD and gantenerumab in GRADUATE I and II. Explore trial arms, clinical and biological outcomes, and adverse events with original denominators and source locators. [Search trial evidence](https://map.alzh.ai/research/interventions/) · [Methods and column definitions](src/alzh/data/interventions/methods.md)
+
+```sh
+uvx --from git+https://github.com/stevenkippax/alzh-toolkit@v0.6.0 alzh evidence interventions --out ./intervention-evidence
+```
+
 ### MS4A–TREM2 replication pilot
 
 The pilot joins human genetics and the randomized INVOKE-2 result, then specifies what would change the next human microglia experiment. Replay the archived discovery result with `alzh evidence ms4a-trem2 discovery`. Run the independent regional comparison with `alzh evidence ms4a-trem2 run cohort.json`. [Research page](https://map.alzh.ai/research/cases/trem2-replication/#next-experiment) · [Protocol and cohort file formats](src/alzh/data/ms4a-pilot/protocol.md)

@@ -1,0 +1,2774 @@
+{
+  "NCT03444870": {
+    "flow": {
+      "FG000": 486,
+      "FG001": 499
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 95,
+        "seriousNumAtRisk": 481,
+        "deathsNumAffected": 11,
+        "deathsNumAtRisk": 481
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 76,
+        "seriousNumAtRisk": 503,
+        "deathsNumAffected": 3,
+        "deathsNumAtRisk": 503
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "485"
+              },
+              {
+                "groupId": "OG001",
+                "value": "499"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3.65",
+                    "spread": "0.16"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3.35",
+                    "spread": "0.14"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in adjusted mean",
+            "paramValue": "-0.31",
+            "pValue": "0.0954",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.66",
+            "ciUpperLimit": "0.05"
+          }
+        ]
+      },
+      "3": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "479"
+              },
+              {
+                "groupId": "OG001",
+                "value": "497"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-12.32",
+                    "spread": "0.68"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-11.21",
+                    "spread": "0.60"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in adjusted mean",
+            "paramValue": "1.11",
+            "pValue": "0.1729",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.48",
+            "ciUpperLimit": "2.70"
+          }
+        ]
+      },
+      "12": {
+        "type": "SECONDARY",
+        "paramType": "COUNT_OF_PARTICIPANTS",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "476"
+              },
+              {
+                "groupId": "OG001",
+                "value": "497"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "105"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      },
+      "16": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "41"
+              },
+              {
+                "groupId": "OG001",
+                "value": "49"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "9.06",
+                    "spread": "3.046"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-57.38",
+                    "spread": "2.841"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in adjusted means",
+            "paramValue": "-66.44",
+            "pValue": "<.0001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-74.71",
+            "ciUpperLimit": "-58.16"
+          }
+        ]
+      }
+    }
+  },
+  "NCT03443973": {
+    "flow": {
+      "FG000": 477,
+      "FG001": 498
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 63,
+        "seriousNumAtRisk": 474,
+        "deathsNumAffected": 5,
+        "deathsNumAtRisk": 477
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 61,
+        "seriousNumAtRisk": 501,
+        "deathsNumAffected": 7,
+        "deathsNumAtRisk": 498
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "477"
+              },
+              {
+                "groupId": "OG001",
+                "value": "497"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3.01",
+                    "spread": "0.15"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "2.82",
+                    "spread": "0.14"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in Adjusted mean",
+            "paramValue": "-0.19",
+            "pValue": "0.2998",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.55",
+            "ciUpperLimit": "0.17"
+          }
+        ]
+      },
+      "7": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "475"
+              },
+              {
+                "groupId": "OG001",
+                "value": "496"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-9.26",
+                    "spread": "0.62"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-8.44",
+                    "spread": "0.58"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in adjusted mean",
+            "paramValue": "0.82",
+            "pValue": "0.2918",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.70",
+            "ciUpperLimit": "2.34"
+          }
+        ]
+      },
+      "16": {
+        "type": "SECONDARY",
+        "paramType": "COUNT_OF_PARTICIPANTS",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "470"
+              },
+              {
+                "groupId": "OG001",
+                "value": "496"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "18"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "128"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      },
+      "20": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "44"
+              },
+              {
+                "groupId": "OG001",
+                "value": "40"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8.46",
+                    "spread": "2.768"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-48.00",
+                    "spread": "2.845"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference in adjusted means",
+            "paramValue": "-56.46",
+            "pValue": "<.0001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-64.36",
+            "ciUpperLimit": "-48.56"
+          }
+        ]
+      }
+    }
+  },
+  "NCT04437511": {
+    "flow": {
+      "FG000": 860,
+      "FG001": 876
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 148,
+        "seriousNumAtRisk": 853,
+        "deathsNumAffected": 16,
+        "deathsNumAtRisk": 853
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 138,
+        "seriousNumAtRisk": 874,
+        "deathsNumAffected": 10,
+        "deathsNumAtRisk": 874
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "775"
+              },
+              {
+                "groupId": "OG001",
+                "value": "824"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-10.19",
+                    "spread": "0.53"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-13.11",
+                    "spread": "0.50"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean change difference (Final Values)",
+            "paramValue": "2.92",
+            "pValue": "<0.001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "1.508",
+            "ciUpperLimit": "4.331"
+          }
+        ]
+      },
+      "1": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "533"
+              },
+              {
+                "groupId": "OG001",
+                "value": "560"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-6.02",
+                    "spread": "0.50"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-9.27",
+                    "spread": "0.49"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean change difference (Final Values)",
+            "paramValue": "3.25",
+            "pValue": "<0.001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "1.883",
+            "ciUpperLimit": "4.618"
+          }
+        ]
+      },
+      "6": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "794"
+              },
+              {
+                "groupId": "OG001",
+                "value": "838"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.72",
+                    "spread": "0.096"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "2.42",
+                    "spread": "0.092"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean change difference (Final Values)",
+            "paramValue": "-0.70",
+            "pValue": "<0.001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.95",
+            "ciUpperLimit": "-0.45"
+          }
+        ]
+      },
+      "8": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "780"
+              },
+              {
+                "groupId": "OG001",
+                "value": "826"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-4.42",
+                    "spread": "0.32"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-6.13",
+                    "spread": "0.30"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean change difference (Final Values)",
+            "paramValue": "1.70",
+            "pValue": "0.0001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "0.840",
+            "ciUpperLimit": "2.566"
+          }
+        ]
+      },
+      "10": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "765"
+              },
+              {
+                "groupId": "OG001",
+                "value": "812"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-87.03",
+                    "spread": "0.950"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.67",
+                    "spread": "0.909"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean change difference (Final Values)",
+            "paramValue": "-86.37",
+            "pValue": "<0.0001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-88.87",
+            "ciUpperLimit": "-83.87"
+          }
+        ]
+      }
+    },
+    "aria": [
+      {
+        "groupId": "EG000",
+        "numAffected": 200,
+        "numAtRisk": 853
+      },
+      {
+        "groupId": "EG001",
+        "numAffected": 17,
+        "numAtRisk": 874
+      }
+    ]
+  },
+  "NCT02484547": {
+    "flow": {
+      "FG000": 548,
+      "FG001": 543,
+      "FG002": 547
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 81,
+        "seriousNumAtRisk": 547,
+        "deathsNumAffected": 5,
+        "deathsNumAtRisk": 547
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 72,
+        "seriousNumAtRisk": 544,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 544
+      },
+      {
+        "id": "EG002",
+        "seriousNumAffected": 73,
+        "seriousNumAtRisk": 547,
+        "deathsNumAffected": 6,
+        "deathsNumAtRisk": 547
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "288"
+              },
+              {
+                "groupId": "OG001",
+                "value": "290"
+              },
+              {
+                "groupId": "OG002",
+                "value": "299"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.74",
+                    "spread": "0.115"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.47",
+                    "spread": "0.116"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1.35",
+                    "spread": "0.115"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference",
+            "paramValue": "-0.26",
+            "pValue": "0.0901",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.569",
+            "ciUpperLimit": "0.041"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference",
+            "paramValue": "-0.39",
+            "pValue": "0.0120",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.694",
+            "ciUpperLimit": "-0.086"
+          }
+        ]
+      },
+      "3": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "283"
+              },
+              {
+                "groupId": "OG001",
+                "value": "286"
+              },
+              {
+                "groupId": "OG002",
+                "value": "295"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-4.3",
+                    "spread": "0.38"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-3.5",
+                    "spread": "0.38"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-2.5",
+                    "spread": "0.38"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference",
+            "paramValue": "0.7",
+            "pValue": "0.1515",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.27",
+            "ciUpperLimit": "1.73"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference",
+            "paramValue": "1.7",
+            "pValue": "0.0006",
+            "ciPctValue": "95",
+            "ciLowerLimit": "0.75",
+            "ciUpperLimit": "2.74"
+          }
+        ]
+      }
+    }
+  },
+  "NCT02477800": {
+    "flow": {
+      "FG000": 545,
+      "FG001": 547,
+      "FG002": 555
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 70,
+        "seriousNumAtRisk": 540,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 540
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 76,
+        "seriousNumAtRisk": 549,
+        "deathsNumAffected": 3,
+        "deathsNumAtRisk": 549
+      },
+      {
+        "id": "EG002",
+        "seriousNumAffected": 79,
+        "seriousNumAtRisk": 558,
+        "deathsNumAffected": 2,
+        "deathsNumAtRisk": 558
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "333"
+              },
+              {
+                "groupId": "OG001",
+                "value": "331"
+              },
+              {
+                "groupId": "OG002",
+                "value": "295"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.56",
+                    "spread": "0.108"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.38",
+                    "spread": "0.108"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1.59",
+                    "spread": "0.111"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference from Placebo",
+            "paramValue": "0.110",
+            "pValue": "0.2250",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.469",
+            "ciUpperLimit": "0.403"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference from late start group",
+            "paramValue": "0.03",
+            "pValue": "0.8330",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.262",
+            "ciUpperLimit": "0.326"
+          }
+        ]
+      },
+      "3": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "331"
+              },
+              {
+                "groupId": "OG001",
+                "value": "330"
+              },
+              {
+                "groupId": "OG002",
+                "value": "298"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-3.8",
+                    "spread": "0.35"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-3.1",
+                    "spread": "0.35"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-3.1",
+                    "spread": "0.35"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Difference from Placebo",
+            "paramValue": "0.7",
+            "pValue": "0.1225",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.19",
+            "ciUpperLimit": "1.64"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference from late start group",
+            "paramValue": "0.7",
+            "pValue": "0.1506",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.25",
+            "ciUpperLimit": "1.61"
+          }
+        ]
+      }
+    }
+  },
+  "NCT02008357": {
+    "flow": {
+      "FG000": 578,
+      "FG001": 591
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 171,
+        "seriousNumAtRisk": 572,
+        "deathsNumAffected": 6,
+        "deathsNumAtRisk": 572
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 156,
+        "seriousNumAtRisk": 591,
+        "deathsNumAffected": 7,
+        "deathsNumAtRisk": 591
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "564"
+              },
+              {
+                "groupId": "OG001",
+                "value": "583"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-1.43",
+                    "spread": "0.21"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-1.13",
+                    "spread": "0.16"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean difference (Final Values)",
+            "paramValue": "-0.30",
+            "pValue": "0.260",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.816",
+            "ciUpperLimit": "0.220"
+          }
+        ]
+      },
+      "4": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "408"
+              },
+              {
+                "groupId": "OG001",
+                "value": "423"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-2.29",
+                    "spread": "0.24"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-1.70",
+                    "spread": "0.24"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean difference (Final Values)",
+            "paramValue": "-0.59",
+            "pValue": "0.082",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-1.265",
+            "ciUpperLimit": "0.076"
+          }
+        ]
+      },
+      "6": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "462"
+              },
+              {
+                "groupId": "OG001",
+                "value": "477"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "0.066",
+                    "spread": "0.0052"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0.108",
+                    "spread": "0.0051"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "LS Mean difference (Final Values)",
+            "paramValue": "-0.042",
+            "pValue": "<0.001",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.057",
+            "ciUpperLimit": "-0.028"
+          }
+        ]
+      }
+    }
+  },
+  "NCT01953601": {
+    "flow": {
+      "FG000": 485,
+      "FG001": 484,
+      "FG002": 485
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 124,
+        "seriousNumAtRisk": 483,
+        "deathsNumAffected": 3,
+        "deathsNumAtRisk": 483
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 101,
+        "seriousNumAtRisk": 484,
+        "deathsNumAffected": 1,
+        "deathsNumAtRisk": 484
+      },
+      {
+        "id": "EG002",
+        "seriousNumAffected": 96,
+        "seriousNumAtRisk": 484,
+        "deathsNumAffected": 3,
+        "deathsNumAtRisk": 484
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "95% Confidence Interval",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "465"
+              },
+              {
+                "groupId": "OG001",
+                "value": "458"
+              },
+              {
+                "groupId": "OG002",
+                "value": "469"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.6",
+                    "lowerLimit": "1.4",
+                    "upperLimit": "1.9"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "2.0",
+                    "lowerLimit": "1.8",
+                    "upperLimit": "2.3"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1.6",
+                    "lowerLimit": "1.3",
+                    "upperLimit": "1.8"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Mean (LSM)",
+            "paramValue": "0.1",
+            "pValue": "0.6734",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "-0.3",
+            "ciUpperLimit": "0.4"
+          },
+          {
+            "groupIds": [
+              "OG001",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Means (LSM)",
+            "paramValue": "0.4",
+            "pValue": "0.0141",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "0.0",
+            "ciUpperLimit": "0.8"
+          }
+        ]
+      },
+      "11": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "95% Confidence Interval",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "469"
+              },
+              {
+                "groupId": "OG001",
+                "value": "462"
+              },
+              {
+                "groupId": "OG002",
+                "value": "472"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-5.2",
+                    "lowerLimit": "-6.1",
+                    "upperLimit": "-4.3"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-5.8",
+                    "lowerLimit": "-6.8",
+                    "upperLimit": "-4.8"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-4.1",
+                    "lowerLimit": "-5.0",
+                    "upperLimit": "-3.3"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Mean (LSM)",
+            "paramValue": "-1.0",
+            "pValue": "0.0960",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "-2.4",
+            "ciUpperLimit": "0.4"
+          },
+          {
+            "groupIds": [
+              "OG001",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Mean (LSM)",
+            "paramValue": "-1.7",
+            "pValue": "0.0110",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "-3.2",
+            "ciUpperLimit": "-0.2"
+          }
+        ]
+      },
+      "10": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "95% Confidence Interval",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "63"
+              },
+              {
+                "groupId": "OG001",
+                "value": "59"
+              },
+              {
+                "groupId": "OG002",
+                "value": "65"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-0.03",
+                    "lowerLimit": "-0.04",
+                    "upperLimit": "-0.03"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.04",
+                    "lowerLimit": "-0.05",
+                    "upperLimit": "-0.04"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "0.02",
+                    "lowerLimit": "0.02",
+                    "upperLimit": "0.03"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Mean (LSM)",
+            "paramValue": "-0.05",
+            "pValue": "<0.0001",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "-0.06",
+            "ciUpperLimit": "-0.04"
+          },
+          {
+            "groupIds": [
+              "OG001",
+              "OG002"
+            ],
+            "paramType": "Difference in Least Squares Mean (LSM)",
+            "paramValue": "-0.06",
+            "pValue": "<0.0001",
+            "ciPctValue": "97.51",
+            "ciLowerLimit": "-0.07",
+            "ciUpperLimit": "-0.05"
+          }
+        ]
+      }
+    }
+  },
+  "NCT04592874": {
+    "flow": {
+      "FG000": 97,
+      "FG001": 94,
+      "FG002": 77,
+      "FG003": 88
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 14,
+        "seriousNumAtRisk": 97,
+        "deathsNumAffected": 1,
+        "deathsNumAtRisk": 97
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 12,
+        "seriousNumAtRisk": 94,
+        "deathsNumAffected": 1,
+        "deathsNumAtRisk": 94
+      },
+      {
+        "id": "EG002",
+        "seriousNumAffected": 10,
+        "seriousNumAtRisk": 77,
+        "deathsNumAffected": 1,
+        "deathsNumAtRisk": 77
+      },
+      {
+        "id": "EG003",
+        "seriousNumAffected": 7,
+        "seriousNumAtRisk": 88,
+        "deathsNumAffected": 1,
+        "deathsNumAtRisk": 88
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002",
+          "OG003"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "89"
+              },
+              {
+                "groupId": "OG001",
+                "value": "87"
+              },
+              {
+                "groupId": "OG002",
+                "value": "92"
+              },
+              {
+                "groupId": "OG003",
+                "value": "88"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "Week 24 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.02",
+                    "spread": "0.197"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0.80",
+                    "spread": "0.190"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1.07",
+                    "spread": "0.196"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "1.15",
+                    "spread": "0.180"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 48 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.68",
+                    "spread": "0.256"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.61",
+                    "spread": "0.256"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1.95",
+                    "spread": "0.259"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "1.68",
+                    "spread": "0.236"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 72 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2.61",
+                    "spread": "0.366"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "2.93",
+                    "spread": "0.358"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "2.12",
+                    "spread": "0.372"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "2.25",
+                    "spread": "0.324"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 96 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3.17",
+                    "spread": "0.488"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3.61",
+                    "spread": "0.498"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "3.31",
+                    "spread": "0.506"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "3.48",
+                    "spread": "0.435"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG002",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.17",
+            "pValue": "0.7975",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-1.49",
+            "ciUpperLimit": "1.15"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.31",
+            "pValue": "0.6341",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-1.61",
+            "ciUpperLimit": "0.98"
+          },
+          {
+            "groupIds": [
+              "OG001",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "0.13",
+            "pValue": "0.8489",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-1.18",
+            "ciUpperLimit": "1.43"
+          }
+        ]
+      },
+      "4": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001",
+          "OG002",
+          "OG003"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "89"
+              },
+              {
+                "groupId": "OG001",
+                "value": "87"
+              },
+              {
+                "groupId": "OG002",
+                "value": "92"
+              },
+              {
+                "groupId": "OG003",
+                "value": "88"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "Week 24 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-1.60",
+                    "spread": "0.608"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.99",
+                    "spread": "0.594"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-2.45",
+                    "spread": "0.607"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "-0.67",
+                    "spread": "0.559"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 48 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-2.95",
+                    "spread": "0.808"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-3.11",
+                    "spread": "0.811"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-3.46",
+                    "spread": "0.828"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "-2.73",
+                    "spread": "0.744"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 72 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-6.41",
+                    "spread": "1.183"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-6.57",
+                    "spread": "1.159"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-6.80",
+                    "spread": "1.201"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "-5.36",
+                    "spread": "1.063"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Week 96 Change from Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-8.50",
+                    "spread": "1.517"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-7.80",
+                    "spread": "1.549"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-7.44",
+                    "spread": "1.570"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "-7.97",
+                    "spread": "1.368"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.53",
+            "pValue": "0.7945",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-4.57",
+            "ciUpperLimit": "3.51"
+          },
+          {
+            "groupIds": [
+              "OG001",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "0.16",
+            "pValue": "0.9371",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-3.92",
+            "ciUpperLimit": "4.25"
+          },
+          {
+            "groupIds": [
+              "OG002",
+              "OG003"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "0.53",
+            "pValue": "0.7991",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-3.58",
+            "ciUpperLimit": "4.64"
+          }
+        ]
+      }
+    },
+    "aria": [
+      {
+        "groupId": "EG000",
+        "numAffected": 21,
+        "numAtRisk": 97
+      },
+      {
+        "groupId": "EG001",
+        "numAffected": 22,
+        "numAtRisk": 94
+      },
+      {
+        "groupId": "EG002",
+        "numAffected": 17,
+        "numAtRisk": 77
+      },
+      {
+        "groupId": "EG003",
+        "numAffected": 1,
+        "numAtRisk": 88
+      }
+    ]
+  },
+  "NCT01409915": {
+    "flow": {
+      "FG000": 21,
+      "FG001": 23
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 1,
+        "seriousNumAtRisk": 21,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 21
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 1,
+        "seriousNumAtRisk": 23,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 23
+      }
+    ],
+    "endpoints": {
+      "1": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Deviation",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "20"
+              },
+              {
+                "groupId": "OG001",
+                "value": "20"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "17.10",
+                    "spread": "4.57"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "20.75",
+                    "spread": "4.97"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "End of Treatment (3 weeks)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "18.55",
+                    "spread": "4.99"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "20.40",
+                    "spread": "5.28"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Follow-up 1 (45 days post treatment)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "18.00",
+                    "spread": "5.52"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "19.90",
+                    "spread": "5.19"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Follow-up 2 (90 days pot treatment)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "17.10",
+                    "spread": "5.78"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "19.40",
+                    "spread": "5.47"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      },
+      "3": {
+        "type": "OTHER_PRE_SPECIFIED",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Deviation",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "20"
+              },
+              {
+                "groupId": "OG001",
+                "value": "20"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "Baseline",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "56.50",
+                    "spread": "12.30"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "62.75",
+                    "spread": "8.98"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "End of Treatment (3 weeks)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "57.00",
+                    "spread": "11.93"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "61.85",
+                    "spread": "9.32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Follow-up 1 (45 days post treatment)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "53.35",
+                    "spread": "14.02"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "59.85",
+                    "spread": "9.05"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Follow-up 2 (90 days post treatment)",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "53.30",
+                    "spread": "15.00"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "60.30",
+                    "spread": "9.00"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      }
+    }
+  },
+  "NCT03402659": {
+    "flow": {
+      "FG000": 83,
+      "FG001": 78
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 3,
+        "seriousNumAtRisk": 83,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 83
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 2,
+        "seriousNumAtRisk": 78,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 78
+      }
+    ],
+    "endpoints": {
+      "2": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "78"
+              },
+              {
+                "groupId": "OG001",
+                "value": "74"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1.0",
+                    "spread": "0.20"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.1",
+                    "spread": "0.21"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "0.1",
+            "pValue": "0.806",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-0.4",
+            "ciUpperLimit": "0.6"
+          }
+        ]
+      },
+      "4": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "68"
+              },
+              {
+                "groupId": "OG001",
+                "value": "62"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10.0",
+                    "spread": "6.83"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-8.6",
+                    "spread": "7.36"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-18.8",
+            "pValue": "0.031",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-35.8",
+            "ciUpperLimit": "-1.8"
+          }
+        ]
+      },
+      "5": {
+        "type": "SECONDARY",
+        "paramType": "MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "68"
+              },
+              {
+                "groupId": "OG001",
+                "value": "62"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "0.9",
+                    "spread": "0.63"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-1.1",
+                    "spread": "0.68"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-2.0",
+            "pValue": "0.012",
+            "ciPctValue": "95",
+            "ciLowerLimit": "-3.6",
+            "ciUpperLimit": "-0.5"
+          }
+        ]
+      }
+    }
+  },
+  "NCT05318976": {
+    "flow": {
+      "FG000": 140,
+      "FG001": 67
+    },
+    "safety": [
+      {
+        "id": "EG000",
+        "seriousNumAffected": 8,
+        "seriousNumAtRisk": 139,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 139
+      },
+      {
+        "id": "EG001",
+        "seriousNumAffected": 5,
+        "seriousNumAtRisk": 67,
+        "deathsNumAffected": 0,
+        "deathsNumAtRisk": 67
+      }
+    ],
+    "endpoints": {
+      "0": {
+        "type": "PRIMARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "134"
+              },
+              {
+                "groupId": "OG001",
+                "value": "66"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "0.05",
+                    "spread": "0.04"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0.07",
+                    "spread": "0.05"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      },
+      "1": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "134"
+              },
+              {
+                "groupId": "OG001",
+                "value": "66"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "0.21",
+                    "spread": "0.19"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0.33",
+                    "spread": "0.23"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      },
+      "2": {
+        "type": "SECONDARY",
+        "paramType": "LEAST_SQUARES_MEAN",
+        "dispersionType": "Standard Error",
+        "groups": [
+          "OG000",
+          "OG001"
+        ],
+        "counts": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "134"
+              },
+              {
+                "groupId": "OG001",
+                "value": "66"
+              }
+            ]
+          }
+        ],
+        "classes": [
+          {
+            "label": "",
+            "categories": [
+              {
+                "label": "",
+                "values": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-0.02",
+                    "spread": "0.10"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.09",
+                    "spread": "0.11"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "analyses": []
+      }
+    }
+  }
+}

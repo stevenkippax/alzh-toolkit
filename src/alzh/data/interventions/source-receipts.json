@@ -1,0 +1,78 @@
+{
+  "processed": "2026-11-27T10:00:05",
+  "captured": "2026-11-27T22:42:34+00:00",
+  "records": {
+    "NCT03887455": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03887455",
+      "sha256": "aa0d1a8d8bccc3b0e758f496c3841a5ca79668a4dc059aac152ed67adc9a9ba8",
+      "has_results": false,
+      "last_update": "2026-10-06"
+    },
+    "NCT03444870": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03444870",
+      "sha256": "321453047f60ae0574435a49b142acf5c7f9a4a153c2fc266438bf7416fd217e",
+      "has_results": true,
+      "last_update": "2024-01-30"
+    },
+    "NCT03443973": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03443973",
+      "sha256": "2d6fe267efefab332ac8b806b07a335ab9c5458eb49ed8ce710cf5f11bd334d4",
+      "has_results": true,
+      "last_update": "2024-01-17"
+    },
+    "NCT04437511": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04437511",
+      "sha256": "1261dc360cb2f6dad6f39c01cbcaab12a7d72d48b4ba602dfb61d9fee469dcf4",
+      "has_results": true,
+      "last_update": "2026-08-26"
+    },
+    "NCT02484547": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02484547",
+      "sha256": "f5fbf9a174af1df60f0cea49075a8c6a87fcd84cd173c45b2e18b858457c2410",
+      "has_results": true,
+      "last_update": "2021-09-02"
+    },
+    "NCT02477800": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02477800",
+      "sha256": "c099499a8fc22131f74be677abad424fa619811a98951483be949c2c7814f761",
+      "has_results": true,
+      "last_update": "2021-09-02"
+    },
+    "NCT02008357": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02008357",
+      "sha256": "c44e75dc7fe4f2a3b03dbb9bb7cfa0fd748038efb0deb5344fc7324d2bc0ca46",
+      "has_results": true,
+      "last_update": "2026-08-21"
+    },
+    "NCT01953601": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01953601",
+      "sha256": "c6bb51e657dd7761b88617715913431afb5d23ba5c8782b821d0cd9a6e6fab0a",
+      "has_results": true,
+      "last_update": "2019-05-17"
+    },
+    "NCT04592874": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04592874",
+      "sha256": "3503acaf26a67d8adabbafa30227938e7f45cf23fb3a08cfe9a91b76a1dd7129",
+      "has_results": true,
+      "last_update": "2025-10-29"
+    },
+    "NCT01409915": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01409915",
+      "sha256": "064346ec967af9997f87af471e2073f3f9bff1c6e58f1d7d662e14e8b2d2598a",
+      "has_results": true,
+      "last_update": "2021-06-02"
+    },
+    "NCT03402659": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03402659",
+      "sha256": "5f06b22b464db5813ea17bc70941b031f7858a158ebefe699bc5c743c6240eb0",
+      "has_results": true,
+      "last_update": "2021-10-27"
+    },
+    "NCT05318976": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05318976",
+      "sha256": "6fb5eb1b1947666d2493cc44bf50798a3c731f05fe9114dde4d997414aa1d71f",
+      "has_results": true,
+      "last_update": "2026-06-29"
+    }
+  }
+}

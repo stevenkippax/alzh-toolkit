@@ -1,0 +1,815 @@
+{
+  "release": "1.0.0",
+  "trials": [
+    {
+      "id": "NCT03887455",
+      "name": "Clarity AD",
+      "drug": "lecanemab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting aggregated soluble amyloid-β, with preference for protofibrils",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "18 months",
+      "decision": "met",
+      "randomized_total": 1795,
+      "population_note": "1,795 randomized. Clinical outcomes use modified intention-to-treat or endpoint-specific subsets.",
+      "clinical_summary": "CDR-SB and daily function declined in both arms, with less decline on lecanemab.",
+      "biology_summary": "Brain amyloid fell in the PET substudy.",
+      "interpretation": "Trial outcomes came from the primary publication because the pinned registry record had no posted results.",
+      "publication": "https://doi.org/10.1056/NEJMoa2212948",
+      "safety_window": "18-month double-blind trial",
+      "arms": [
+        {
+          "id": "lecanemab",
+          "label": "Lecanemab",
+          "regimen": "10 mg/kg IV every 2 weeks",
+          "group": 0
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 2 weeks",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "id": "NCT03444870",
+      "name": "GRADUATE I",
+      "drug": "gantenerumab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting aggregated amyloid-β",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "Week 116",
+      "decision": "missed",
+      "randomized_total": 985,
+      "population_note": "The paper reports 985 randomized (499 gantenerumab, 486 placebo). The global cohort is shown here. The separate China extension is outside this comparison.",
+      "clinical_summary": "The treatment–placebo interval for CDR-SB crossed zero at week 116.",
+      "biology_summary": "Brain amyloid fell in the PET substudy.",
+      "interpretation": "The trial titrated the drug over 36 weeks. The clinical follow-up is the global double-blind period.",
+      "publication": "https://doi.org/10.1056/NEJMoa2304430",
+      "safety_window": "Double-blind safety through 14 weeks after last dose, up to 131 weeks",
+      "arms": [
+        {
+          "id": "gantenerumab",
+          "label": "Gantenerumab",
+          "regimen": "SC, titrated over 36 weeks to 510 mg every 2 weeks",
+          "group": 1
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "Matched SC injections",
+          "group": 0
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 116",
+            "population": "Global double-blind, randomized and dosed",
+            "statistic": "Adjusted mean change"
+          },
+          {
+            "index": 3,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 116",
+            "population": "Global double-blind, observed data at week 116",
+            "statistic": "Adjusted mean change"
+          },
+          {
+            "index": 12,
+            "match": "Abnormalities-Edema",
+            "key": "aria-e",
+            "name": "ARIA-E (protocol MRI)",
+            "domain": "safety",
+            "unit": "participants",
+            "visit": "Double-blind through 14 weeks after last dose, up to 131 weeks",
+            "population": "MRI safety-evaluable"
+          },
+          {
+            "index": 16,
+            "match": "Brain Amyloid Load",
+            "key": "amyloid-pet",
+            "name": "Amyloid PET",
+            "domain": "biomarker",
+            "unit": "centiloids",
+            "visit": "Week 116",
+            "population": "Amyloid PET substudy",
+            "statistic": "Adjusted mean change"
+          }
+        ]
+      },
+      "death_window": "Double-blind all-cause mortality through end of study, up to about 164 weeks"
+    },
+    {
+      "id": "NCT03443973",
+      "name": "GRADUATE II",
+      "drug": "gantenerumab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting aggregated amyloid-β",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "Week 116",
+      "decision": "missed",
+      "randomized_total": 980,
+      "population_note": "The paper reports 980 randomized (498 gantenerumab, 482 placebo). The registry reports 477 placebo starters in GRADUATE II, matching the number dosed in the paper.",
+      "clinical_summary": "The treatment–placebo interval for CDR-SB crossed zero at week 116.",
+      "biology_summary": "Brain amyloid fell in the PET substudy.",
+      "interpretation": "The trial titrated the drug over 36 weeks. The clinical follow-up is the global double-blind period.",
+      "publication": "https://doi.org/10.1056/NEJMoa2304430",
+      "safety_window": "Double-blind safety through 14 weeks after last dose, up to 128 weeks",
+      "arms": [
+        {
+          "id": "gantenerumab",
+          "label": "Gantenerumab",
+          "regimen": "SC, titrated over 36 weeks to 510 mg every 2 weeks",
+          "group": 1
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "Matched SC injections",
+          "group": 0
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 116",
+            "population": "Global double-blind, randomized and dosed",
+            "statistic": "Adjusted mean change"
+          },
+          {
+            "index": 7,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 116",
+            "population": "Global double-blind, observed data at week 116",
+            "statistic": "Adjusted mean change"
+          },
+          {
+            "index": 16,
+            "match": "ARIA-E",
+            "key": "aria-e",
+            "name": "ARIA-E (protocol MRI)",
+            "domain": "safety",
+            "unit": "participants",
+            "visit": "Double-blind through 14 weeks after last dose, up to 128 weeks",
+            "population": "MRI safety-evaluable"
+          },
+          {
+            "index": 20,
+            "match": "Brain Amyloid Load",
+            "key": "amyloid-pet",
+            "name": "Amyloid PET",
+            "domain": "biomarker",
+            "unit": "centiloids",
+            "visit": "Week 116",
+            "population": "Amyloid PET substudy",
+            "statistic": "Adjusted mean change"
+          }
+        ]
+      },
+      "death_window": "Double-blind all-cause mortality through end of study, up to about 164 weeks"
+    },
+    {
+      "id": "NCT04437511",
+      "name": "TRAILBLAZER-ALZ 2",
+      "drug": "donanemab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting pyroglutamate-modified amyloid-β in plaques",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "Week 76",
+      "decision": "met",
+      "randomized_total": 1736,
+      "population_note": "1,736 randomized. The overall and intermediate-tau iADRS analyses overlap.",
+      "clinical_summary": "Both the combined and intermediate-tau populations met the iADRS endpoint.",
+      "biology_summary": "Brain amyloid decreased on the protocol PET measure.",
+      "interpretation": "Participants assigned donanemab could switch to blinded placebo after reaching prespecified amyloid criteria. They remain in their randomized arm for this comparison.",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+      "safety_window": "Baseline through week 76 plus 57 days",
+      "arms": [
+        {
+          "id": "donanemab",
+          "label": "Donanemab",
+          "regimen": "IV every 4 weeks, 700 mg for 3 doses then 1,400 mg, with blinded switch at amyloid criteria",
+          "group": 0
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 4 weeks",
+          "group": 1
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "Overall Population",
+            "key": "iadrs-overall",
+            "name": "iADRS (overall)",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 76",
+            "population": "Combined population with evaluable iADRS"
+          },
+          {
+            "index": 1,
+            "match": "Low-medium",
+            "key": "iadrs-tau",
+            "name": "iADRS (low/medium tau)",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 76",
+            "population": "Intermediate-tau population with evaluable iADRS"
+          },
+          {
+            "index": 6,
+            "match": "Overall Population",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 76",
+            "population": "Combined population with evaluable CDR-SB"
+          },
+          {
+            "index": 8,
+            "match": "Overall Population",
+            "key": "daily-function",
+            "name": "ADCS-iADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 76",
+            "population": "Combined population with evaluable ADCS-iADL"
+          },
+          {
+            "index": 10,
+            "match": "Brain Amyloid Plaque",
+            "key": "amyloid-pet",
+            "name": "Amyloid PET",
+            "domain": "biomarker",
+            "unit": "centiloids",
+            "visit": "Week 76",
+            "population": "Participants with evaluable amyloid PET"
+          }
+        ],
+        "aria_event": "Amyloid related imaging abnormality-oedema/effusion"
+      }
+    },
+    {
+      "id": "NCT02484547",
+      "name": "EMERGE",
+      "drug": "aducanumab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting aggregated amyloid-β",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "Week 78",
+      "decision": "met",
+      "randomized_total": 1643,
+      "population_note": "1,643 randomized in the paper. The registry’s placebo-controlled start and safety group counts use distinct source populations.",
+      "clinical_summary": "The final high-dose CDR-SB analysis met the endpoint. Low dose did not.",
+      "biology_summary": "High-dose aducanumab lowered amyloid PET SUVR in the substudy.",
+      "interpretation": "Stopped early for futility. The final paper uses blinded data through the futility cutoff. 29% of the high-dose arm received all 14 possible doses of 10 mg/kg.",
+      "publication": "https://doi.org/10.14283/jpad.2022.30",
+      "safety_window": "Placebo-controlled group, registry collection window first dose through end of study (up to 4 years across periods)",
+      "arms": [
+        {
+          "id": "low",
+          "label": "Low-dose aducanumab",
+          "regimen": "IV every 4 weeks, target 3 or 6 mg/kg by APOE ε4 status",
+          "group": 1
+        },
+        {
+          "id": "high",
+          "label": "High-dose aducanumab",
+          "regimen": "IV every 4 weeks, target up to 10 mg/kg after protocol amendments",
+          "group": 2
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 4 weeks",
+          "group": 0
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 78",
+            "population": "Registry week-78 assessed participants in treated ITT",
+            "statistic": "Adjusted mean change",
+            "paper_contrasts": false
+          },
+          {
+            "index": 3,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-MCI-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 78",
+            "population": "Registry week-78 assessed participants in treated ITT",
+            "statistic": "Adjusted mean change",
+            "paper_contrasts": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT02477800",
+      "name": "ENGAGE",
+      "drug": "aducanumab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting aggregated amyloid-β",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 3",
+      "readout": "Week 78",
+      "decision": "missed",
+      "randomized_total": 1653,
+      "population_note": "1,653 randomized in the paper. The registry’s placebo-controlled start and safety group counts use distinct source populations.",
+      "clinical_summary": "The final high-dose and low-dose CDR-SB comparisons missed the endpoint.",
+      "biology_summary": "High-dose aducanumab lowered amyloid PET SUVR in the substudy.",
+      "interpretation": "Stopped early for futility. The final paper uses blinded data through the futility cutoff. 22% of the high-dose arm received all 14 possible doses of 10 mg/kg. ENGAGE clinical contrasts use the article’s Table 2 to resolve discrepancies in the registry.",
+      "publication": "https://doi.org/10.14283/jpad.2022.30",
+      "safety_window": "Placebo-controlled group, registry collection window first dose through end of study (up to 4 years across periods)",
+      "arms": [
+        {
+          "id": "low",
+          "label": "Low-dose aducanumab",
+          "regimen": "IV every 4 weeks, target 3 or 6 mg/kg by APOE ε4 status",
+          "group": 1
+        },
+        {
+          "id": "high",
+          "label": "High-dose aducanumab",
+          "regimen": "IV every 4 weeks, target up to 10 mg/kg after protocol amendments",
+          "group": 2
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 4 weeks",
+          "group": 0
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 78",
+            "population": "Registry week-78 assessed participants in treated ITT",
+            "statistic": "Adjusted mean change",
+            "paper_contrasts": true
+          },
+          {
+            "index": 3,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-MCI-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 78",
+            "population": "Registry week-78 assessed participants in treated ITT",
+            "statistic": "Adjusted mean change",
+            "paper_contrasts": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT02008357",
+      "name": "A4",
+      "drug": "solanezumab",
+      "category": "Amyloid-directed",
+      "mechanism": "Antibody targeting soluble monomeric amyloid-β",
+      "stage": "Cognitively unimpaired, amyloid-positive",
+      "phase": "Phase 3",
+      "readout": "Week 240",
+      "decision": "missed",
+      "randomized_total": 1169,
+      "population_note": "1,169 randomized. The randomized double-blind period ended at approximately 240 weeks.",
+      "clinical_summary": "The Preclinical Alzheimer Cognitive Composite (PACC) showed no statistically significant treatment benefit.",
+      "biology_summary": "Amyloid PET SUVR rose in both arms, with less accumulation in the solanezumab group.",
+      "interpretation": "This prevention-stage population differs from the symptomatic antibody trials.",
+      "publication": "https://doi.org/10.1056/NEJMoa2305032",
+      "safety_window": "Double-blind, baseline to week 240",
+      "arms": [
+        {
+          "id": "solanezumab",
+          "label": "Solanezumab",
+          "regimen": "IV every 4 weeks, protocol increased maximum from 400 to 1,600 mg",
+          "group": 0
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 4 weeks",
+          "group": 1
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "PACC",
+            "key": "pacc",
+            "name": "PACC",
+            "domain": "clinical",
+            "unit": "composite points",
+            "visit": "Week 240",
+            "population": "Randomized, baseline and postbaseline evaluation"
+          },
+          {
+            "index": 4,
+            "match": "Prevention Questionnaire",
+            "key": "daily-function",
+            "name": "ADCS-ADL Prevention Questionnaire",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 240",
+            "population": "Randomized, endpoint-specific evaluation"
+          },
+          {
+            "index": 6,
+            "match": "Standardized Uptake Value Ratio",
+            "key": "amyloid-pet",
+            "name": "Amyloid PET",
+            "domain": "biomarker",
+            "unit": "SUVR",
+            "visit": "Week 240",
+            "population": "Randomized, evaluable PET"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT01953601",
+      "name": "APECS",
+      "drug": "verubecestat",
+      "category": "Amyloid-directed",
+      "mechanism": "BACE1 inhibition to reduce amyloid-β production",
+      "stage": "Prodromal Alzheimer’s with elevated amyloid",
+      "phase": "Phase 3",
+      "readout": "Week 104",
+      "decision": "missed",
+      "randomized_total": 1454,
+      "population_note": "1,454 randomized. The trial was stopped early for futility. Part 1 supplies the blinded comparison.",
+      "clinical_summary": "Neither dose improved CDR-SB versus placebo. The 40 mg group declined more than placebo on the primary clinical measure.",
+      "biology_summary": "Cortical amyloid PET SUVR fell on both doses in the substudy.",
+      "interpretation": "The registry provides 97.51% confidence intervals for these contrasts. The publication gives more decimal places for CDR-SB arm estimates.",
+      "publication": "https://doi.org/10.1056/NEJMoa1812840",
+      "safety_window": "Part 1 through week 106",
+      "arms": [
+        {
+          "id": "12mg",
+          "label": "Verubecestat 12 mg",
+          "regimen": "Oral once daily",
+          "group": 0
+        },
+        {
+          "id": "40mg",
+          "label": "Verubecestat 40 mg",
+          "regimen": "Oral once daily",
+          "group": 1
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "Oral once daily",
+          "group": 2
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "Week 104",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 104",
+            "population": "Part 1, dosed, amyloid positive and evaluable"
+          },
+          {
+            "index": 11,
+            "match": "Week 104",
+            "key": "daily-function",
+            "name": "ADCS-MCI-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 104",
+            "population": "Part 1, dosed, amyloid positive and evaluable"
+          },
+          {
+            "index": 10,
+            "match": "Cortical Amyloid",
+            "key": "amyloid-pet",
+            "name": "Amyloid PET",
+            "domain": "biomarker",
+            "unit": "SUVR",
+            "visit": "Week 104",
+            "population": "Part 1 amyloid PET substudy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT04592874",
+      "name": "INVOKE-2",
+      "drug": "AL002",
+      "category": "Immune-related",
+      "mechanism": "Agonistic antibody targeting TREM2",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 2",
+      "readout": "Week 96",
+      "decision": "missed",
+      "randomized_total": 381,
+      "population_note": "The paper reports 381 randomized. Registry flow and safety count 356 across groups. The reported efficacy set also counts 356, with different dose-group counts. The model denominator is not a count of people evaluated at week 96.",
+      "clinical_summary": "None of the three AL002 doses met the week-96 CDR-SB endpoint.",
+      "biology_summary": "The publication reports lower CSF soluble TREM2 and higher CSF osteopontin. The first indicates target engagement and the second a pharmacodynamic response.",
+      "interpretation": "CSF responses and clinical decline are separate measurements. The registry also reports MRI events resembling ARIA. This release includes the qualitative CSF result reported in the publication.",
+      "publication": "https://pubmed.ncbi.nlm.nih.gov/41787076/",
+      "safety_window": "Screening through 8 weeks after last dose, up to 115 weeks total",
+      "arms": [
+        {
+          "id": "15mgkg",
+          "label": "AL002 15 mg/kg",
+          "regimen": "IV every 4 weeks for 48–96 weeks",
+          "group": 0
+        },
+        {
+          "id": "40mgkg",
+          "label": "AL002 40 mg/kg",
+          "regimen": "IV every 4 weeks for 48–96 weeks",
+          "group": 1
+        },
+        {
+          "id": "60mgkg",
+          "label": "AL002 60 mg/kg",
+          "regimen": "IV every 4 weeks for 48–96 weeks",
+          "group": 2
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "IV every 4 weeks",
+          "group": 3
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 96",
+            "population": "Registry efficacy set excluding APOE ε4 homozygotes",
+            "class": "Week 96 Change from Baseline"
+          },
+          {
+            "index": 4,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-MCI-ADL",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 96",
+            "population": "Registry efficacy set excluding APOE ε4 homozygotes",
+            "class": "Week 96 Change from Baseline"
+          }
+        ],
+        "aria_event": "Amyloid related imaging abnormality-edema/effusion"
+      }
+    },
+    {
+      "id": "NCT01409915",
+      "name": "Sargramostim phase 2",
+      "drug": "sargramostim",
+      "category": "Immune-related",
+      "mechanism": "GM-CSF stimulation of innate immune pathways",
+      "stage": "Mild-to-moderate Alzheimer’s dementia",
+      "phase": "Phase 2",
+      "readout": "3 weeks of treatment",
+      "decision": "safety",
+      "randomized_total": 40,
+      "population_note": "The paper describes 40 randomized and treated, 20 per arm. Registry participant flow and safety count 44 from consent. The clinical tables use the 40-person per-protocol cohort.",
+      "clinical_summary": "The registered primary outcome was safety. A small exploratory MMSE signal followed the three-week course.",
+      "biology_summary": "Circulating innate immune markers changed during treatment. The measurements track a peripheral response.",
+      "interpretation": "The placebo arm began with a higher MMSE mean. The table gives observed scores and the source reports its adjusted comparison separately.",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988877/",
+      "safety_window": "20 weeks from consent through the second follow-up",
+      "arms": [
+        {
+          "id": "sargramostim",
+          "label": "Sargramostim",
+          "regimen": "250 µg/m² SC, 5 days per week for 3 weeks",
+          "group": 0
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "Saline SC, 5 days per week for 3 weeks",
+          "group": 1
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 1,
+            "match": "Mini Mental State",
+            "key": "mmse-observed",
+            "name": "MMSE (observed scores)",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "",
+            "population": "Per protocol, 20 per arm with reported group data",
+            "statistic": "Observed mean score"
+          },
+          {
+            "index": 3,
+            "match": "Daily Living",
+            "key": "daily-function",
+            "name": "ADCS-ADL (observed scores)",
+            "domain": "function",
+            "unit": "points",
+            "visit": "",
+            "population": "Per protocol, 20 per arm with reported group data",
+            "statistic": "Observed mean score"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT03402659",
+      "name": "REVERSE-SD",
+      "drug": "neflamapimod",
+      "category": "Immune-related",
+      "mechanism": "p38α kinase inhibition, with synaptic and immune hypotheses",
+      "stage": "Early symptomatic Alzheimer’s",
+      "phase": "Phase 2",
+      "readout": "Week 24",
+      "decision": "missed",
+      "randomized_total": 161,
+      "population_note": "161 randomized. Registry complete-case analyses and the paper’s mixed-model analysis use different denominators and estimates.",
+      "clinical_summary": "The prespecified episodic memory composite (HVLT-R) missed its endpoint.",
+      "biology_summary": "CSF total tau and p-tau181 declined relative to placebo on reported secondary analyses.",
+      "interpretation": "These are downstream biomarker changes. The release displays the publication’s primary clinical model and the registry’s CSF comparisons.",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8157623/",
+      "safety_window": "Up to 29 weeks, including 30 days after last dose",
+      "arms": [
+        {
+          "id": "neflamapimod",
+          "label": "Neflamapimod",
+          "regimen": "40 mg orally twice daily",
+          "group": 1
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "Oral twice daily",
+          "group": 0
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 2,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 24",
+            "population": "Registry participants with analyzable baseline and week 24"
+          },
+          {
+            "index": 4,
+            "match": "Total Tau",
+            "key": "csf-total-tau",
+            "name": "CSF total tau",
+            "domain": "biomarker",
+            "unit": "pg/mL",
+            "visit": "Week 24",
+            "population": "Analyzable CSF at baseline and week 24"
+          },
+          {
+            "index": 5,
+            "match": "Phospho-tau",
+            "key": "csf-p-tau",
+            "name": "CSF p-tau181",
+            "domain": "biomarker",
+            "unit": "pg/mL",
+            "visit": "Week 24",
+            "population": "Analyzable CSF at baseline and week 24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NCT05318976",
+      "name": "MINDFuL",
+      "drug": "XPro1595",
+      "category": "Immune-related",
+      "mechanism": "Selective inhibition of soluble TNF",
+      "stage": "Early Alzheimer’s with inflammatory biomarkers",
+      "phase": "Phase 2",
+      "readout": "Week 24",
+      "decision": "missed",
+      "randomized_total": 207,
+      "population_note": "207 randomized in the registry. The modified intention-to-treat (mITT) analysis set had 200 participants. Registry arm N represents the analysis set.",
+      "clinical_summary": "The EMACC cognitive composite missed its endpoint in the mITT population. The 90% interval crossed zero.",
+      "biology_summary": "The paper reports exploratory blood GFAP and p-tau217 results. The full mITT GFAP interval crossed zero and the p-tau217 contrast was positive.",
+      "interpretation": "Inflammation-enriched subgroup estimates address a different population. The primary classification follows the full mITT test.",
+      "publication": "https://doi.org/10.1038/s44400-026-00091-x",
+      "safety_window": "24 weeks of treatment plus 4 weeks of safety follow-up",
+      "arms": [
+        {
+          "id": "xpro1595",
+          "label": "XPro1595",
+          "regimen": "1 mg/kg SC once weekly",
+          "group": 0
+        },
+        {
+          "id": "placebo",
+          "label": "Placebo",
+          "regimen": "SC once weekly",
+          "group": 1
+        }
+      ],
+      "registry": {
+        "outcomes": [
+          {
+            "index": 0,
+            "match": "EMACC",
+            "key": "emacc",
+            "name": "EMACC",
+            "domain": "clinical",
+            "unit": "z-score",
+            "visit": "Week 24",
+            "population": "Full mITT analysis set"
+          },
+          {
+            "index": 1,
+            "match": "CDR-SB",
+            "key": "cdr-sb",
+            "name": "CDR-SB",
+            "domain": "clinical",
+            "unit": "points",
+            "visit": "Week 24",
+            "population": "Full mITT analysis set"
+          },
+          {
+            "index": 2,
+            "match": "Everyday Cognition",
+            "key": "daily-function",
+            "name": "Everyday Cognition (E-Cog)",
+            "domain": "function",
+            "unit": "points",
+            "visit": "Week 24",
+            "population": "Full mITT analysis set"
+          }
+        ]
+      }
+    }
+  ]
+}
